@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
+    "dev": "node scripts/dev-server.cjs",
     "build": "next build --turbopack",
     "start": "next start",
     "seed": "tsx scripts/seed-mock-data.ts",
     "import-data": "tsx scripts/import-csv-data.ts",
-    "supabase:ingest": "tsx scripts/ingest-dataset-to-supabase.ts",
+    "supabase:ingest": "node scripts/ingest-dataset-to-supabase.mjs",
     "test:e2e": "playwright test",
     "test:unit": "node --no-warnings ./node_modules/tsx/dist/cli.mjs --test tests/unit/**/*.test.ts"
   },
