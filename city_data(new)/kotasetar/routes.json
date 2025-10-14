@@ -1,0 +1,1888 @@
+[
+  {
+    "route_id": "30407",
+    "route_code": "K10",
+    "name": "SHAHAB PERDANA - KUALA KEDAH",
+    "stops": [
+      {
+        "stop_id": "7101",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "TERMINAL SHAHAB PERDANA",
+        "latitude": 6.140289,
+        "longitude": 100.354178
+      },
+      {
+        "stop_id": "7113",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "MASJID AL RAHMAH",
+        "latitude": 6.1426,
+        "longitude": 100.356758
+      },
+      {
+        "stop_id": "7114",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "MEDAN SELERA TAMAN WIRA MERGONG",
+        "latitude": 6.142911,
+        "longitude": 100.360075
+      },
+      {
+        "stop_id": "7115",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "TAMAN WIRA",
+        "latitude": 6.143017,
+        "longitude": 100.362864
+      },
+      {
+        "stop_id": "7116",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "KG LUBUK PERINGGI",
+        "latitude": 6.143336,
+        "longitude": 100.364103
+      },
+      {
+        "stop_id": "7118",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "GIAT MARA",
+        "latitude": 6.143364,
+        "longitude": 100.366106
+      },
+      {
+        "stop_id": "7117",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "STOR JKR",
+        "latitude": 6.143683,
+        "longitude": 100.3694
+      },
+      {
+        "stop_id": "7119",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "HOSPITAL ALOR SETAR",
+        "latitude": 6.142819,
+        "longitude": 100.370392
+      },
+      {
+        "stop_id": "7120",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "KOMPLEKS SUKAN",
+        "latitude": 6.137972,
+        "longitude": 100.370094
+      },
+      {
+        "stop_id": "7121",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "STADIUM DARUL AMAN",
+        "latitude": 6.136389,
+        "longitude": 100.369689
+      },
+      {
+        "stop_id": "7122",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "STADIUM DARUL AMAN 2",
+        "latitude": 6.134444,
+        "longitude": 100.369078
+      },
+      {
+        "stop_id": "7123",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "BAKAR BATA",
+        "latitude": 6.131519,
+        "longitude": 100.368314
+      },
+      {
+        "stop_id": "7124",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "WISMA KANCUT",
+        "latitude": 6.128478,
+        "longitude": 100.367597
+      },
+      {
+        "stop_id": "7125",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "AMAN CENTRAL / MENARA ALOR SETAR",
+        "latitude": 6.124797,
+        "longitude": 100.366942
+      },
+      {
+        "stop_id": "7126",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "DATARAN ALOR SETAR",
+        "latitude": 6.11965,
+        "longitude": 100.365533
+      },
+      {
+        "stop_id": "7127",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "PEKAN RABU",
+        "latitude": 6.117289,
+        "longitude": 100.367619
+      },
+      {
+        "stop_id": "7128",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "SEBERANG PERAK",
+        "latitude": 6.113247,
+        "longitude": 100.364664
+      },
+      {
+        "stop_id": "7129",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "HIJAU KUNING",
+        "latitude": 6.107708,
+        "longitude": 100.364333
+      },
+      {
+        "stop_id": "7130",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "SJK(C) SIN MIN",
+        "latitude": 6.102356,
+        "longitude": 100.364008
+      },
+      {
+        "stop_id": "7131",
+        "sequence": 20,
+        "direction": "outbound",
+        "stop_name": "SIMPANG KUALA",
+        "latitude": 6.099522,
+        "longitude": 100.363839
+      },
+      {
+        "stop_id": "7132",
+        "sequence": 21,
+        "direction": "outbound",
+        "stop_name": "KLINIK KESIHATAN SIMPANG KUALA 1",
+        "latitude": 6.097883,
+        "longitude": 100.363392
+      },
+      {
+        "stop_id": "7133",
+        "sequence": 22,
+        "direction": "outbound",
+        "stop_name": "KLINIK KESIHATAN SIMPANG KUALA 2",
+        "latitude": 6.097472,
+        "longitude": 100.358856
+      },
+      {
+        "stop_id": "7134",
+        "sequence": 23,
+        "direction": "outbound",
+        "stop_name": "KLINIK KESIHATAN SIMPANG KUALA 3",
+        "latitude": 6.097703,
+        "longitude": 100.360728
+      },
+      {
+        "stop_id": "7135",
+        "sequence": 24,
+        "direction": "outbound",
+        "stop_name": "TAMAN ORKID",
+        "latitude": 6.097169,
+        "longitude": 100.355603
+      },
+      {
+        "stop_id": "7136",
+        "sequence": 25,
+        "direction": "outbound",
+        "stop_name": "SMK TUN SHARIFAH RODZIAH",
+        "latitude": 6.096886,
+        "longitude": 100.353089
+      },
+      {
+        "stop_id": "7137",
+        "sequence": 26,
+        "direction": "outbound",
+        "stop_name": "KOMPLEKS PENYIARAN RTM",
+        "latitude": 6.096372,
+        "longitude": 100.347917
+      },
+      {
+        "stop_id": "7138",
+        "sequence": 27,
+        "direction": "outbound",
+        "stop_name": "MASJID AS SALAM",
+        "latitude": 6.0959,
+        "longitude": 100.343744
+      },
+      {
+        "stop_id": "7139",
+        "sequence": 28,
+        "direction": "outbound",
+        "stop_name": "SJK(C) PEI HWA",
+        "latitude": 6.095736,
+        "longitude": 100.342758
+      },
+      {
+        "stop_id": "7140",
+        "sequence": 29,
+        "direction": "outbound",
+        "stop_name": "MARDI/KG TELUK CHENGAI",
+        "latitude": 6.095161,
+        "longitude": 100.336569
+      },
+      {
+        "stop_id": "7141",
+        "sequence": 30,
+        "direction": "outbound",
+        "stop_name": "SK TELUK KECHAI",
+        "latitude": 6.094939,
+        "longitude": 100.331267
+      },
+      {
+        "stop_id": "7142",
+        "sequence": 31,
+        "direction": "outbound",
+        "stop_name": "SMK TENGKU LAKSMANA",
+        "latitude": 6.094903,
+        "longitude": 100.328911
+      },
+      {
+        "stop_id": "7143",
+        "sequence": 32,
+        "direction": "outbound",
+        "stop_name": "TAMAN KEMUDI/KG TELOK KECHAI",
+        "latitude": 6.094731,
+        "longitude": 100.320469
+      },
+      {
+        "stop_id": "7144",
+        "sequence": 33,
+        "direction": "outbound",
+        "stop_name": "MASJID AL HUDA/PUSAT SUMBER KEMAS",
+        "latitude": 6.094719,
+        "longitude": 100.318058
+      },
+      {
+        "stop_id": "7145",
+        "sequence": 34,
+        "direction": "outbound",
+        "stop_name": "TAMAN RESTU",
+        "latitude": 6.094619,
+        "longitude": 100.312125
+      },
+      {
+        "stop_id": "7146",
+        "sequence": 35,
+        "direction": "outbound",
+        "stop_name": "BATAS PAIP",
+        "latitude": 6.094494,
+        "longitude": 100.307814
+      },
+      {
+        "stop_id": "7147",
+        "sequence": 36,
+        "direction": "outbound",
+        "stop_name": "BATAS PAIP 2",
+        "latitude": 6.095486,
+        "longitude": 100.304911
+      },
+      {
+        "stop_id": "7148",
+        "sequence": 37,
+        "direction": "outbound",
+        "stop_name": "TAMAN LAYAR FASA 4 & 3",
+        "latitude": 6.097522,
+        "longitude": 100.302331
+      },
+      {
+        "stop_id": "7149",
+        "sequence": 38,
+        "direction": "outbound",
+        "stop_name": "MASJID TUNKU ABDUL RAHMAN PETRA / KLINIK KESIHATAN",
+        "latitude": 6.098761,
+        "longitude": 100.300797
+      },
+      {
+        "stop_id": "7150",
+        "sequence": 39,
+        "direction": "outbound",
+        "stop_name": "FAMA",
+        "latitude": 6.103247,
+        "longitude": 100.29535
+      },
+      {
+        "stop_id": "7151",
+        "sequence": 40,
+        "direction": "outbound",
+        "stop_name": "MEE ABBAS",
+        "latitude": 6.104958,
+        "longitude": 100.293325
+      },
+      {
+        "stop_id": "7152",
+        "sequence": 41,
+        "direction": "outbound",
+        "stop_name": "SK HAJI ISMAIL / MASJID INDIA",
+        "latitude": 6.105658,
+        "longitude": 100.291094
+      },
+      {
+        "stop_id": "7153",
+        "sequence": 42,
+        "direction": "outbound",
+        "stop_name": "JETI KUALA KEDAH",
+        "latitude": 6.105456,
+        "longitude": 100.2902
+      },
+      {
+        "stop_id": "7154",
+        "sequence": 43,
+        "direction": "outbound",
+        "stop_name": "PEJABAT POS",
+        "latitude": 6.105386,
+        "longitude": 100.289706
+      },
+      {
+        "stop_id": "7155",
+        "sequence": 44,
+        "direction": "outbound",
+        "stop_name": "PEKAN KUALA KEDAH",
+        "latitude": 6.104814,
+        "longitude": 100.287606
+      },
+      {
+        "stop_id": "7100",
+        "sequence": 45,
+        "direction": "outbound",
+        "stop_name": "TAMAN SERI PUTRA",
+        "latitude": 6.104108,
+        "longitude": 100.286322
+      },
+      {
+        "stop_id": "7100",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "TAMAN SERI PUTRA",
+        "latitude": 6.104108,
+        "longitude": 100.286322
+      },
+      {
+        "stop_id": "7155",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "PEKAN KUALA KEDAH",
+        "latitude": 6.104814,
+        "longitude": 100.287606
+      },
+      {
+        "stop_id": "7154",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "PEJABAT POS",
+        "latitude": 6.105386,
+        "longitude": 100.289706
+      },
+      {
+        "stop_id": "7153",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "JETI KUALA KEDAH",
+        "latitude": 6.105456,
+        "longitude": 100.2902
+      },
+      {
+        "stop_id": "7152",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "SK HAJI ISMAIL / MASJID INDIA",
+        "latitude": 6.105658,
+        "longitude": 100.291094
+      },
+      {
+        "stop_id": "7151",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "MEE ABBAS",
+        "latitude": 6.104958,
+        "longitude": 100.293325
+      },
+      {
+        "stop_id": "7150",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "FAMA",
+        "latitude": 6.103247,
+        "longitude": 100.29535
+      },
+      {
+        "stop_id": "7149",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "MASJID TUNKU ABDUL RAHMAN PETRA / KLINIK KESIHATAN",
+        "latitude": 6.098761,
+        "longitude": 100.300797
+      },
+      {
+        "stop_id": "7148",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "TAMAN LAYAR FASA 4 & 3",
+        "latitude": 6.097522,
+        "longitude": 100.302331
+      },
+      {
+        "stop_id": "7147",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "BATAS PAIP 2",
+        "latitude": 6.095486,
+        "longitude": 100.304911
+      },
+      {
+        "stop_id": "7146",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "BATAS PAIP",
+        "latitude": 6.094494,
+        "longitude": 100.307814
+      },
+      {
+        "stop_id": "7145",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "TAMAN RESTU",
+        "latitude": 6.094619,
+        "longitude": 100.312125
+      },
+      {
+        "stop_id": "7144",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "MASJID AL HUDA/PUSAT SUMBER KEMAS",
+        "latitude": 6.094719,
+        "longitude": 100.318058
+      },
+      {
+        "stop_id": "7143",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "TAMAN KEMUDI/KG TELOK KECHAI",
+        "latitude": 6.094731,
+        "longitude": 100.320469
+      },
+      {
+        "stop_id": "7142",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "SMK TENGKU LAKSMANA",
+        "latitude": 6.094903,
+        "longitude": 100.328911
+      },
+      {
+        "stop_id": "7141",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "SK TELUK KECHAI",
+        "latitude": 6.094939,
+        "longitude": 100.331267
+      },
+      {
+        "stop_id": "7140",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "MARDI/KG TELUK CHENGAI",
+        "latitude": 6.095161,
+        "longitude": 100.336569
+      },
+      {
+        "stop_id": "7139",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "SJK(C) PEI HWA",
+        "latitude": 6.095736,
+        "longitude": 100.342758
+      },
+      {
+        "stop_id": "7138",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "MASJID AS SALAM",
+        "latitude": 6.0959,
+        "longitude": 100.343744
+      },
+      {
+        "stop_id": "7137",
+        "sequence": 20,
+        "direction": "inbound",
+        "stop_name": "KOMPLEKS PENYIARAN RTM",
+        "latitude": 6.096372,
+        "longitude": 100.347917
+      },
+      {
+        "stop_id": "7136",
+        "sequence": 21,
+        "direction": "inbound",
+        "stop_name": "SMK TUN SHARIFAH RODZIAH",
+        "latitude": 6.096886,
+        "longitude": 100.353089
+      },
+      {
+        "stop_id": "7135",
+        "sequence": 22,
+        "direction": "inbound",
+        "stop_name": "TAMAN ORKID",
+        "latitude": 6.097169,
+        "longitude": 100.355603
+      },
+      {
+        "stop_id": "7134",
+        "sequence": 23,
+        "direction": "inbound",
+        "stop_name": "KLINIK KESIHATAN SIMPANG KUALA 3",
+        "latitude": 6.097703,
+        "longitude": 100.360728
+      },
+      {
+        "stop_id": "7133",
+        "sequence": 24,
+        "direction": "inbound",
+        "stop_name": "KLINIK KESIHATAN SIMPANG KUALA 2",
+        "latitude": 6.097472,
+        "longitude": 100.358856
+      },
+      {
+        "stop_id": "7132",
+        "sequence": 25,
+        "direction": "inbound",
+        "stop_name": "KLINIK KESIHATAN SIMPANG KUALA 1",
+        "latitude": 6.097883,
+        "longitude": 100.363392
+      },
+      {
+        "stop_id": "7131",
+        "sequence": 26,
+        "direction": "inbound",
+        "stop_name": "SIMPANG KUALA",
+        "latitude": 6.099522,
+        "longitude": 100.363839
+      },
+      {
+        "stop_id": "7130",
+        "sequence": 27,
+        "direction": "inbound",
+        "stop_name": "SJK(C) SIN MIN",
+        "latitude": 6.102356,
+        "longitude": 100.364008
+      },
+      {
+        "stop_id": "7129",
+        "sequence": 28,
+        "direction": "inbound",
+        "stop_name": "HIJAU KUNING",
+        "latitude": 6.107708,
+        "longitude": 100.364333
+      },
+      {
+        "stop_id": "7128",
+        "sequence": 29,
+        "direction": "inbound",
+        "stop_name": "SEBERANG PERAK",
+        "latitude": 6.113247,
+        "longitude": 100.364664
+      },
+      {
+        "stop_id": "7127",
+        "sequence": 30,
+        "direction": "inbound",
+        "stop_name": "PEKAN RABU",
+        "latitude": 6.117289,
+        "longitude": 100.367619
+      },
+      {
+        "stop_id": "7126",
+        "sequence": 31,
+        "direction": "inbound",
+        "stop_name": "DATARAN ALOR SETAR",
+        "latitude": 6.11965,
+        "longitude": 100.365533
+      },
+      {
+        "stop_id": "7125",
+        "sequence": 32,
+        "direction": "inbound",
+        "stop_name": "AMAN CENTRAL / MENARA ALOR SETAR",
+        "latitude": 6.124797,
+        "longitude": 100.366942
+      },
+      {
+        "stop_id": "7124",
+        "sequence": 33,
+        "direction": "inbound",
+        "stop_name": "WISMA KANCUT",
+        "latitude": 6.128478,
+        "longitude": 100.367597
+      },
+      {
+        "stop_id": "7123",
+        "sequence": 34,
+        "direction": "inbound",
+        "stop_name": "BAKAR BATA",
+        "latitude": 6.131519,
+        "longitude": 100.368314
+      },
+      {
+        "stop_id": "7122",
+        "sequence": 35,
+        "direction": "inbound",
+        "stop_name": "STADIUM DARUL AMAN 2",
+        "latitude": 6.134444,
+        "longitude": 100.369078
+      },
+      {
+        "stop_id": "7121",
+        "sequence": 36,
+        "direction": "inbound",
+        "stop_name": "STADIUM DARUL AMAN",
+        "latitude": 6.136389,
+        "longitude": 100.369689
+      },
+      {
+        "stop_id": "7120",
+        "sequence": 37,
+        "direction": "inbound",
+        "stop_name": "KOMPLEKS SUKAN",
+        "latitude": 6.137972,
+        "longitude": 100.370094
+      },
+      {
+        "stop_id": "7119",
+        "sequence": 38,
+        "direction": "inbound",
+        "stop_name": "HOSPITAL ALOR SETAR",
+        "latitude": 6.142819,
+        "longitude": 100.370392
+      },
+      {
+        "stop_id": "7117",
+        "sequence": 39,
+        "direction": "inbound",
+        "stop_name": "STOR JKR",
+        "latitude": 6.143683,
+        "longitude": 100.3694
+      },
+      {
+        "stop_id": "7118",
+        "sequence": 40,
+        "direction": "inbound",
+        "stop_name": "GIAT MARA",
+        "latitude": 6.143364,
+        "longitude": 100.366106
+      },
+      {
+        "stop_id": "7116",
+        "sequence": 41,
+        "direction": "inbound",
+        "stop_name": "KG LUBUK PERINGGI",
+        "latitude": 6.143336,
+        "longitude": 100.364103
+      },
+      {
+        "stop_id": "7115",
+        "sequence": 42,
+        "direction": "inbound",
+        "stop_name": "TAMAN WIRA",
+        "latitude": 6.143017,
+        "longitude": 100.362864
+      },
+      {
+        "stop_id": "7114",
+        "sequence": 43,
+        "direction": "inbound",
+        "stop_name": "MEDAN SELERA TAMAN WIRA MERGONG",
+        "latitude": 6.142911,
+        "longitude": 100.360075
+      },
+      {
+        "stop_id": "7113",
+        "sequence": 44,
+        "direction": "inbound",
+        "stop_name": "MASJID AL RAHMAH",
+        "latitude": 6.1426,
+        "longitude": 100.356758
+      },
+      {
+        "stop_id": "7101",
+        "sequence": 45,
+        "direction": "inbound",
+        "stop_name": "TERMINAL SHAHAB PERDANA",
+        "latitude": 6.140289,
+        "longitude": 100.354178
+      }
+    ]
+  },
+  {
+    "route_id": "30409",
+    "route_code": "K30",
+    "name": "SHAHAB PERDANA - KUALA NERANG",
+    "stops": [
+      {
+        "stop_id": "7101",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "TERMINAL SHAHAB PERDANA",
+        "latitude": 6.140289,
+        "longitude": 100.354178
+      },
+      {
+        "stop_id": "7113",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "MASJID AL RAHMAH",
+        "latitude": 6.1426,
+        "longitude": 100.356758
+      },
+      {
+        "stop_id": "7114",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "MEDAN SELERA TAMAN WIRA MERGONG",
+        "latitude": 6.142911,
+        "longitude": 100.360075
+      },
+      {
+        "stop_id": "7115",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "TAMAN WIRA",
+        "latitude": 6.143017,
+        "longitude": 100.362864
+      },
+      {
+        "stop_id": "7116",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "KG LUBUK PERINGGI",
+        "latitude": 6.143336,
+        "longitude": 100.364103
+      },
+      {
+        "stop_id": "7118",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "GIAT MARA",
+        "latitude": 6.143364,
+        "longitude": 100.366106
+      },
+      {
+        "stop_id": "7117",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "STOR JKR",
+        "latitude": 6.143683,
+        "longitude": 100.3694
+      },
+      {
+        "stop_id": "7119",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "HOSPITAL ALOR SETAR",
+        "latitude": 6.142819,
+        "longitude": 100.370392
+      },
+      {
+        "stop_id": "7120",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "KOMPLEKS SUKAN",
+        "latitude": 6.137972,
+        "longitude": 100.370094
+      },
+      {
+        "stop_id": "7121",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "STADIUM DARUL AMAN",
+        "latitude": 6.136389,
+        "longitude": 100.369689
+      },
+      {
+        "stop_id": "7122",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "STADIUM DARUL AMAN 2",
+        "latitude": 6.134444,
+        "longitude": 100.369078
+      },
+      {
+        "stop_id": "7123",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "BAKAR BATA",
+        "latitude": 6.131519,
+        "longitude": 100.368314
+      },
+      {
+        "stop_id": "7124",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "WISMA KANCUT",
+        "latitude": 6.128478,
+        "longitude": 100.367597
+      },
+      {
+        "stop_id": "7175",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "WISMA PKNK",
+        "latitude": 6.135511,
+        "longitude": 100.373011
+      },
+      {
+        "stop_id": "7176",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "UKIR MALL",
+        "latitude": 6.122114,
+        "longitude": 100.370653
+      },
+      {
+        "stop_id": "7192",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "OPP IPD KOTA SETAR",
+        "latitude": 6.120761,
+        "longitude": 100.369717
+      },
+      {
+        "stop_id": "7191",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "BSN PEKAN RABU",
+        "latitude": 6.118964,
+        "longitude": 100.368544
+      },
+      {
+        "stop_id": "7127",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "PEKAN RABU",
+        "latitude": 6.117289,
+        "longitude": 100.367619
+      },
+      {
+        "stop_id": "7220",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "BATU 1",
+        "latitude": 6.117228,
+        "longitude": 100.373303
+      },
+      {
+        "stop_id": "7221",
+        "sequence": 20,
+        "direction": "outbound",
+        "stop_name": "SMK SULTANAH ASMA / MASJID DERGA",
+        "latitude": 6.120003,
+        "longitude": 100.380528
+      },
+      {
+        "stop_id": "7222",
+        "sequence": 21,
+        "direction": "outbound",
+        "stop_name": "SEKOLAH RENDAH AN NAJAAH",
+        "latitude": 6.122781,
+        "longitude": 100.38255
+      },
+      {
+        "stop_id": "7223",
+        "sequence": 22,
+        "direction": "outbound",
+        "stop_name": "SJK(C) KEE CHEE",
+        "latitude": 6.126953,
+        "longitude": 100.385531
+      },
+      {
+        "stop_id": "7224",
+        "sequence": 23,
+        "direction": "outbound",
+        "stop_name": "MASJID AL BUKHARY",
+        "latitude": 6.13283,
+        "longitude": 100.389475
+      },
+      {
+        "stop_id": "7225",
+        "sequence": 24,
+        "direction": "outbound",
+        "stop_name": "SK SULTANAH ASMA",
+        "latitude": 6.134097,
+        "longitude": 100.389969
+      },
+      {
+        "stop_id": "7226",
+        "sequence": 25,
+        "direction": "outbound",
+        "stop_name": "TAMAN JAYA",
+        "latitude": 6.136458,
+        "longitude": 100.390892
+      },
+      {
+        "stop_id": "7227",
+        "sequence": 26,
+        "direction": "outbound",
+        "stop_name": "TAMAN BAYU BARU",
+        "latitude": 6.139897,
+        "longitude": 100.392356
+      },
+      {
+        "stop_id": "7228",
+        "sequence": 27,
+        "direction": "outbound",
+        "stop_name": "TAMAN PUSPA KENCANA",
+        "latitude": 6.144631,
+        "longitude": 100.39485
+      },
+      {
+        "stop_id": "7229",
+        "sequence": 28,
+        "direction": "outbound",
+        "stop_name": "TAMAN PULAI JAYA",
+        "latitude": 6.149228,
+        "longitude": 100.399758
+      },
+      {
+        "stop_id": "7230",
+        "sequence": 29,
+        "direction": "outbound",
+        "stop_name": "TAMAN SERI ASTANA",
+        "latitude": 6.150767,
+        "longitude": 100.404081
+      },
+      {
+        "stop_id": "7231",
+        "sequence": 30,
+        "direction": "outbound",
+        "stop_name": "HOSPITAL SULTANAH BAHIYAH",
+        "latitude": 6.150844,
+        "longitude": 100.407547
+      },
+      {
+        "stop_id": "7232",
+        "sequence": 31,
+        "direction": "outbound",
+        "stop_name": "SHELL JALAN LANGGAR",
+        "latitude": 6.150783,
+        "longitude": 100.409758
+      },
+      {
+        "stop_id": "7233",
+        "sequence": 32,
+        "direction": "outbound",
+        "stop_name": "MASJID AL BADAR / TAMAN AWANA",
+        "latitude": 6.150206,
+        "longitude": 100.413261
+      },
+      {
+        "stop_id": "7234",
+        "sequence": 33,
+        "direction": "outbound",
+        "stop_name": "TAMAN AMIRA",
+        "latitude": 6.149586,
+        "longitude": 100.415603
+      },
+      {
+        "stop_id": "7235",
+        "sequence": 34,
+        "direction": "outbound",
+        "stop_name": "MASJID NURUL IHSAN / TAMAN SERI KOTA",
+        "latitude": 6.148392,
+        "longitude": 100.420983
+      },
+      {
+        "stop_id": "7236",
+        "sequence": 35,
+        "direction": "outbound",
+        "stop_name": "KLINIK KESIHATAN LANGGAR",
+        "latitude": 6.147333,
+        "longitude": 100.425378
+      },
+      {
+        "stop_id": "7237",
+        "sequence": 36,
+        "direction": "outbound",
+        "stop_name": "MAKAM DIRAJA LANGGAR",
+        "latitude": 6.146606,
+        "longitude": 100.428419
+      },
+      {
+        "stop_id": "7238",
+        "sequence": 37,
+        "direction": "outbound",
+        "stop_name": "PEKAN LANGGAR",
+        "latitude": 6.145878,
+        "longitude": 100.431564
+      },
+      {
+        "stop_id": "7239",
+        "sequence": 38,
+        "direction": "outbound",
+        "stop_name": "SJK(C) TAI CHONG",
+        "latitude": 6.145692,
+        "longitude": 100.432767
+      },
+      {
+        "stop_id": "7240",
+        "sequence": 39,
+        "direction": "outbound",
+        "stop_name": "ESTET PADI PADANG LANGGAR",
+        "latitude": 6.146861,
+        "longitude": 100.441142
+      },
+      {
+        "stop_id": "7241",
+        "sequence": 40,
+        "direction": "outbound",
+        "stop_name": "KG TANJUNG MUSANG",
+        "latitude": 6.149128,
+        "longitude": 100.451919
+      },
+      {
+        "stop_id": "7242",
+        "sequence": 41,
+        "direction": "outbound",
+        "stop_name": "SENTAP / KILANG SCS",
+        "latitude": 6.153581,
+        "longitude": 100.464192
+      },
+      {
+        "stop_id": "7243",
+        "sequence": 42,
+        "direction": "outbound",
+        "stop_name": "SIMPANG KEBUN 500 / TAMAN INDAH",
+        "latitude": 6.156233,
+        "longitude": 100.470181
+      },
+      {
+        "stop_id": "7244",
+        "sequence": 43,
+        "direction": "outbound",
+        "stop_name": "SK JABI",
+        "latitude": 6.159114,
+        "longitude": 100.476131
+      },
+      {
+        "stop_id": "7245",
+        "sequence": 44,
+        "direction": "outbound",
+        "stop_name": "BHP BATU 9",
+        "latitude": 6.161189,
+        "longitude": 100.481822
+      },
+      {
+        "stop_id": "7246",
+        "sequence": 45,
+        "direction": "outbound",
+        "stop_name": "KILANG PAPAN BEST PRODUCT",
+        "latitude": 6.162869,
+        "longitude": 100.48735
+      },
+      {
+        "stop_id": "7247",
+        "sequence": 46,
+        "direction": "outbound",
+        "stop_name": "BATU 11 / PASARAYA K CERIA POKOK SENA",
+        "latitude": 6.166231,
+        "longitude": 100.499206
+      },
+      {
+        "stop_id": "7248",
+        "sequence": 47,
+        "direction": "outbound",
+        "stop_name": "JABATAN PENDAFTARAN NEGARA",
+        "latitude": 6.167047,
+        "longitude": 100.509331
+      },
+      {
+        "stop_id": "7249",
+        "sequence": 48,
+        "direction": "outbound",
+        "stop_name": "SK POKOK SENA",
+        "latitude": 6.167614,
+        "longitude": 100.513375
+      },
+      {
+        "stop_id": "7250",
+        "sequence": 49,
+        "direction": "outbound",
+        "stop_name": "KAMPUNG AMAN / PEKAN POKOK SENA",
+        "latitude": 6.168161,
+        "longitude": 100.516808
+      },
+      {
+        "stop_id": "7251",
+        "sequence": 50,
+        "direction": "outbound",
+        "stop_name": "BALAI POLIS POKOK SENA",
+        "latitude": 6.168606,
+        "longitude": 100.518925
+      },
+      {
+        "stop_id": "7252",
+        "sequence": 51,
+        "direction": "outbound",
+        "stop_name": "MASJID AR-RAUDAH",
+        "latitude": 6.172208,
+        "longitude": 100.524525
+      },
+      {
+        "stop_id": "7253",
+        "sequence": 52,
+        "direction": "outbound",
+        "stop_name": "SENA SPORT / KILANG BESI",
+        "latitude": 6.175975,
+        "longitude": 100.528619
+      },
+      {
+        "stop_id": "7254",
+        "sequence": 53,
+        "direction": "outbound",
+        "stop_name": "SM SAINS POKOK SENA",
+        "latitude": 6.1796,
+        "longitude": 100.532439
+      },
+      {
+        "stop_id": "7255",
+        "sequence": 54,
+        "direction": "outbound",
+        "stop_name": "KOMPLEKS ISLAM DARUL ULUM",
+        "latitude": 6.189792,
+        "longitude": 100.542592
+      },
+      {
+        "stop_id": "7256",
+        "sequence": 55,
+        "direction": "outbound",
+        "stop_name": "BUKIT LEREK",
+        "latitude": 6.192078,
+        "longitude": 100.545056
+      },
+      {
+        "stop_id": "7257",
+        "sequence": 56,
+        "direction": "outbound",
+        "stop_name": "KG BUKIT LEREK 2",
+        "latitude": 6.193894,
+        "longitude": 100.547064
+      },
+      {
+        "stop_id": "7258",
+        "sequence": 57,
+        "direction": "outbound",
+        "stop_name": "SIMPANG KUBU / BATU 16",
+        "latitude": 6.203508,
+        "longitude": 100.557586
+      },
+      {
+        "stop_id": "7259",
+        "sequence": 58,
+        "direction": "outbound",
+        "stop_name": "PEJABAT FELCRA BUKIT TAMPOI",
+        "latitude": 6.217494,
+        "longitude": 100.569122
+      },
+      {
+        "stop_id": "7260",
+        "sequence": 59,
+        "direction": "outbound",
+        "stop_name": "MAHAD TAHFIZ ABU BAKAR",
+        "latitude": 6.218933,
+        "longitude": 100.573817
+      },
+      {
+        "stop_id": "7261",
+        "sequence": 60,
+        "direction": "outbound",
+        "stop_name": "SK BUKIT TAMPOI",
+        "latitude": 6.220839,
+        "longitude": 100.577081
+      },
+      {
+        "stop_id": "7262",
+        "sequence": 61,
+        "direction": "outbound",
+        "stop_name": "RUMAH ORANG TUA-TUA BUKIT BETHEL",
+        "latitude": 6.228083,
+        "longitude": 100.583633
+      },
+      {
+        "stop_id": "7263",
+        "sequence": 62,
+        "direction": "outbound",
+        "stop_name": "KG NAKO NAMBUA 1",
+        "latitude": 6.234314,
+        "longitude": 100.588914
+      },
+      {
+        "stop_id": "7264",
+        "sequence": 63,
+        "direction": "outbound",
+        "stop_name": "KG NAKO NAMBUA 2",
+        "latitude": 6.235569,
+        "longitude": 100.591811
+      },
+      {
+        "stop_id": "7265",
+        "sequence": 64,
+        "direction": "outbound",
+        "stop_name": "MASJID TENGKU SHARAFUDDIN BADLISHAH",
+        "latitude": 6.237369,
+        "longitude": 100.593975
+      },
+      {
+        "stop_id": "7266",
+        "sequence": 65,
+        "direction": "outbound",
+        "stop_name": "KOLEJ MARA KUALA NERANG",
+        "latitude": 6.241114,
+        "longitude": 100.597336
+      },
+      {
+        "stop_id": "7268",
+        "sequence": 66,
+        "direction": "outbound",
+        "stop_name": "SMK KUALA NERANG",
+        "latitude": 6.243569,
+        "longitude": 100.598369
+      },
+      {
+        "stop_id": "7267",
+        "sequence": 67,
+        "direction": "outbound",
+        "stop_name": "TAMAN BELIMBING",
+        "latitude": 6.245106,
+        "longitude": 100.600072
+      },
+      {
+        "stop_id": "7269",
+        "sequence": 68,
+        "direction": "outbound",
+        "stop_name": "KEMAS",
+        "latitude": 6.248572,
+        "longitude": 100.603169
+      },
+      {
+        "stop_id": "7270",
+        "sequence": 69,
+        "direction": "outbound",
+        "stop_name": "SMK DATO SHEIKH AHMAD",
+        "latitude": 6.251228,
+        "longitude": 100.60585
+      },
+      {
+        "stop_id": "7271",
+        "sequence": 70,
+        "direction": "outbound",
+        "stop_name": "PEJABAT PEKHIDMATAN VETERINAR DAERAH PADANG TERAP",
+        "latitude": 6.253233,
+        "longitude": 100.607797
+      },
+      {
+        "stop_id": "7272",
+        "sequence": 71,
+        "direction": "outbound",
+        "stop_name": "PEKAN KUALA NERANG",
+        "latitude": 6.255489,
+        "longitude": 100.610064
+      },
+      {
+        "stop_id": "7103",
+        "sequence": 72,
+        "direction": "outbound",
+        "stop_name": "STESEN BAS KUALA NERANG",
+        "latitude": 6.257708,
+        "longitude": 100.610325
+      },
+      {
+        "stop_id": "7103",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "STESEN BAS KUALA NERANG",
+        "latitude": 6.257708,
+        "longitude": 100.610325
+      },
+      {
+        "stop_id": "7272",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "PEKAN KUALA NERANG",
+        "latitude": 6.255489,
+        "longitude": 100.610064
+      },
+      {
+        "stop_id": "7271",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "PEJABAT PEKHIDMATAN VETERINAR DAERAH PADANG TERAP",
+        "latitude": 6.253233,
+        "longitude": 100.607797
+      },
+      {
+        "stop_id": "7270",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "SMK DATO SHEIKH AHMAD",
+        "latitude": 6.251228,
+        "longitude": 100.60585
+      },
+      {
+        "stop_id": "7269",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "KEMAS",
+        "latitude": 6.248572,
+        "longitude": 100.603169
+      },
+      {
+        "stop_id": "7267",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "TAMAN BELIMBING",
+        "latitude": 6.245106,
+        "longitude": 100.600072
+      },
+      {
+        "stop_id": "7268",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "SMK KUALA NERANG",
+        "latitude": 6.243569,
+        "longitude": 100.598369
+      },
+      {
+        "stop_id": "7266",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "KOLEJ MARA KUALA NERANG",
+        "latitude": 6.241114,
+        "longitude": 100.597336
+      },
+      {
+        "stop_id": "7265",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "MASJID TENGKU SHARAFUDDIN BADLISHAH",
+        "latitude": 6.237369,
+        "longitude": 100.593975
+      },
+      {
+        "stop_id": "7264",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "KG NAKO NAMBUA 2",
+        "latitude": 6.235569,
+        "longitude": 100.591811
+      },
+      {
+        "stop_id": "7263",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "KG NAKO NAMBUA 1",
+        "latitude": 6.234314,
+        "longitude": 100.588914
+      },
+      {
+        "stop_id": "7262",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "RUMAH ORANG TUA-TUA BUKIT BETHEL",
+        "latitude": 6.228083,
+        "longitude": 100.583633
+      },
+      {
+        "stop_id": "7261",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "SK BUKIT TAMPOI",
+        "latitude": 6.220839,
+        "longitude": 100.577081
+      },
+      {
+        "stop_id": "7260",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "MAHAD TAHFIZ ABU BAKAR",
+        "latitude": 6.218933,
+        "longitude": 100.573817
+      },
+      {
+        "stop_id": "7259",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "PEJABAT FELCRA BUKIT TAMPOI",
+        "latitude": 6.217494,
+        "longitude": 100.569122
+      },
+      {
+        "stop_id": "7258",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "SIMPANG KUBU / BATU 16",
+        "latitude": 6.203508,
+        "longitude": 100.557586
+      },
+      {
+        "stop_id": "7257",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "KG BUKIT LEREK 2",
+        "latitude": 6.193894,
+        "longitude": 100.547064
+      },
+      {
+        "stop_id": "7256",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "BUKIT LEREK",
+        "latitude": 6.192078,
+        "longitude": 100.545056
+      },
+      {
+        "stop_id": "7255",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "KOMPLEKS ISLAM DARUL ULUM",
+        "latitude": 6.189792,
+        "longitude": 100.542592
+      },
+      {
+        "stop_id": "7254",
+        "sequence": 20,
+        "direction": "inbound",
+        "stop_name": "SM SAINS POKOK SENA",
+        "latitude": 6.1796,
+        "longitude": 100.532439
+      },
+      {
+        "stop_id": "7253",
+        "sequence": 21,
+        "direction": "inbound",
+        "stop_name": "SENA SPORT / KILANG BESI",
+        "latitude": 6.175975,
+        "longitude": 100.528619
+      },
+      {
+        "stop_id": "7252",
+        "sequence": 22,
+        "direction": "inbound",
+        "stop_name": "MASJID AR-RAUDAH",
+        "latitude": 6.172208,
+        "longitude": 100.524525
+      },
+      {
+        "stop_id": "7251",
+        "sequence": 23,
+        "direction": "inbound",
+        "stop_name": "BALAI POLIS POKOK SENA",
+        "latitude": 6.168606,
+        "longitude": 100.518925
+      },
+      {
+        "stop_id": "7250",
+        "sequence": 24,
+        "direction": "inbound",
+        "stop_name": "KAMPUNG AMAN / PEKAN POKOK SENA",
+        "latitude": 6.168161,
+        "longitude": 100.516808
+      },
+      {
+        "stop_id": "7249",
+        "sequence": 25,
+        "direction": "inbound",
+        "stop_name": "SK POKOK SENA",
+        "latitude": 6.167614,
+        "longitude": 100.513375
+      },
+      {
+        "stop_id": "7248",
+        "sequence": 26,
+        "direction": "inbound",
+        "stop_name": "JABATAN PENDAFTARAN NEGARA",
+        "latitude": 6.167047,
+        "longitude": 100.509331
+      },
+      {
+        "stop_id": "7247",
+        "sequence": 27,
+        "direction": "inbound",
+        "stop_name": "BATU 11 / PASARAYA K CERIA POKOK SENA",
+        "latitude": 6.166231,
+        "longitude": 100.499206
+      },
+      {
+        "stop_id": "7246",
+        "sequence": 28,
+        "direction": "inbound",
+        "stop_name": "KILANG PAPAN BEST PRODUCT",
+        "latitude": 6.162869,
+        "longitude": 100.48735
+      },
+      {
+        "stop_id": "7245",
+        "sequence": 29,
+        "direction": "inbound",
+        "stop_name": "BHP BATU 9",
+        "latitude": 6.161189,
+        "longitude": 100.481822
+      },
+      {
+        "stop_id": "7244",
+        "sequence": 30,
+        "direction": "inbound",
+        "stop_name": "SK JABI",
+        "latitude": 6.159114,
+        "longitude": 100.476131
+      },
+      {
+        "stop_id": "7243",
+        "sequence": 31,
+        "direction": "inbound",
+        "stop_name": "SIMPANG KEBUN 500 / TAMAN INDAH",
+        "latitude": 6.156233,
+        "longitude": 100.470181
+      },
+      {
+        "stop_id": "7242",
+        "sequence": 32,
+        "direction": "inbound",
+        "stop_name": "SENTAP / KILANG SCS",
+        "latitude": 6.153581,
+        "longitude": 100.464192
+      },
+      {
+        "stop_id": "7241",
+        "sequence": 33,
+        "direction": "inbound",
+        "stop_name": "KG TANJUNG MUSANG",
+        "latitude": 6.149128,
+        "longitude": 100.451919
+      },
+      {
+        "stop_id": "7240",
+        "sequence": 34,
+        "direction": "inbound",
+        "stop_name": "ESTET PADI PADANG LANGGAR",
+        "latitude": 6.146861,
+        "longitude": 100.441142
+      },
+      {
+        "stop_id": "7239",
+        "sequence": 35,
+        "direction": "inbound",
+        "stop_name": "SJK(C) TAI CHONG",
+        "latitude": 6.145692,
+        "longitude": 100.432767
+      },
+      {
+        "stop_id": "7238",
+        "sequence": 36,
+        "direction": "inbound",
+        "stop_name": "PEKAN LANGGAR",
+        "latitude": 6.145878,
+        "longitude": 100.431564
+      },
+      {
+        "stop_id": "7237",
+        "sequence": 37,
+        "direction": "inbound",
+        "stop_name": "MAKAM DIRAJA LANGGAR",
+        "latitude": 6.146606,
+        "longitude": 100.428419
+      },
+      {
+        "stop_id": "7236",
+        "sequence": 38,
+        "direction": "inbound",
+        "stop_name": "KLINIK KESIHATAN LANGGAR",
+        "latitude": 6.147333,
+        "longitude": 100.425378
+      },
+      {
+        "stop_id": "7235",
+        "sequence": 39,
+        "direction": "inbound",
+        "stop_name": "MASJID NURUL IHSAN / TAMAN SERI KOTA",
+        "latitude": 6.148392,
+        "longitude": 100.420983
+      },
+      {
+        "stop_id": "7234",
+        "sequence": 40,
+        "direction": "inbound",
+        "stop_name": "TAMAN AMIRA",
+        "latitude": 6.149586,
+        "longitude": 100.415603
+      },
+      {
+        "stop_id": "7233",
+        "sequence": 41,
+        "direction": "inbound",
+        "stop_name": "MASJID AL BADAR / TAMAN AWANA",
+        "latitude": 6.150206,
+        "longitude": 100.413261
+      },
+      {
+        "stop_id": "7232",
+        "sequence": 42,
+        "direction": "inbound",
+        "stop_name": "SHELL JALAN LANGGAR",
+        "latitude": 6.150783,
+        "longitude": 100.409758
+      },
+      {
+        "stop_id": "7231",
+        "sequence": 43,
+        "direction": "inbound",
+        "stop_name": "HOSPITAL SULTANAH BAHIYAH",
+        "latitude": 6.150844,
+        "longitude": 100.407547
+      },
+      {
+        "stop_id": "7230",
+        "sequence": 44,
+        "direction": "inbound",
+        "stop_name": "TAMAN SERI ASTANA",
+        "latitude": 6.150767,
+        "longitude": 100.404081
+      },
+      {
+        "stop_id": "7229",
+        "sequence": 45,
+        "direction": "inbound",
+        "stop_name": "TAMAN PULAI JAYA",
+        "latitude": 6.149228,
+        "longitude": 100.399758
+      },
+      {
+        "stop_id": "7228",
+        "sequence": 46,
+        "direction": "inbound",
+        "stop_name": "TAMAN PUSPA KENCANA",
+        "latitude": 6.144631,
+        "longitude": 100.39485
+      },
+      {
+        "stop_id": "7227",
+        "sequence": 47,
+        "direction": "inbound",
+        "stop_name": "TAMAN BAYU BARU",
+        "latitude": 6.139897,
+        "longitude": 100.392356
+      },
+      {
+        "stop_id": "7226",
+        "sequence": 48,
+        "direction": "inbound",
+        "stop_name": "TAMAN JAYA",
+        "latitude": 6.136458,
+        "longitude": 100.390892
+      },
+      {
+        "stop_id": "7225",
+        "sequence": 49,
+        "direction": "inbound",
+        "stop_name": "SK SULTANAH ASMA",
+        "latitude": 6.134097,
+        "longitude": 100.389969
+      },
+      {
+        "stop_id": "7224",
+        "sequence": 50,
+        "direction": "inbound",
+        "stop_name": "MASJID AL BUKHARY",
+        "latitude": 6.13283,
+        "longitude": 100.389475
+      },
+      {
+        "stop_id": "7223",
+        "sequence": 51,
+        "direction": "inbound",
+        "stop_name": "SJK(C) KEE CHEE",
+        "latitude": 6.126953,
+        "longitude": 100.385531
+      },
+      {
+        "stop_id": "7222",
+        "sequence": 52,
+        "direction": "inbound",
+        "stop_name": "SEKOLAH RENDAH AN NAJAAH",
+        "latitude": 6.122781,
+        "longitude": 100.38255
+      },
+      {
+        "stop_id": "7221",
+        "sequence": 53,
+        "direction": "inbound",
+        "stop_name": "SMK SULTANAH ASMA / MASJID DERGA",
+        "latitude": 6.120003,
+        "longitude": 100.380528
+      },
+      {
+        "stop_id": "7220",
+        "sequence": 54,
+        "direction": "inbound",
+        "stop_name": "BATU 1",
+        "latitude": 6.117228,
+        "longitude": 100.373303
+      },
+      {
+        "stop_id": "7127",
+        "sequence": 55,
+        "direction": "inbound",
+        "stop_name": "PEKAN RABU",
+        "latitude": 6.117289,
+        "longitude": 100.367619
+      },
+      {
+        "stop_id": "7191",
+        "sequence": 56,
+        "direction": "inbound",
+        "stop_name": "BSN PEKAN RABU",
+        "latitude": 6.118964,
+        "longitude": 100.368544
+      },
+      {
+        "stop_id": "7192",
+        "sequence": 57,
+        "direction": "inbound",
+        "stop_name": "OPP IPD KOTA SETAR",
+        "latitude": 6.120761,
+        "longitude": 100.369717
+      },
+      {
+        "stop_id": "7176",
+        "sequence": 58,
+        "direction": "inbound",
+        "stop_name": "UKIR MALL",
+        "latitude": 6.122114,
+        "longitude": 100.370653
+      },
+      {
+        "stop_id": "7175",
+        "sequence": 59,
+        "direction": "inbound",
+        "stop_name": "WISMA PKNK",
+        "latitude": 6.135511,
+        "longitude": 100.373011
+      },
+      {
+        "stop_id": "7124",
+        "sequence": 60,
+        "direction": "inbound",
+        "stop_name": "WISMA KANCUT",
+        "latitude": 6.128478,
+        "longitude": 100.367597
+      },
+      {
+        "stop_id": "7123",
+        "sequence": 61,
+        "direction": "inbound",
+        "stop_name": "BAKAR BATA",
+        "latitude": 6.131519,
+        "longitude": 100.368314
+      },
+      {
+        "stop_id": "7122",
+        "sequence": 62,
+        "direction": "inbound",
+        "stop_name": "STADIUM DARUL AMAN 2",
+        "latitude": 6.134444,
+        "longitude": 100.369078
+      },
+      {
+        "stop_id": "7121",
+        "sequence": 63,
+        "direction": "inbound",
+        "stop_name": "STADIUM DARUL AMAN",
+        "latitude": 6.136389,
+        "longitude": 100.369689
+      },
+      {
+        "stop_id": "7120",
+        "sequence": 64,
+        "direction": "inbound",
+        "stop_name": "KOMPLEKS SUKAN",
+        "latitude": 6.137972,
+        "longitude": 100.370094
+      },
+      {
+        "stop_id": "7119",
+        "sequence": 65,
+        "direction": "inbound",
+        "stop_name": "HOSPITAL ALOR SETAR",
+        "latitude": 6.142819,
+        "longitude": 100.370392
+      },
+      {
+        "stop_id": "7117",
+        "sequence": 66,
+        "direction": "inbound",
+        "stop_name": "STOR JKR",
+        "latitude": 6.143683,
+        "longitude": 100.3694
+      },
+      {
+        "stop_id": "7118",
+        "sequence": 67,
+        "direction": "inbound",
+        "stop_name": "GIAT MARA",
+        "latitude": 6.143364,
+        "longitude": 100.366106
+      },
+      {
+        "stop_id": "7116",
+        "sequence": 68,
+        "direction": "inbound",
+        "stop_name": "KG LUBUK PERINGGI",
+        "latitude": 6.143336,
+        "longitude": 100.364103
+      },
+      {
+        "stop_id": "7115",
+        "sequence": 69,
+        "direction": "inbound",
+        "stop_name": "TAMAN WIRA",
+        "latitude": 6.143017,
+        "longitude": 100.362864
+      },
+      {
+        "stop_id": "7114",
+        "sequence": 70,
+        "direction": "inbound",
+        "stop_name": "MEDAN SELERA TAMAN WIRA MERGONG",
+        "latitude": 6.142911,
+        "longitude": 100.360075
+      },
+      {
+        "stop_id": "7113",
+        "sequence": 71,
+        "direction": "inbound",
+        "stop_name": "MASJID AL RAHMAH",
+        "latitude": 6.1426,
+        "longitude": 100.356758
+      },
+      {
+        "stop_id": "7101",
+        "sequence": 72,
+        "direction": "inbound",
+        "stop_name": "TERMINAL SHAHAB PERDANA",
+        "latitude": 6.140289,
+        "longitude": 100.354178
+      }
+    ]
+  }
+]

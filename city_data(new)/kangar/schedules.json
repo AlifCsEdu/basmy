@@ -1,0 +1,809 @@
+[
+  {
+    "route_code": "R10",
+    "title": "KANGAR - CHANGLUN",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI KANGAR",
+            "direction": "outbound",
+            "stop_id": "4278",
+            "times": [
+              "06:45",
+              "07:45",
+              "08:45",
+              "09:45",
+              "10:45",
+              "11:45",
+              "12:45",
+              "13:45",
+              "14:45",
+              "15:45",
+              "16:45",
+              "17:45",
+              "18:45",
+              "19:45"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL CHANGLUN",
+            "direction": "inbound",
+            "stop_id": "4283",
+            "times": [
+              "06:45",
+              "07:45",
+              "08:45",
+              "09:45",
+              "10:45",
+              "11:45",
+              "12:45",
+              "13:45",
+              "14:45",
+              "15:45",
+              "16:45",
+              "17:45",
+              "18:45",
+              "19:45"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI KANGAR",
+            "direction": "outbound",
+            "stop_id": "4278",
+            "times": [
+              "06:45",
+              "07:45",
+              "08:45",
+              "09:45",
+              "10:45",
+              "11:45",
+              "12:45",
+              "13:45",
+              "14:45",
+              "15:45",
+              "16:45",
+              "17:45",
+              "18:45",
+              "19:45"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL CHANGLUN",
+            "direction": "inbound",
+            "stop_id": "4283",
+            "times": [
+              "06:45",
+              "07:45",
+              "08:45",
+              "09:45",
+              "10:45",
+              "11:45",
+              "12:45",
+              "13:45",
+              "14:45",
+              "15:45",
+              "16:45",
+              "17:45",
+              "18:45",
+              "19:45"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "R102",
+    "title": "KANGAR - KILANG GULA",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI KANGAR",
+            "direction": "outbound",
+            "stop_id": "4278",
+            "times": [
+              "06:45",
+              "08:15",
+              "09:45",
+              "11:15",
+              "12:45",
+              "14:15",
+              "15:45",
+              "17:15",
+              "18:45"
+            ]
+          },
+          {
+            "label": "Inbound - HENTIAN PERUMAHAN KILANG GULA",
+            "direction": "inbound",
+            "stop_id": "4280",
+            "times": [
+              "06:45",
+              "08:15",
+              "09:45",
+              "11:15",
+              "12:45",
+              "14:15",
+              "15:45",
+              "17:15",
+              "18:45"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI KANGAR",
+            "direction": "outbound",
+            "stop_id": "4278",
+            "times": [
+              "06:45",
+              "08:15",
+              "09:45",
+              "11:15",
+              "12:45",
+              "14:15",
+              "15:45",
+              "17:15",
+              "18:45"
+            ]
+          },
+          {
+            "label": "Inbound - HENTIAN PERUMAHAN KILANG GULA",
+            "direction": "inbound",
+            "stop_id": "4280",
+            "times": [
+              "06:45",
+              "08:15",
+              "09:45",
+              "11:15",
+              "12:45",
+              "14:15",
+              "15:45",
+              "17:15",
+              "18:45"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "R104",
+    "title": "TERMINAL BUKIT LAGI - FELDA CHUPING",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI",
+            "direction": "outbound",
+            "stop_id": "6343",
+            "times": [
+              "06:30",
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30"
+            ]
+          },
+          {
+            "label": "Inbound - HENTIAN MASJID NURUL HUDA",
+            "direction": "inbound",
+            "stop_id": "6344",
+            "times": [
+              "06:30",
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI",
+            "direction": "outbound",
+            "stop_id": "6343",
+            "times": [
+              "06:30",
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30"
+            ]
+          },
+          {
+            "label": "Inbound - HENTIAN MASJID NURUL HUDA",
+            "direction": "inbound",
+            "stop_id": "6344",
+            "times": [
+              "06:30",
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "R105",
+    "title": "TERMINAL PADANG BESAR-KAKI BUKIT-TERMINAL PADANG BESAR",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - KTM PADANG BESAR A",
+            "direction": "outbound",
+            "stop_id": "6406",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - KTM PADANG BESAR A",
+            "direction": "outbound",
+            "stop_id": "6406",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "R11",
+    "title": "KANGAR - PADANG BESAR",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI KANGAR",
+            "direction": "outbound",
+            "stop_id": "4278",
+            "times": [
+              "06:00",
+              "07:30",
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL PADANG BESAR PERLIS",
+            "direction": "inbound",
+            "stop_id": "4284",
+            "times": [
+              "06:00",
+              "07:30",
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI KANGAR",
+            "direction": "outbound",
+            "stop_id": "4278",
+            "times": [
+              "06:00",
+              "07:30",
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL PADANG BESAR PERLIS",
+            "direction": "inbound",
+            "stop_id": "4284",
+            "times": [
+              "06:00",
+              "07:30",
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "R12",
+    "title": "KANGAR - KUALA PERLIS",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI KANGAR",
+            "direction": "outbound",
+            "stop_id": "4278",
+            "times": [
+              "06:30",
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00"
+            ]
+          },
+          {
+            "label": "Inbound - HENTIAN KAMPUNG SEBERANG RAMAI",
+            "direction": "inbound",
+            "stop_id": "4285",
+            "times": [
+              "06:30",
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI KANGAR",
+            "direction": "outbound",
+            "stop_id": "4278",
+            "times": [
+              "06:30",
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00"
+            ]
+          },
+          {
+            "label": "Inbound - HENTIAN KAMPUNG SEBERANG RAMAI",
+            "direction": "inbound",
+            "stop_id": "4285",
+            "times": [
+              "06:30",
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "R13",
+    "title": "KANGAR - ALOR SETAR VIA KUALA SANGLANG",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI KANGAR",
+            "direction": "outbound",
+            "stop_id": "4278",
+            "times": [
+              "06:15",
+              "08:00",
+              "09:45",
+              "11:30",
+              "13:15",
+              "15:00",
+              "16:45",
+              "18:30",
+              "20:15"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL BAS SHAHAB PERDANA",
+            "direction": "inbound",
+            "stop_id": "15611",
+            "times": [
+              "06:15",
+              "08:00",
+              "09:45",
+              "11:30",
+              "13:15",
+              "15:00",
+              "16:45",
+              "18:30",
+              "20:15"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI KANGAR",
+            "direction": "outbound",
+            "stop_id": "4278",
+            "times": [
+              "06:15",
+              "08:00",
+              "09:45",
+              "11:30",
+              "13:15",
+              "15:00",
+              "16:45",
+              "18:30",
+              "20:15"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL BAS SHAHAB PERDANA",
+            "direction": "inbound",
+            "stop_id": "15611",
+            "times": [
+              "06:15",
+              "08:00",
+              "09:45",
+              "11:30",
+              "13:15",
+              "15:00",
+              "16:45",
+              "18:30",
+              "20:15"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "R14",
+    "title": "KANGAR - ALOR SETAR VIA JITRA",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI KANGAR",
+            "direction": "outbound",
+            "stop_id": "4278",
+            "times": [
+              "06:00",
+              "07:15",
+              "08:30",
+              "09:45",
+              "11:00",
+              "12:15",
+              "13:30",
+              "14:45",
+              "16:00",
+              "17:15",
+              "18:30",
+              "19:45"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL BAS SHAHAB PERDANA",
+            "direction": "inbound",
+            "stop_id": "15611",
+            "times": [
+              "06:00",
+              "07:15",
+              "08:30",
+              "09:45",
+              "11:00",
+              "12:15",
+              "13:30",
+              "14:45",
+              "16:00",
+              "17:15",
+              "18:30",
+              "19:45"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BUKIT LAGI KANGAR",
+            "direction": "outbound",
+            "stop_id": "4278",
+            "times": [
+              "06:00",
+              "07:15",
+              "08:30",
+              "09:45",
+              "11:00",
+              "12:15",
+              "13:30",
+              "14:45",
+              "16:00",
+              "17:15",
+              "18:30",
+              "19:45"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL BAS SHAHAB PERDANA",
+            "direction": "inbound",
+            "stop_id": "15611",
+            "times": [
+              "06:00",
+              "07:15",
+              "08:30",
+              "09:45",
+              "11:00",
+              "12:15",
+              "13:30",
+              "14:45",
+              "16:00",
+              "17:15",
+              "18:30",
+              "19:45"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "R15",
+    "title": "ALOR SETAR - UUM SINTOK VIA JITRA",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BAS SHAHAB PERDANA",
+            "direction": "outbound",
+            "stop_id": "15611",
+            "times": [
+              "06:30",
+              "09:00",
+              "11:30",
+              "14:00",
+              "16:30",
+              "19:00"
+            ]
+          },
+          {
+            "label": "Inbound - HENTIAN UUM SINTOK",
+            "direction": "inbound",
+            "stop_id": "4286",
+            "times": [
+              "06:30",
+              "09:00",
+              "11:30",
+              "14:00",
+              "16:30",
+              "19:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL BAS SHAHAB PERDANA",
+            "direction": "outbound",
+            "stop_id": "15611",
+            "times": [
+              "06:30",
+              "09:00",
+              "11:30",
+              "14:00",
+              "16:30",
+              "19:00"
+            ]
+          },
+          {
+            "label": "Inbound - HENTIAN UUM SINTOK",
+            "direction": "inbound",
+            "stop_id": "4286",
+            "times": [
+              "06:30",
+              "09:00",
+              "11:30",
+              "14:00",
+              "16:30",
+              "19:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  }
+]

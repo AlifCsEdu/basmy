@@ -1,0 +1,747 @@
+[
+  {
+    "route_code": "A100",
+    "title": "A100LOOP - BANDARAYA IPOH",
+    "variants": [
+      {
+        "variant_id": "A100",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "PAS F KOH IM Y .",
+            "times": [
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:00",
+              "09:30",
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "12:30"
+            ]
+          },
+          {
+            "label": "(PUSINGAN)",
+            "times": [
+              "13:30",
+              "04:00",
+              "14:30",
+              "15:00",
+              "15:30",
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "raw_text": "Bandaraya Ipoh\nFeeder (Loop)\n_ - - =\nf t wy\nPun Sg A J eo 4 re\n} PIS — ) me\nSIULY GPRS A ma Ea ae ;\nAY P Ly / . P \\ woos ° 7\n. ~~} p , & a\nPara t - ny sa . \\. ~ —\npa Wa o NAN 2. }\n“tf } Sy SN / : je\n. ; lata / SE ey i P\n° f Wa py.\nre wna == 2 - 2 .\n\\\\) ° { ie i aah) gg <= a J\ni 7 D 1-4 4 ey\nAna 40 of ~ 1 *\nH J - a 2 : pg. .*\nC ri ° LAN ° car 2 -\nP on: Omer: - ea\n| a - IN. de 7 ; =\nP, ALL ° on\n° P a Oy,\nA a of “Ss ° 2 ! A\nPapa FF 8 ) per en\nPas © f Koh im Y .\nPergi-Batk\n(Pusingan)\nISNIN - AHAD\n06 30 13 30\n07 00 400\n07 30 1430\n08 00 15 00\n08 30 15 30\n0900 1600\n0930 16 30\n10 00 1700\n10 30 17 30\n1100 18.00\n1130 18 30\n1200 1900\n1230 1930\n1300\nBAS =MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A100\\A100.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A101A",
+    "title": "A101ALOOP - MEDAN KIDD - BERCHAM VIA TAMAN IPOH",
+    "variants": [
+      {
+        "variant_id": "A101A",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "PS / EE OTE LP",
+            "times": []
+          },
+          {
+            "label": "F ETN AL A AES",
+            "times": []
+          }
+        ],
+        "raw_text": "Medan Kidd © Bercham\nvia Taman Ipoh (Loop)\nSENG ARS DEAT SS gun NA =\namet fo.\nAl f Kea KA -. =e ies denda y a=)\nPs / ‘ee ote LP\nf etn © Al a aes\nPergi-Bakk\nISNIN - AHAD\n06 00\n08 00\n1000\n1200\n400\n1600\n1800\n20 00\nBAS: +MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A101A\\A101A.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A101B",
+    "title": "A101BLOOP - MEDAN KIDD - BERCHAM VIA KAMPUNG SIMEE",
+    "variants": [
+      {
+        "variant_id": "A101B",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "A. ME D DAK AN J BATASAN",
+            "times": []
+          },
+          {
+            "label": "(PUSINGAN)",
+            "times": []
+          }
+        ],
+        "raw_text": "Medan Kidd © Bercham\nvia Kampung Simee (Loop)\nIS Pod x Hi Pa tote, D ng ape\n(5 ‘ me < ees, A\ner xauey a ae. . ae oo kep\na. me D dak an J Batasan\nPergi-Bakk\n(Pusingan)\nISNIN - AHAD\n0700\n0900\n1100\n13 00\n1500\n700\n1900\n2100\nBAS: +MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A101B\\A101B.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A102",
+    "title": "A102LOOP - MEDAN KIDD - MANJOI - BUNTONG",
+    "variants": [
+      {
+        "variant_id": "A102",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "/ IF ASS",
+            "times": []
+          },
+          {
+            "label": "(PUSINGAN)",
+            "times": []
+          }
+        ],
+        "raw_text": "A ...\nMedan Kidd @ Manjoi\n@ Buntong (Loop)\nwe , D\nLees NEAR A\nAn fo = se S ~Y |\naS ~ o\nof ee Ve\nVac ~2 / °\nfoie rs. 7\nA PU PS or.\nBean \\ or : °\n: 9 nd fen © 4\nOf A an TA { IL Up, at aad\n?\n° hen = .\nP a P o A ab HS Pan a A —\n[ | | ea AK ey ee -\na aa a: AA\n= es > 2) D\nfas = ae 7 BPS\n: / If = ASS\n° = ° pa, b feel 3 eat\nssc eo mek hey = ADE) 7 eee as\nPergi-Babk\n(Pusingan)\nISNIN - AHAD\n06 05\n0705\n0805\n0905\n1005\n105\n1205\n13 05\n40S\n1505\n1605\n705\n1805\n1905\n20 05\nBAS: MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A102\\A102.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A103",
+    "title": "A103LOOP - MEDAN KIDD - TAMAN CEMPAKA",
+    "variants": [
+      {
+        "variant_id": "A103",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "PE ER YEAR ALL VR SF ERE EL",
+            "times": []
+          },
+          {
+            "label": "(PUSINGAN)",
+            "times": []
+          }
+        ],
+        "raw_text": "Medan Kidd © Taman Cempaka\n© Ampang\n~ oN AR 1\n- f < oe} jf —- p o\n/ —_ = aN ° - kg\nAN ro 2 fi SN 4° ° °\n? 4 NN da\n| ey 3 ? SN °\nee) he gad ° Bi ices, D\n° >, ee E\nI vey eee ° rae SA\n2\n7 Ke aa ° A' Pa Fs N\na lo SS -\n~ “se T\n7, 2 oS NS 7 = a\nZ af = J Pin <3 a ae eae,\n7S = a 7 o\\> a” SY ne tL,\nI faa BS C = N EASE “lites\n- at SU ° ~~ ise J 23 eo 5 1\na. Bn ag : x LE JSS '\n[jase / = Ye NE Ja ‘\n=} pensan Dia nen Cy A 2 fea\npe er year all vr SF ere el :\nPergi-Bahk\n(Pusingan)\nISNIN - AHAD\n05 55\n0655\n0755\n0855\n0955\n1055\n155\n1255\n1355\n455\n15 55\n16 55\n755\n1B 55S\n1955\nBAS: MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A103\\A103.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A30A",
+    "title": "A30AMEDAN KIDD - TERMINAL MERU RAYA",
+    "variants": [
+      {
+        "variant_id": "A30A",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "MEDAN KIDD",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "01:00",
+              "12:00",
+              "13:00",
+              "04:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00"
+            ]
+          },
+          {
+            "label": "TERMINAL MERU RAYA",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "04:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00"
+            ]
+          }
+        ],
+        "raw_text": "Medan Kidd ©\nTerminal Meru Raya\n2 S / pre . 4 oe\nScales al =, ae: 3 Ala? a\n\nPergi Bahk\n\n(Outbound) (Inbound)\n\nISNIN - AHAD\n0600 0600\n0700 0700\n08 00 0800\n0900 0900\n1000 1000\n100 1100\n1200 1200\n13 00 1300\n“400 400\n15 00 1500\n1600 1600\n1700 1700\n1800 1800\n19.00 1900\nBAS: MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A30A\\A30A.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A30B",
+    "title": "A30BMEDAN KIDD - TERMINAL AMAN JAYA - CHEMOR",
+    "variants": [
+      {
+        "variant_id": "A30B",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "A LG P LA",
+            "times": [
+              "06:00",
+              "07:20",
+              "08:40",
+              "10:00",
+              "01:20",
+              "12:40",
+              "14:00",
+              "15:20",
+              "16:40",
+              "18:00"
+            ]
+          },
+          {
+            "label": "AO /",
+            "times": [
+              "06:00",
+              "07:20",
+              "08:40",
+              "10:00",
+              "01:20",
+              "12:40",
+              "14:00",
+              "15:20",
+              "16:40",
+              "18:00"
+            ]
+          }
+        ],
+        "raw_text": "Medan Kidd © Terminal Meru Raya\n© Chemor\nD © aa “s\n\\ Ss ars | oz\nj °\n\\ yaar a AG: an | =~ of\nr, / °\na en / =\n° : ;\n‘4 / oe °\na Lg P La\n4 “3 BES ak ne 2 ES ©\nao / ~ °\nta ata o | og “ \\4e x |\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n06 00 0600\n07 20 07 20\n08.40 08 40\n10 00 1000\n120 120\n1240 1240\n14.00 1400\n15 20 15 20\n16 40 16 40\n18.00 18.00\nBAS: MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A30B\\A30B.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A31A",
+    "title": "A31AMEDAN KIDD - KUALA KANGSAR VIA JALAN PANGLIMA BUKIT GANTANG WAHAB",
+    "variants": [
+      {
+        "variant_id": "A31A",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "A A ES AAN A",
+            "times": [
+              "06:00",
+              "07:20",
+              "08:40",
+              "10:00",
+              "01:20",
+              "12:40",
+              "04:00",
+              "15:20",
+              "16:40",
+              "18:00"
+            ]
+          },
+          {
+            "label": "MS (KEEMEDE / - A D",
+            "times": [
+              "06:00",
+              "07:20",
+              "08:40",
+              "10:00",
+              "01:20",
+              "12:40",
+              "04:00",
+              "15:20",
+              "16:40",
+              "18:00"
+            ]
+          }
+        ],
+        "raw_text": "Medan Kidd © Kuala Kangsar\nvia Jalan Panglima Bukit Gantang Wahab\nN n A TA Ons\n=< eet ~ ee\n\\ Xs D of\neee yo wna Pa ~ PE Wie\n~ A a eS aan a\nmS\" (Keemede / - ‘a D =\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n0600 0600\n0720 0720\n0840 08 40\n10 00 10 00\n120 120\n1240 1240\n400 400\n15 20 15 20\n16 40 1640\n1800 1800\nBAS +MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A31A\\A31A.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A31B",
+    "title": "A31BMEDAN KIDD - KUALA KANGSAR VIA JALAN TUN ABDUL RAZAK",
+    "variants": [
+      {
+        "variant_id": "A31B",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "A ES I AE A G",
+            "times": [
+              "06:40",
+              "08:00",
+              "09:20",
+              "10:40",
+              "12:00",
+              "13:20",
+              "16:00",
+              "17:20",
+              "20:00"
+            ]
+          },
+          {
+            "label": "SAD MEME LOR)",
+            "times": [
+              "06:40",
+              "08:00",
+              "09:20",
+              "10:40",
+              "12:00",
+              "13:20",
+              "16:00",
+              "17:20",
+              "20:00"
+            ]
+          }
+        ],
+        "raw_text": "Medan Kidd © Kuala Kangsar\nvia Jalan Tun Abdul Razak\nP “> <@ One\na Ee eax\nVeanme tere IDA a\n“Sam ie Nor\nseen get tame © ws eden Lice wae = Oreo tac\nPCY, Vee \\ a\nA es i ae a g\n\n\"Sad Meme \" } Lor)\n\nPergi Bahk\n(Outbound) (Inbound)\n\nISNIN - AHAD\n\n0640 0640\n\n0800 08 00\n\n09 20 09 20\n\n10 40 1040\n\n1200 1200\n\n13 20 13 20\n\nM40 MA\n\n1600 1600\n\n17 20 17 20\n\n2000 20 00\n\nBAS: MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A31B\\A31B.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A31X",
+    "title": "A31XMEDAN KIDD - KANTHAN VIA JALAN PANGLIMA BUKIT GANTANG WAHAB",
+    "variants": [
+      {
+        "variant_id": "A31X",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "E P",
+            "times": [
+              "19:20"
+            ]
+          },
+          {
+            "label": "SSA ONLI F LG",
+            "times": [
+              "06:00"
+            ]
+          }
+        ],
+        "raw_text": "Medan Kidd © Chemor\nvia Jalan Panglima Bukit Gantang Wahab\n| RE Mads\nM4 4 a\naS ° gn A oye\nWe ee,\nf \\ i\nwe 2\né : P\nA , jg 3\". foo oN\n- <0 5 / 7 ae q 3 \") a X\nssa onli °f LG\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n1920 06 00\nBAS: MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A31X\\A31X.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A32",
+    "title": "A32MEDAN KIDD - BECHAM - TANJONG RAMBUTAN",
+    "variants": [
+      {
+        "variant_id": "A32",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "PEG GA",
+            "times": [
+              "06:05",
+              "07:05",
+              "08:05",
+              "09:05",
+              "10:05",
+              "01:05",
+              "12:08",
+              "13:05",
+              "04:05",
+              "15:05",
+              "16:05",
+              "17:05",
+              "18:05",
+              "19:05",
+              "20:05"
+            ]
+          },
+          {
+            "label": "DAN. A SHEE AA SY ETE",
+            "times": [
+              "06:05",
+              "07:05",
+              "08:05",
+              "09:05",
+              "10:05",
+              "01:05",
+              "12:05",
+              "13:05",
+              "04:05",
+              "15:05",
+              "16:05",
+              "17:05",
+              "18:05",
+              "19:05",
+              "20:05"
+            ]
+          }
+        ],
+        "raw_text": "Medan Kidd © Bercham\n© Tanjong Rambutan\n\nay ie. AO if eo to\n\n| ee ov Be Ba: ano)\n\nf | ey,\nA a Sa a\n[= c i,\nee Bx, “tN\n/ “és AU. Over reco Jomo sora\njoy Vy, a bean oO\n° Peg Ga\ndan. a shee Aa SY ete\na a SO oye 2\n\nPergi Bahk\n\n(Outbound) (Inbound)\nISNIN - AHAD\n\n0605 0605\n\n0705 0705\n\n0805 0805\n\n0905 0905\n\n1005 1005\n\n105 105\n\n1208 1205\n\n1305 1305\n\n405 405\n\n15 05 15 05\n\n16 05 16 05\n\n1705 1705\n\n18.05 1805\n\n1905 1905\n\n2005 2005\n\nBAS: MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A32\\A32.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A33A",
+    "title": "A33AMEDAN KIDD - TANJONG RAMBUTAN - CHEMOR",
+    "variants": [
+      {
+        "variant_id": "A33A",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "- D) X O",
+            "times": [
+              "05:55",
+              "07:55",
+              "09:55",
+              "01:55",
+              "13:55",
+              "15:55",
+              "17:55"
+            ]
+          },
+          {
+            "label": "KAN PAM LON D ) P",
+            "times": [
+              "05:55",
+              "07:55",
+              "09:55",
+              "01:55",
+              "13:55",
+              "15:55",
+              "01:00"
+            ]
+          }
+        ],
+        "raw_text": "Medan Kidd © Tanjong Rambutan\n© Chemor\n- o ° of\n1\nf é a os IN\nAa 2 | :\nse a ee i | AN\nTn Si : | ° A a\n° ga Ta 5 -\na ; 2 Oo\n7 bj oS \\ e Pg\n- <a a\nP. [ SS\n° a J one. Le a fae |\ne . j > iq ° °°\n- ° ° D) x, \\o\nkan Pam LON D ) P\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n05 55 05 55\n0755 0755\n0955 0955\n155 155\n1355 1355\n1555 15 55\n1755 175\nBAS: MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A33A\\A33A.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A33B",
+    "title": "A33BMEDAN KIDD - TANJONG RAMBUTAN",
+    "variants": [
+      {
+        "variant_id": "A33B",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "AJ UTE I JG OS JA A",
+            "times": [
+              "07:00",
+              "09:00",
+              "01:00",
+              "13:00",
+              "15:00",
+              "17:00",
+              "13:00",
+              "21:00"
+            ]
+          },
+          {
+            "label": "PY VE EED MA KA A",
+            "times": [
+              "07:00",
+              "09:00",
+              "11:00",
+              "13:00",
+              "15:00",
+              "17:00",
+              "09:00",
+              "21:00"
+            ]
+          }
+        ],
+        "raw_text": "Medan Kidd ©\nTanjong Rambutan\no arty a, denen\nj . a e i Wy o k 3 oy\"\naj ute =i jg : os! Ja A\nok } =e 4 e con\nPy ve eed ma] Ka a\nasa 4 . 7 ° en\nPergi Balk\n(Outbound) (Inbound)\nISNIN - AHAD\n0700 0700\n0900 0900\n100 1100\n13 00 13 00\n15 00 15 00\n1700 1700\n1300 900\n2100 2100\nBAS +MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A33B\\A33B.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A34",
+    "title": "A34MEDAN KIDD - KAMPAR VIA GOPENG",
+    "variants": [
+      {
+        "variant_id": "A34",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "SSS P LO",
+            "times": [
+              "06:00",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:00",
+              "09:30",
+              "10:00",
+              "10:30",
+              "01:00",
+              "11:30",
+              "12:00",
+              "13:00",
+              "04:00",
+              "15:00",
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "20:00"
+            ]
+          },
+          {
+            "label": "SG AO",
+            "times": [
+              "06:00",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:00",
+              "09:30",
+              "10:00",
+              "10:30",
+              "11:00",
+              "11:30",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "20:00"
+            ]
+          }
+        ],
+        "raw_text": "Medan Kidd © Gopeng\n© Kampar\n_ ary 7 ei, <=\naN } Ipoh =| a — unos\n~ 3 CF = ND ee Ser AN\n. ° 2 7 J > —— 53 feo.\nGE, - fate Oem fee SJ Onn ik\near Ff ea \" o\n5 pa De 4} sa)\n(ie PO ales x Lana\n}) \\ “Oo oh. - & SA\ny) ser + Ones a BY (\naa -— P\n- a P SN me\nll eeatig “eae REC eee ( pa\nCAN log x : ae sss fs\nSSS P Lo \\ }\n= = sg ao }\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n06 00 0600\n06 30 06 30\n0700 07 00\n07 30 07 30\n08 00 08 00\n08 30 08 30\n0900 0900\n0930 0930\n1000 1000\n10 30 1030\n100 1100\n1130 1130\n1200 1200\n1300 1300\n400 1400\n15 00 1500\n1600 1600\n16 30 16 30\n1700 1700\n1730 17 30\n1800 1800\n1830 18 30\n19.00 1900\n20 00 2000\nBAS: MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A34\\A34.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A35",
+    "title": "A35MEDAN KIDD - PASIR PUTEH - PENGKALAN SENTOSA",
+    "variants": [
+      {
+        "variant_id": "A35",
+        "day_type": "friday",
+        "day_line": "ISNIN - JUMAAT",
+        "columns": [
+          {
+            "label": "O & A PE I TE '",
+            "times": [
+              "05:55",
+              "02:13",
+              "06:55",
+              "07:25",
+              "07:25",
+              "07:55",
+              "07:55",
+              "08:25",
+              "08:25",
+              "09:25",
+              "10:25",
+              "10:25",
+              "01:25",
+              "05:55",
+              "05:55",
+              "06:55",
+              "07:55",
+              "07:55",
+              "08:55",
+              "08:55",
+              "09:55",
+              "09:55",
+              "10:55",
+              "10:55",
+              "01:55",
+              "01:55",
+              "12:55",
+              "12:55"
+            ]
+          },
+          {
+            "label": "/ - N EO",
+            "times": [
+              "12:25",
+              "00:00",
+              "06:55",
+              "15:25",
+              "15:25",
+              "16:25",
+              "16:25",
+              "07:25",
+              "07:25",
+              "18:25",
+              "19:25",
+              "19:25",
+              "20:25",
+              "13:55",
+              "13:55",
+              "07:06",
+              "15:55",
+              "15:55",
+              "16:55",
+              "16:55",
+              "07:55",
+              "07:55",
+              "18:55",
+              "18:55",
+              "19:55",
+              "19:55",
+              "20:55",
+              "20:55"
+            ]
+          }
+        ],
+        "raw_text": "Medan Kidd © Pasir Putih\n© Pengkalan Sentosa\nya a Va er, V Seo a\neer o ae D. g 4\n- o = P vA / f 8 tha a\n2 ‘ste j ~~, N ioe\na ° of Rie ra, 4 wee\n= / sere \\- °\no & <a Pe i te '®\n1 / - ° pclae DAN\n/ - N ° eo\n/ Ta A 2 or\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - JUMAAT\n05 55 1225 0555 12%\n06 2 13 2% 062 13 25\n0655 KM 0655 M2\n0725 15 25 07 25 15 25\n0755 16 25 0755 16 25\n08 25 725 08 25 725\n0925 1825 0925 BS\n10 25 1925 10 25 1925\n125 20 25 N25 20 25\nSABTU - AHAD\n05 55 1355 05 55 1355\n0655 M55 0655 455\n0755 15 55 0755 15 55\n0855 1655 0855 1655\n0955 755 0955 755\n1055 1855 1055 1855\n155 1955 155 1955\n1255 2055 1255 2055\nBAS +MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A35\\A35.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A36",
+    "title": "A36MEDAN KIDD - BATU GAJAH - SERI ISKANDAR",
+    "variants": [
+      {
+        "variant_id": "A36",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "/ N",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "08:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": ") PA OK NN",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30"
+            ]
+          }
+        ],
+        "raw_text": ". .\nMedan Kidd @ Batu Gajah\n@ Seri Iskandar\nPam fg a a prey\nay Maa Pe \\ Ne a\nD ie A Tel ) Sahat\n“ Sener ) 7 yu \\ Las\nfh Nip tag rote» Conte D NA\na 2 ee ERA Nai Sa Sf tate\n) \"9 5 vers\n/ N\n| ) pa ok NN\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n0600 0600\n0700 0700\n0800 08 00\n0900 0900\n10 30 10 30\n1200 1200\n13 30 13 30\n15 00 1500\n1630 16 30\n#800 1800\n1930 1930\nBAS +MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A36\\A36.png"
+      }
+    ]
+  },
+  {
+    "route_code": "A37",
+    "title": "A37MEDAN KIDD - LTSAS - TAMAN BOTANI",
+    "variants": [
+      {
+        "variant_id": "A37",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "ABE MIS OS",
+            "times": [
+              "05:40",
+              "06:40",
+              "07:40",
+              "08:40",
+              "09:40",
+              "10:40",
+              "01:40",
+              "12:40",
+              "13:40",
+              "04:40",
+              "15:40",
+              "16:40",
+              "07:40",
+              "19:00"
+            ]
+          },
+          {
+            "label": "PR) PEE AS SIT",
+            "times": [
+              "05:40",
+              "06:40",
+              "07:40",
+              "08:40",
+              "09:40",
+              "10:40",
+              "01:40",
+              "12:40",
+              "13:40",
+              "04:40",
+              "15:40",
+              "16:40",
+              "17:40",
+              "09:00"
+            ]
+          }
+        ],
+        "raw_text": "Medan Kidd © LTSAS\n© Taman Botani\n; pg (yana Bec:\nmt smn @ vate ~. aston St,\nabe, Mis os\npr) Pee AS Sit:\n} - 9 3\nes ila Ra e847\nPergi Balk\n(Outbound) (Inbound)\nISNIN - AHAD\n05 40 05 40\n0640 0640\n07 40 0740\n0840 08 40\n0940 0940\n10 40 1040\n140 140\n1240 1240\n1340 1340\n440 440\n15 40 15 40\n1640 1640\n740 1740\n1900 900\nBAS: MY IPOH Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Ipoh\\A37\\A37.png"
+      }
+    ]
+  }
+]

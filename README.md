@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Bas.my Journey Planner
 
-## Getting Started
+Bas.my is a transit explorer for Malaysian city buses. The site ships with a dataset-based fallback (from reverse engineered mobile APIs) and can optionally sync to Supabase for collaborative editing.
 
-First, run the development server:
+## Stack
+
+- Next.js 15 app router (React 19, Turbopack dev server)
+- TypeScript + Tailwind CSS 4
+- Supabase (Postgres) for live data and admin CRUD
+- Playwright for end-to-end smoke tests
+
+## Quick Start
 
 ```bash
+# install dependencies
+npm install
+
+# copy environment template
+cp env.local.example .env.local
+
+# run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit `http://localhost:3000` for the public site. The admin area lives at `http://localhost:3000/admin` (see the environment variables section for credentials).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Variable | Description |
+|---------|-------------|
+| `DATABASE_URL` | Postgres connection string (required when Supabase mode is enabled). |
+| `DIRECT_URL` | Optional Postgres direct connection URL for Prisma-compatible tooling. |
+| `JWT_SECRET` | Secret used to sign admin JWT cookies. |
+| `SUPABASE_URL` | Supabase project URL. |
+| `SUPABASE_ANON_KEY` | Public/anon key for read-only client access. |
+| `SUPABASE_SERVICE_ROLE_KEY` | Service key used by ingestion scripts and admin APIs. |
+| `ADMIN_EMAIL` | Admin login email (dataset fallback only). |
+| `ADMIN_PASSWORD_HASH` | Bcrypt hash for the admin password (dataset fallback only). |
 
-## Learn More
+> When running purely from the bundled datasets you can leave the Supabase values empty. When Supabase variables are present the app prefers cloud data and the admin UI becomes fully writable.
 
-To learn more about Next.js, take a look at the following resources:
+## Data Sources
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `city_data(new)/` contains the latest JSON exports for Kota Bharu, Kuala Terengganu, Kota Setar, Kangar, Kuching, plus CSV scaffolding for additional cities.
+- `lib/data/city-data.ts` now resolves data from `city_data(new)` first and falls back to the legacy folder if necessary. Directories without both `routes.json` and `stops.json` are ignored automatically.
+- At runtime the API routes attempt Supabase first (`lib/data/supabase-data.ts`) and fall back to the JSON bundle if Supabase is unavailable.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Syncing to Supabase
 
-## Deploy on Vercel
+1. Create a new Supabase project and run the SQL in `supabase/schema.sql`.
+2. Set `SUPABASE_URL`, `SUPABASE_ANON_KEY`, and `SUPABASE_SERVICE_ROLE_KEY` in `.env.local`.
+3. Ingest the dataset:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+   ```bash
+   # imports JSON from city_data(new) into Supabase
+   npm run supabase:ingest
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+   The script skips rows that lack numeric stop IDs and re-seeds `stops`, `routes`, and `route_stops`.
+
+4. Start the app – it will automatically read from Supabase.
+
+For Windows users, `scripts/Seed-Supabase.ps1` offers the same functionality with PowerShell.
+
+## Development Workflow
+
+- `npm run dev` – start the app with Turbopack.
+- `npm run build` / `npm run start` – production build and serve.
+- `npm run supabase:ingest` – push dataset JSON into Supabase.
+- `npm run import-data` – placeholder CSV importer (requires real CSV files).
+- `npm run test:e2e` – run Playwright smoke tests (expects the dev server on port 3000).
+
+## Admin Panel
+
+- Available at `/admin`.
+- Protected by JWT cookie + middleware.
+- When Supabase is disabled the admin tables are read-only fallbacks.
+- Configure credentials with `ADMIN_EMAIL` + `ADMIN_PASSWORD_HASH`, or rely on Supabase auth once available.
+
+## Project Structure Highlights
+
+| Path | Purpose |
+|------|---------|
+| `app/` | App router routes (public + admin). |
+| `components/public/` | Marketing site and journey planner UI. |
+| `components/admin/` | Admin dashboards and managers (client components). |
+| `lib/data/` | Dataset + Supabase data loaders. |
+| `scripts/ingest-dataset-to-supabase.ts` | Dataset → Supabase importer. |
+| `supabase/schema.sql` | Canonical database schema and helper RPCs. |
+
+## Troubleshooting
+
+- **Dropdowns stuck / no stops** – ensure the dataset JSON exists under `city_data(new)/<slug>/stops.json`.
+- **Supabase ingestion errors** – confirm `SUPABASE_SERVICE_ROLE_KEY` and the schema have been applied. The script will warn when a city has no valid stop IDs.
+- **Admin logout returns JSON** – not anymore; the API now redirects back to `/admin/login`.
+
+Enjoy building! If you add new cities, drop the `routes.json` and `stops.json` files into `city_data(new)/<slug>/` and the app will pick them up automatically. For Supabase mode, rerun the ingest script after adding new data.

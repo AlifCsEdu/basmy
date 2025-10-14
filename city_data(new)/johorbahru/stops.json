@@ -1,0 +1,9385 @@
+[
+  {
+    "stop_id": "80000012",
+    "name": "AEON Bukit Indah",
+    "latitude": 1.48102,
+    "longitude": 103.65695,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000293",
+    "name": "Terminal Kulai",
+    "latitude": 1.66247,
+    "longitude": 103.59879,
+    "routes": [
+      "J30",
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80000294",
+    "name": "Terminal Pontian",
+    "latitude": 1.47935,
+    "longitude": 103.3883,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000297",
+    "name": "Hab Sutera Mall",
+    "latitude": 1.51801,
+    "longitude": 103.67413,
+    "routes": [
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80000302",
+    "name": "Terminal Gelang Patah",
+    "latitude": 1.4468,
+    "longitude": 103.58976,
+    "routes": [
+      "J40",
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80000370",
+    "name": "Opp SK TAMAN PERLING",
+    "latitude": 1.49486,
+    "longitude": 103.68435,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000371",
+    "name": "SJK C Pei Hwa / Masjid Taman Perling",
+    "latitude": 1.49568,
+    "longitude": 103.68334,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000374",
+    "name": "Opp Perling Apartment",
+    "latitude": 1.48217,
+    "longitude": 103.68545,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000375",
+    "name": "Perling Apartment",
+    "latitude": 1.48222,
+    "longitude": 103.68531,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000376",
+    "name": "Opp Caltex Taman Perling",
+    "latitude": 1.47614,
+    "longitude": 103.67997,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000377",
+    "name": "Caltex Taman Perling",
+    "latitude": 1.47645,
+    "longitude": 103.68007,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000383",
+    "name": "Opp Perling Heights",
+    "latitude": 1.47431,
+    "longitude": 103.6787,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000387",
+    "name": "Ambank Bukit Indah",
+    "latitude": 1.48151,
+    "longitude": 103.66415,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000388",
+    "name": "Opp AmBank Bukit Indah",
+    "latitude": 1.4816,
+    "longitude": 103.664,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000396",
+    "name": "Opp PERSIARAN INDAH (3)",
+    "latitude": 1.47927,
+    "longitude": 103.65012,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000397",
+    "name": "PERSIARAN INDAH (3)",
+    "latitude": 1.479,
+    "longitude": 103.65006,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000400",
+    "name": "BUKIT INDAH 2",
+    "latitude": 1.47744,
+    "longitude": 103.65205,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000401",
+    "name": "Opp BUKIT INDAH 2",
+    "latitude": 1.47725,
+    "longitude": 103.652,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000402",
+    "name": "Bus Stop Petron Bukit Indah",
+    "latitude": 1.47045,
+    "longitude": 103.65377,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000403",
+    "name": "Opp Petron Bukit Indah",
+    "latitude": 1.47093,
+    "longitude": 103.65375,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000404",
+    "name": "Indah Court Apartment",
+    "latitude": 1.46703,
+    "longitude": 103.65325,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000405",
+    "name": "Opp Indah Court Apartment",
+    "latitude": 1.46759,
+    "longitude": 103.65325,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000410",
+    "name": "Mcdonalds Taman Sutera",
+    "latitude": 1.52311,
+    "longitude": 103.67908,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000412",
+    "name": "OPP Petron TUTA",
+    "latitude": 1.52808,
+    "longitude": 103.67058,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000416",
+    "name": "Opp KFC TUTA /FARMASI PERENNIAL",
+    "latitude": 1.52431,
+    "longitude": 103.66539,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000418",
+    "name": "Opp Shell TUTA",
+    "latitude": 1.52239,
+    "longitude": 103.66358,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000430",
+    "name": "Opp TAN FURNITURE",
+    "latitude": 1.5155,
+    "longitude": 103.65717,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000431",
+    "name": "TAN FURNITURE",
+    "latitude": 1.51587,
+    "longitude": 103.65726,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000432",
+    "name": "Opp MCDONALDS TUN AMINAH / KEDAI BUAH",
+    "latitude": 1.51406,
+    "longitude": 103.65691,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000433",
+    "name": "MCDONALDS TUN AMINAH / KEDAI BUAH",
+    "latitude": 1.51378,
+    "longitude": 103.65693,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000434",
+    "name": "CALTEX TASEK CENTRAL",
+    "latitude": 1.51284,
+    "longitude": 103.65662,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000437",
+    "name": "JALAN PENDEKAR 18",
+    "latitude": 1.51234,
+    "longitude": 103.65465,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000443",
+    "name": "SEKOLAH AGAMA TUTA",
+    "latitude": 1.50783,
+    "longitude": 103.65202,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000444",
+    "name": "OPP SEKOLAH AGAMA TUTA",
+    "latitude": 1.50759,
+    "longitude": 103.65168,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000446",
+    "name": "SJK (T) TUTA",
+    "latitude": 1.50913,
+    "longitude": 103.64846,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000450",
+    "name": "Opp 7 ELEVEN SRI ORKID",
+    "latitude": 1.5103,
+    "longitude": 103.64242,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000451",
+    "name": "7 ELEVEN SRI ORKID",
+    "latitude": 1.51017,
+    "longitude": 103.64219,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000457",
+    "name": "Opp PERUMAHAN RAKYAT LIMA KEDAI",
+    "latitude": 1.5043,
+    "longitude": 103.62211,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000459",
+    "name": "Opp Surau Nur Hidayah",
+    "latitude": 1.50059,
+    "longitude": 103.61805,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000461",
+    "name": "JALAN BESTARI",
+    "latitude": 1.49561,
+    "longitude": 103.61642,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000462",
+    "name": "OPP JALAN BESTARI",
+    "latitude": 1.49566,
+    "longitude": 103.61615,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000469",
+    "name": "Opp Petronas Bkt Indah 1",
+    "latitude": 1.48418,
+    "longitude": 103.64871,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000470",
+    "name": "Petronas Bkt Indah Persiaran Indah Utama",
+    "latitude": 1.48416,
+    "longitude": 103.64853,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000520",
+    "name": "Opp Petronas Nusa Perintis",
+    "latitude": 1.45058,
+    "longitude": 103.59523,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000521",
+    "name": "Opp CIMB GELANG PATAH",
+    "latitude": 1.45091,
+    "longitude": 103.59426,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000522",
+    "name": "CIMB GELANG PATAH",
+    "latitude": 1.45081,
+    "longitude": 103.594,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000524",
+    "name": "SMK Gelang Patah",
+    "latitude": 1.44983,
+    "longitude": 103.59106,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000594",
+    "name": "Opp SIMPANG JALAN INDAH 1/10",
+    "latitude": 1.48781,
+    "longitude": 103.66101,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000595",
+    "name": "SIMPANG JALAN INDAH 1/10",
+    "latitude": 1.48791,
+    "longitude": 103.661,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000596",
+    "name": "Opp JALAN INDAH 1/14 - 1/20",
+    "latitude": 1.48837,
+    "longitude": 103.654,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000597",
+    "name": "JALAN INDAH 1/14 - 1/20",
+    "latitude": 1.48848,
+    "longitude": 103.654,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000599",
+    "name": "Opp PERSIARAN INDAH UTAMA",
+    "latitude": 1.4864,
+    "longitude": 103.65081,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000603",
+    "name": "Opp Nusa Idaman",
+    "latitude": 1.46565,
+    "longitude": 103.65304,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000605",
+    "name": "SK Taman Perling 3",
+    "latitude": 1.47284,
+    "longitude": 103.67203,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000606",
+    "name": "Opp SK Taman Perling 3",
+    "latitude": 1.4731,
+    "longitude": 103.672,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000607",
+    "name": "Opp JALAN ISMAIL SULTAN",
+    "latitude": 1.47296,
+    "longitude": 103.67717,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000609",
+    "name": "Petronas Bukit Indah",
+    "latitude": 1.47567,
+    "longitude": 103.66582,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000610",
+    "name": "Opp Petronas Bukit Indah",
+    "latitude": 1.47561,
+    "longitude": 103.66595,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80000611",
+    "name": "Opp Surau Al Hidayah",
+    "latitude": 1.48939,
+    "longitude": 103.68639,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80000629",
+    "name": "Hutan Bandar MPJBT",
+    "latitude": 1.51239,
+    "longitude": 103.63353,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000631",
+    "name": "Opp Rumah Rakyat Iskandar",
+    "latitude": 1.4772,
+    "longitude": 103.61496,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000632",
+    "name": "Rumah Rakyat Iskandar",
+    "latitude": 1.47724,
+    "longitude": 103.61476,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000640",
+    "name": "Opp BLOK 58",
+    "latitude": 1.50876,
+    "longitude": 103.652,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000641",
+    "name": "Restoran 777",
+    "latitude": 1.5097,
+    "longitude": 103.65098,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000643",
+    "name": "Blok 33 & 34",
+    "latitude": 1.51146,
+    "longitude": 103.65047,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000644",
+    "name": "Opp PERSATUAN PENGANUT BUDHA BAO LIAN SI",
+    "latitude": 1.5179,
+    "longitude": 103.65916,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000648",
+    "name": "TERMINAL TUTA",
+    "latitude": 1.51975,
+    "longitude": 103.66089,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000649",
+    "name": "Opp TERMINAL TUTA",
+    "latitude": 1.51934,
+    "longitude": 103.66074,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000651",
+    "name": "Masjid Hjh. Mominbi Ahmad Angullia",
+    "latitude": 1.51371,
+    "longitude": 103.65247,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000653",
+    "name": "Opp Restoran 777",
+    "latitude": 1.50965,
+    "longitude": 103.65105,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80000660",
+    "name": "Petron Pontian",
+    "latitude": 1.48203,
+    "longitude": 103.40266,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000661",
+    "name": "Opp Petron Pontian",
+    "latitude": 1.48236,
+    "longitude": 103.40317,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000674",
+    "name": "Econsave Pontian",
+    "latitude": 1.48045,
+    "longitude": 103.3967,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000679",
+    "name": "OPP Taman Impian Indah",
+    "latitude": 1.48398,
+    "longitude": 103.40909,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000680",
+    "name": "KAMPUNG SUNGAI BUNYI PARIT HAJI ISMAIL",
+    "latitude": 1.48416,
+    "longitude": 103.41689,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000684",
+    "name": "OPP Taman Desa Molek",
+    "latitude": 1.4913,
+    "longitude": 103.42947,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000688",
+    "name": "Kampung Parit Selangor",
+    "latitude": 1.51502,
+    "longitude": 103.44786,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000689",
+    "name": "Kampung Selangor Baru",
+    "latitude": 1.51928,
+    "longitude": 103.45294,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000690",
+    "name": "Bend Weld",
+    "latitude": 1.52509,
+    "longitude": 103.46442,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000692",
+    "name": "Masjid Kampung Pengkalan Raja",
+    "latitude": 1.5246,
+    "longitude": 103.47162,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000696",
+    "name": "Desa Sri Aman",
+    "latitude": 1.52065,
+    "longitude": 103.48532,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000697",
+    "name": "GIATMARA TG Piai",
+    "latitude": 1.5107,
+    "longitude": 103.49231,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000698",
+    "name": "Dewan Serbaguna Kg Parit Pasir Baru",
+    "latitude": 1.50988,
+    "longitude": 103.50274,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000699",
+    "name": "HENTIAN BAS JALAN BESAR",
+    "latitude": 1.50846,
+    "longitude": 103.50888,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000700",
+    "name": "Opp MAYBANK PEKAN NENAS",
+    "latitude": 1.50321,
+    "longitude": 103.51712,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000703",
+    "name": "TAMAN PERINDUSTRIAN PEKAN NENAS 1",
+    "latitude": 1.49718,
+    "longitude": 103.52232,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000706",
+    "name": "Taman Mewah",
+    "latitude": 1.4986,
+    "longitude": 103.51844,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000708",
+    "name": "Hentian Jalan Besar",
+    "latitude": 1.50776,
+    "longitude": 103.5099,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000709",
+    "name": "Opp Dewan Serbaguna Kg Parit Pasir Baru",
+    "latitude": 1.50942,
+    "longitude": 103.50274,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000710",
+    "name": "Opp GIATMARA TG Piai",
+    "latitude": 1.5102,
+    "longitude": 103.49312,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000713",
+    "name": "SK Pengkalan Raja",
+    "latitude": 1.51798,
+    "longitude": 103.48642,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000715",
+    "name": "Opp Masjid Kampung Pengkalan Raja",
+    "latitude": 1.52442,
+    "longitude": 103.47213,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000716",
+    "name": "OPP Bend Weld",
+    "latitude": 1.52491,
+    "longitude": 103.46414,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000717",
+    "name": "OPP KAMPUNG PARIT BARU",
+    "latitude": 1.51956,
+    "longitude": 103.45351,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000718",
+    "name": "OPP Kampung Parit Selangor",
+    "latitude": 1.51496,
+    "longitude": 103.44814,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000726",
+    "name": "Opp KILANG JCS",
+    "latitude": 1.48514,
+    "longitude": 103.41979,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80000727",
+    "name": "OPP KAMPUNG SUNGAI BUNYI PARIT HAJI ISMA",
+    "latitude": 1.48408,
+    "longitude": 103.41715,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80002859",
+    "name": "Pangsapuri Sri Intan",
+    "latitude": 1.49743,
+    "longitude": 103.87618,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80002860",
+    "name": "Jalan Tasek 10",
+    "latitude": 1.50048,
+    "longitude": 103.8799,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80002861",
+    "name": "Jalan Tasek 15",
+    "latitude": 1.50046,
+    "longitude": 103.88249,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80002862",
+    "name": "Jalan Tasek 20",
+    "latitude": 1.5012,
+    "longitude": 103.88461,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80002863",
+    "name": "Jalan Tasek 24",
+    "latitude": 1.50219,
+    "longitude": 103.88573,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80002866",
+    "name": "Pangsapuri Sri Ilham",
+    "latitude": 1.50398,
+    "longitude": 103.88519,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80002867",
+    "name": "PPR Seri Alam",
+    "latitude": 1.50785,
+    "longitude": 103.88826,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80002869",
+    "name": "Opp Vista Seri Alam",
+    "latitude": 1.50793,
+    "longitude": 103.88601,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80002870",
+    "name": "Maybank Bandar Seri Alam",
+    "latitude": 1.49317,
+    "longitude": 103.87432,
+    "routes": [
+      "J20",
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80002872",
+    "name": "Dewanraya Bandar Seri Alam Jalan Suria",
+    "latitude": 1.49621,
+    "longitude": 103.88088,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80002873",
+    "name": "Jalan Suria 80",
+    "latitude": 1.49608,
+    "longitude": 103.88322,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80002874",
+    "name": "Opp SMK Dato Penggawa Timur",
+    "latitude": 1.49245,
+    "longitude": 103.87819,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80002875",
+    "name": "SMK Dato Penggawa Timur",
+    "latitude": 1.49259,
+    "longitude": 103.87802,
+    "routes": [
+      "J20",
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80002877",
+    "name": "Flat Balau Block G",
+    "latitude": 1.48329,
+    "longitude": 103.86748,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80002885",
+    "name": "Todays Market (Jalan Masai Lama)",
+    "latitude": 1.49345,
+    "longitude": 103.87231,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80002888",
+    "name": "Opp Selera Kampung Melayu",
+    "latitude": 1.45239,
+    "longitude": 103.5852,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80002889",
+    "name": "Selera Kampung Melayu",
+    "latitude": 1.45172,
+    "longitude": 103.58511,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80002911",
+    "name": "Persiaran Laksamana",
+    "latitude": 1.41894,
+    "longitude": 103.64826,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80002912",
+    "name": "BALAI POLIS GELANG PATAH",
+    "latitude": 1.44739,
+    "longitude": 103.58768,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80002928",
+    "name": "Jalan Dato Esa",
+    "latitude": 1.49967,
+    "longitude": 103.70644,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80002931",
+    "name": "Jalan Padi Mahsuri 11",
+    "latitude": 1.49492,
+    "longitude": 103.71769,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80002933",
+    "name": "Tune Hotel",
+    "latitude": 1.48411,
+    "longitude": 103.71892,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80002934",
+    "name": "Skudai Kanan",
+    "latitude": 1.49101,
+    "longitude": 103.71464,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80002935",
+    "name": "Kampong Pasir",
+    "latitude": 1.49665,
+    "longitude": 103.7014,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80002936",
+    "name": "Opp Bandar Baru Uda",
+    "latitude": 1.48883,
+    "longitude": 103.71243,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80002961",
+    "name": "Hentian Setia Indah",
+    "latitude": 1.57332,
+    "longitude": 103.75941,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80002984",
+    "name": "Bus Stop Petron Jalan Daya",
+    "latitude": 1.56133,
+    "longitude": 103.75843,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80002986",
+    "name": "SMK Taman Daya",
+    "latitude": 1.55249962420733,
+    "longitude": 103.75425904,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80002995",
+    "name": "Jalan Rumbia 39 2",
+    "latitude": 1.54858,
+    "longitude": 103.75494,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80002996",
+    "name": "Flat Jalan Nipah 11",
+    "latitude": 1.54623,
+    "longitude": 103.75707,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80002997",
+    "name": "Bus Stop Opp Shell Jalan Daya",
+    "latitude": 1.54654,
+    "longitude": 103.76079,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80002999",
+    "name": "Bus Stop TM Auto Tyre",
+    "latitude": 1.55524,
+    "longitude": 103.75822,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80003000",
+    "name": "Hankook Tyre",
+    "latitude": 1.55911,
+    "longitude": 103.75829,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80003001",
+    "name": "Opp Gerai Muafakat Johor",
+    "latitude": 1.55014,
+    "longitude": 103.75864,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80003003",
+    "name": "Bus Stop TNB Taman Daya",
+    "latitude": 1.53845,
+    "longitude": 103.76317,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80003004",
+    "name": "Taman Delima",
+    "latitude": 1.53661,
+    "longitude": 103.76285,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80003005",
+    "name": "Bus Stop SK Kangkar Tebrau",
+    "latitude": 1.53313,
+    "longitude": 103.75485,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80003006",
+    "name": "U turn Kangkar tebrau",
+    "latitude": 1.53137,
+    "longitude": 103.7523,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80003007",
+    "name": "Bus Stop Universal Cable",
+    "latitude": 1.53558,
+    "longitude": 103.75965,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80003014",
+    "name": "OPP Pasar Borong Pandan",
+    "latitude": 1.52257,
+    "longitude": 103.7658,
+    "routes": [
+      "J10",
+      "J11",
+      "J16",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003015",
+    "name": "OPP Petron Pandan",
+    "latitude": 1.52486,
+    "longitude": 103.77133,
+    "routes": [
+      "J10",
+      "J11",
+      "J16",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003016",
+    "name": "Shell Pandan",
+    "latitude": 1.52682,
+    "longitude": 103.77553,
+    "routes": [
+      "J10",
+      "J11",
+      "J16",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003018",
+    "name": "Jalan Bayu 11 (Caltex )",
+    "latitude": 1.4998,
+    "longitude": 103.86314,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003021",
+    "name": "OPP Majidee",
+    "latitude": 1.51474,
+    "longitude": 103.75813,
+    "routes": [
+      "J10",
+      "J11",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003022",
+    "name": "OPP KG Melayu Majidee",
+    "latitude": 1.50984,
+    "longitude": 103.7611,
+    "routes": [
+      "J10",
+      "J11",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003023",
+    "name": "JALAN BAYU",
+    "latitude": 1.50138,
+    "longitude": 103.85679,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003024",
+    "name": "OPP Restoran Aliff",
+    "latitude": 1.50609,
+    "longitude": 103.76255,
+    "routes": [
+      "J10",
+      "J11",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003026",
+    "name": "Petron Pasir Gudang East",
+    "latitude": 1.50338,
+    "longitude": 103.85309,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003027",
+    "name": "Mutiara Motors",
+    "latitude": 1.50372,
+    "longitude": 103.76451,
+    "routes": [
+      "J10",
+      "J11",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003028",
+    "name": "Jalan Masai Lama 2",
+    "latitude": 1.51079,
+    "longitude": 103.83374,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003029",
+    "name": "Sri Plentong",
+    "latitude": 1.51908,
+    "longitude": 103.82585,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003030",
+    "name": "Hospital Columbia",
+    "latitude": 1.50113,
+    "longitude": 103.76521,
+    "routes": [
+      "J10",
+      "J11",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003031",
+    "name": "Taman Ria Plentong",
+    "latitude": 1.52035,
+    "longitude": 103.82453,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003032",
+    "name": "Taman Sentosa",
+    "latitude": 1.49432,
+    "longitude": 103.76647,
+    "routes": [
+      "J10",
+      "J11",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80003035",
+    "name": "OPP Caltex Taman Melodies",
+    "latitude": 1.49166,
+    "longitude": 103.76699,
+    "routes": [
+      "J10",
+      "J11",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80003037",
+    "name": "Pasir Pelangi",
+    "latitude": 1.47749,
+    "longitude": 103.78088,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003038",
+    "name": "The Zone",
+    "latitude": 1.46913,
+    "longitude": 103.78136,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003040",
+    "name": "OPP Crystal Crown",
+    "latitude": 1.48677,
+    "longitude": 103.76628,
+    "routes": [
+      "J10",
+      "J11",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80003042",
+    "name": "IPK Johor",
+    "latitude": 1.47738,
+    "longitude": 103.7637,
+    "routes": [
+      "J10",
+      "J11",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80003043",
+    "name": "Foon Yew High School",
+    "latitude": 1.46739,
+    "longitude": 103.77919,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003044",
+    "name": "Opp Foon Yew High School",
+    "latitude": 1.46723,
+    "longitude": 103.7791,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003046",
+    "name": "Opp IPK Johor",
+    "latitude": 1.47642,
+    "longitude": 103.76329,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80003047",
+    "name": "Flat Sri Stulang",
+    "latitude": 1.47145,
+    "longitude": 103.78108,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003048",
+    "name": "Shell Taman Iskandar",
+    "latitude": 1.49095,
+    "longitude": 103.78567,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003049",
+    "name": "OPP Plaza Pelangi",
+    "latitude": 1.4805,
+    "longitude": 103.76435,
+    "routes": [
+      "J10",
+      "J11",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80003050",
+    "name": "Opp Shell Taman Iskandar",
+    "latitude": 1.49061,
+    "longitude": 103.78544,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003051",
+    "name": "Crystal Crown",
+    "latitude": 1.48652,
+    "longitude": 103.76603,
+    "routes": [
+      "J10",
+      "J11",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80003054",
+    "name": "Caltex Taman Melodies",
+    "latitude": 1.49052,
+    "longitude": 103.76696,
+    "routes": [
+      "J10",
+      "J11",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80003055",
+    "name": "Opp Petronas Bayu Puteri",
+    "latitude": 1.49699,
+    "longitude": 103.78998,
+    "routes": [
+      "J21",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80003056",
+    "name": "OPP Taman Sentosa",
+    "latitude": 1.49345,
+    "longitude": 103.76645,
+    "routes": [
+      "J10",
+      "J11",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80003057",
+    "name": "Petronas Bayu Puteri",
+    "latitude": 1.49709,
+    "longitude": 103.78918,
+    "routes": [
+      "J21",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80003058",
+    "name": "Opp RENAISSANCE",
+    "latitude": 1.49391,
+    "longitude": 103.81311,
+    "routes": [
+      "J21",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80003059",
+    "name": "OPP Hospital Columbia",
+    "latitude": 1.50051,
+    "longitude": 103.76503,
+    "routes": [
+      "J10",
+      "J11",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003060",
+    "name": "AEON (Side) Permas Jaya",
+    "latitude": 1.49601,
+    "longitude": 103.81972,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003061",
+    "name": "OPP Mutiara Motors",
+    "latitude": 1.50383,
+    "longitude": 103.76416,
+    "routes": [
+      "J10",
+      "J11",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003062",
+    "name": "Jalan Permas 7",
+    "latitude": 1.50008,
+    "longitude": 103.82568,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003063",
+    "name": "Mon Glori",
+    "latitude": 1.50002,
+    "longitude": 103.82199,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003064",
+    "name": "Restoran Aliff",
+    "latitude": 1.50571,
+    "longitude": 103.76267,
+    "routes": [
+      "J10",
+      "J11",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003065",
+    "name": "SK Permas Jaya 3",
+    "latitude": 1.50009,
+    "longitude": 103.82034,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003067",
+    "name": "KG Melayu Majidee",
+    "latitude": 1.50975,
+    "longitude": 103.76089,
+    "routes": [
+      "J10",
+      "J11",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003069",
+    "name": "Majidee",
+    "latitude": 1.51431,
+    "longitude": 103.75807,
+    "routes": [
+      "J10",
+      "J11",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003070",
+    "name": "Hub Permas Jaya",
+    "latitude": 1.51877,
+    "longitude": 103.82025,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003071",
+    "name": "Jalan Permas 1/2",
+    "latitude": 1.51785,
+    "longitude": 103.82169,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003072",
+    "name": "Pasar Borong Pandan",
+    "latitude": 1.52263,
+    "longitude": 103.76554,
+    "routes": [
+      "J10",
+      "J11",
+      "J16",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003073",
+    "name": "SK Permas Jaya 1",
+    "latitude": 1.51485,
+    "longitude": 103.82077,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003075",
+    "name": "Poliklinik Rozikin",
+    "latitude": 1.51094,
+    "longitude": 103.82061,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80003076",
+    "name": "Opp Taman Bunga Ros",
+    "latitude": 1.52122,
+    "longitude": 103.82044,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003078",
+    "name": "Kia Motors Plentong",
+    "latitude": 1.52596,
+    "longitude": 103.817,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003082",
+    "name": "Poliklinik Penawar Taman Istimewa",
+    "latitude": 1.52963,
+    "longitude": 103.76809,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80003083",
+    "name": "Petron TUTA",
+    "latitude": 1.52811,
+    "longitude": 103.67087,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80003084",
+    "name": "Opp Surau Hajjah Fatimah",
+    "latitude": 1.53099,
+    "longitude": 103.76613,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80003085",
+    "name": "Restoran Pokok Ceri",
+    "latitude": 1.53266,
+    "longitude": 103.76376,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80003087",
+    "name": "Skudai Parade",
+    "latitude": 1.54212,
+    "longitude": 103.65897,
+    "routes": [
+      "J30",
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80003088",
+    "name": "Kuarters PUB",
+    "latitude": 1.55472,
+    "longitude": 103.65882,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003089",
+    "name": "UTM Skudai",
+    "latitude": 1.56496,
+    "longitude": 103.6605,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003091",
+    "name": "Taman Teknologi",
+    "latitude": 1.57097,
+    "longitude": 103.66052,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003092",
+    "name": "OPP Sepakat Jaya",
+    "latitude": 1.5911,
+    "longitude": 103.64792,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003094",
+    "name": "OPP SK Senai",
+    "latitude": 1.59698,
+    "longitude": 103.64551,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003095",
+    "name": "Hab Pekan Senai",
+    "latitude": 1.60129,
+    "longitude": 103.64505,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003110",
+    "name": "OPP Pejabat LLM",
+    "latitude": 1.62052,
+    "longitude": 103.64603,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003111",
+    "name": "OPP Caltex Saleng",
+    "latitude": 1.62874,
+    "longitude": 103.63793,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003112",
+    "name": "OPP Petronas Saleng",
+    "latitude": 1.63293,
+    "longitude": 103.63332,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003114",
+    "name": "OPP 7-Eleven Saleng",
+    "latitude": 1.63584,
+    "longitude": 103.62972,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003115",
+    "name": "Pejabat Fama Negeri Johor",
+    "latitude": 1.50582,
+    "longitude": 103.73362,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80003116",
+    "name": "Kolej Vokasional ERT Azizah",
+    "latitude": 1.50188,
+    "longitude": 103.7353,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80003117",
+    "name": "OPP Hospital Kulai",
+    "latitude": 1.63981,
+    "longitude": 103.62447,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003118",
+    "name": "Opp Apartment Larkin Indah",
+    "latitude": 1.49802,
+    "longitude": 103.73717,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80003120",
+    "name": "OPP Indahpura Iris Park",
+    "latitude": 1.64841,
+    "longitude": 103.61313,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003121",
+    "name": "OPP Public Bank Kulai",
+    "latitude": 1.65099,
+    "longitude": 103.61133,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003122",
+    "name": "Medan Selera Kulai",
+    "latitude": 1.65438,
+    "longitude": 103.60962,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003123",
+    "name": "Arked Mara",
+    "latitude": 1.66109,
+    "longitude": 103.60393,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003124",
+    "name": "Opp Jejantas Taman Sri Kulai",
+    "latitude": 1.66658,
+    "longitude": 103.59165,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003125",
+    "name": "OPP Shell Kulai",
+    "latitude": 1.66826,
+    "longitude": 103.58785,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003126",
+    "name": "Spg Jln Sengkang",
+    "latitude": 1.66906,
+    "longitude": 103.58279,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003128",
+    "name": "Opp Taman Putri Persiaran Sri Putri 3(1)",
+    "latitude": 1.66361,
+    "longitude": 103.57816,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003129",
+    "name": "Opp Flat Taman Putri",
+    "latitude": 1.65361,
+    "longitude": 103.58214,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003130",
+    "name": "Taman Putri Kulai",
+    "latitude": 1.65132,
+    "longitude": 103.57801,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003132",
+    "name": "SMK Kota Kulai",
+    "latitude": 1.65426,
+    "longitude": 103.5754,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003133",
+    "name": "OPP SMK Kota Kulai",
+    "latitude": 1.65393,
+    "longitude": 103.57565,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003134",
+    "name": "Flat Taman Putri",
+    "latitude": 1.65378,
+    "longitude": 103.58232,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003135",
+    "name": "Taman Putri Persiaran Sri Putri 3(1)",
+    "latitude": 1.66303,
+    "longitude": 103.57765,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003136",
+    "name": "Shell Kulai",
+    "latitude": 1.66805,
+    "longitude": 103.58817,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003137",
+    "name": "Jejantas Taman Sri Kulai",
+    "latitude": 1.66669,
+    "longitude": 103.5913,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003138",
+    "name": "SMK Munshi Abdullah Kulai",
+    "latitude": 1.66457,
+    "longitude": 103.59569,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80003140",
+    "name": "OPP Arked Mara",
+    "latitude": 1.66083,
+    "longitude": 103.60428,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003142",
+    "name": "Public Bank Kulai",
+    "latitude": 1.65118,
+    "longitude": 103.61097,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003143",
+    "name": "Indahpura Iris Park",
+    "latitude": 1.64748,
+    "longitude": 103.61371,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003144",
+    "name": "Pertubuhan Peladang",
+    "latitude": 1.64544,
+    "longitude": 103.61591,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003155",
+    "name": "Hospital Kulai",
+    "latitude": 1.63918,
+    "longitude": 103.62508,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003156",
+    "name": "7-Eleven Saleng",
+    "latitude": 1.63523,
+    "longitude": 103.63033,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003157",
+    "name": "TJ Mart Saleng",
+    "latitude": 1.63327,
+    "longitude": 103.63275,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003158",
+    "name": "Petronas Saleng",
+    "latitude": 1.63249,
+    "longitude": 103.63364,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003159",
+    "name": "Kompleks Pekan Rabu",
+    "latitude": 1.50081,
+    "longitude": 103.69585,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80003160",
+    "name": "Caltex Saleng",
+    "latitude": 1.62932,
+    "longitude": 103.63714,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003161",
+    "name": "Opp SK Kampung Pasir / Giant Tampoi",
+    "latitude": 1.49892,
+    "longitude": 103.69862,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80003162",
+    "name": "Pejabat LLM",
+    "latitude": 1.62027,
+    "longitude": 103.6458,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003163",
+    "name": "BSN Senai",
+    "latitude": 1.61283,
+    "longitude": 103.64722,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003165",
+    "name": "SK Senai",
+    "latitude": 1.59554,
+    "longitude": 103.64551,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003166",
+    "name": "Sepakat Jaya",
+    "latitude": 1.59027,
+    "longitude": 103.64784,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003167",
+    "name": "Opp Kuarters PUB",
+    "latitude": 1.55379,
+    "longitude": 103.65847,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80003168",
+    "name": "Shell Taman Puteri Skudai",
+    "latitude": 1.54483,
+    "longitude": 103.65729,
+    "routes": [
+      "J30",
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80003169",
+    "name": "Pejabat Pos Skudai",
+    "latitude": 1.53952,
+    "longitude": 103.66067,
+    "routes": [
+      "J30",
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80003170",
+    "name": "MBIP Skudai",
+    "latitude": 1.53675,
+    "longitude": 103.66318,
+    "routes": [
+      "J30",
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80003171",
+    "name": "TM Skudai",
+    "latitude": 1.53504,
+    "longitude": 103.66477,
+    "routes": [
+      "J30",
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80003172",
+    "name": "OPP Shell Bakawali",
+    "latitude": 1.54323,
+    "longitude": 103.79129,
+    "routes": [
+      "J10",
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80003173",
+    "name": "The Store Pandan",
+    "latitude": 1.53165,
+    "longitude": 103.782,
+    "routes": [
+      "J10",
+      "J16",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80003175",
+    "name": "OPP Danga Bay",
+    "latitude": 1.47516,
+    "longitude": 103.72474,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80003177",
+    "name": "Opp Beletime / M-Suites",
+    "latitude": 1.46473,
+    "longitude": 103.72993,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80003179",
+    "name": "Opp IKEA Tebrau Jalan Tebrau",
+    "latitude": 1.55247,
+    "longitude": 103.80138,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003180",
+    "name": "Dataran Bandaraya Johor Bahru / Sri Gela",
+    "latitude": 1.45947,
+    "longitude": 103.73857,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80003183",
+    "name": "Pusat Islam Negeri Johor",
+    "latitude": 1.45676,
+    "longitude": 103.74912,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80003184",
+    "name": "OPP Pusat Islam Negeri Johor",
+    "latitude": 1.45671,
+    "longitude": 103.74825,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80003186",
+    "name": "Perhentian Bas dan Kereta Sewa Ulu Tiram",
+    "latitude": 1.59808,
+    "longitude": 103.82244,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003187",
+    "name": "OPP Dataran Bandaraya Johor Bahru / Sri",
+    "latitude": 1.45938,
+    "longitude": 103.73828,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80003188",
+    "name": "Beletime / OPP M-Suites",
+    "latitude": 1.46453,
+    "longitude": 103.72975,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80003189",
+    "name": "Danga Bay",
+    "latitude": 1.47321,
+    "longitude": 103.72495,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80003193",
+    "name": "Taman Desa Jaya",
+    "latitude": 1.55817,
+    "longitude": 103.80122,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003195",
+    "name": "SK Kampung Pasir / OPP Giant Tampoi",
+    "latitude": 1.49887,
+    "longitude": 103.6983,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80003197",
+    "name": "OPP Taman Dato Chellam",
+    "latitude": 1.57587,
+    "longitude": 103.81756,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003198",
+    "name": "Opp Taman Gunung Emas",
+    "latitude": 1.58755,
+    "longitude": 103.8181,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003199",
+    "name": "OPP Kompleks Pekan Rabu",
+    "latitude": 1.50074,
+    "longitude": 103.69568,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80003200",
+    "name": "Opp NSK Ulu Tiram",
+    "latitude": 1.59334,
+    "longitude": 103.82017,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003201",
+    "name": "Opp TKPM Ulu Tiram",
+    "latitude": 1.6341,
+    "longitude": 103.82907,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003202",
+    "name": "Hentian Bas Taman Sri Saujana",
+    "latitude": 1.67217,
+    "longitude": 103.85088,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003203",
+    "name": "Ladang Tai Tak",
+    "latitude": 1.68594,
+    "longitude": 103.86432,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003204",
+    "name": "Kawasan Perindustrian Jalan Johor",
+    "latitude": 1.70071,
+    "longitude": 103.87949,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003205",
+    "name": "Taman Kota Intan",
+    "latitude": 1.71739,
+    "longitude": 103.88422,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003206",
+    "name": "SMK Tun Habab",
+    "latitude": 1.7217,
+    "longitude": 103.89742,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003207",
+    "name": "OPP Kipmart Tampoi",
+    "latitude": 1.50922,
+    "longitude": 103.68902,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80003208",
+    "name": "Terminal Bas Kota Tinggi",
+    "latitude": 1.72902,
+    "longitude": 103.90209,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003209",
+    "name": "OPP Taman Desa Jaya",
+    "latitude": 1.55742,
+    "longitude": 103.8011,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003210",
+    "name": "OPP Taman Desa Cemerlang",
+    "latitude": 1.56612,
+    "longitude": 103.80811,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003211",
+    "name": "OPP Kuil Arulmigu Sri Muniswarar",
+    "latitude": 1.56895,
+    "longitude": 103.81229,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003213",
+    "name": "Taman Dato Chellam",
+    "latitude": 1.57694,
+    "longitude": 103.8179,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003214",
+    "name": "Taman Gunung Emas",
+    "latitude": 1.58793,
+    "longitude": 103.81809,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80003243",
+    "name": "Grand Paragon Hotel",
+    "latitude": 1.48056,
+    "longitude": 103.76221,
+    "routes": [
+      "J100"
+    ]
+  },
+  {
+    "stop_id": "80004171",
+    "name": "Hospital Sultanah Aminah",
+    "latitude": 1.45748,
+    "longitude": 103.74656,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80004172",
+    "name": "Opp Hospital Sultanah Aminah",
+    "latitude": 1.45724,
+    "longitude": 103.74661,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80004173",
+    "name": "Opp Kampung Pasir",
+    "latitude": 1.49698,
+    "longitude": 103.70152,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004174",
+    "name": "Kipmart Tampoi",
+    "latitude": 1.50824,
+    "longitude": 103.68931,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004176",
+    "name": "OPP Hab Pekan Senai",
+    "latitude": 1.59991,
+    "longitude": 103.64467,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80004181",
+    "name": "Bandar Baru UDA",
+    "latitude": 1.48961,
+    "longitude": 103.71202,
+    "routes": [
+      "J16",
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004183",
+    "name": "Plaza Pelangi",
+    "latitude": 1.48106,
+    "longitude": 103.76468,
+    "routes": [
+      "J10",
+      "J11",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80004189",
+    "name": "OPP The Store Pandan",
+    "latitude": 1.53212,
+    "longitude": 103.78216,
+    "routes": [
+      "J10",
+      "J16",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80004191",
+    "name": "Petron Pandan",
+    "latitude": 1.5249,
+    "longitude": 103.77105,
+    "routes": [
+      "J10",
+      "J11",
+      "J16",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80004193",
+    "name": "Shell Bakawali",
+    "latitude": 1.54388,
+    "longitude": 103.792,
+    "routes": [
+      "J10",
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80004196",
+    "name": "Taman Desa Cemerlang",
+    "latitude": 1.56584,
+    "longitude": 103.80837,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80004199",
+    "name": "Terminal Taman Universiti",
+    "latitude": 1.53833,
+    "longitude": 103.62836,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004201",
+    "name": "Kampung Melayu Muafakat",
+    "latitude": 1.44372,
+    "longitude": 103.59126,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004203",
+    "name": "Kilang Nishinihon",
+    "latitude": 1.43387,
+    "longitude": 103.59015,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004204",
+    "name": "Opp Kilang Nishinihon",
+    "latitude": 1.43396,
+    "longitude": 103.58985,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004211",
+    "name": "Kampung Bukit Kecil",
+    "latitude": 1.39212,
+    "longitude": 103.59031,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004212",
+    "name": "Kampung Paya Mengkuang",
+    "latitude": 1.38623,
+    "longitude": 103.58371,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004215",
+    "name": "Kampung Tiram Duku",
+    "latitude": 1.38434,
+    "longitude": 103.58133,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004216",
+    "name": "Opp Dewan Serbaguna Taman Cendana 2",
+    "latitude": 1.48771,
+    "longitude": 103.91217,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80004217",
+    "name": "Dewan Serbaguna Taman Cendana 2",
+    "latitude": 1.48796,
+    "longitude": 103.91253,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80004221",
+    "name": "RENAISSANCE",
+    "latitude": 1.49401,
+    "longitude": 103.81302,
+    "routes": [
+      "J21",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80004223",
+    "name": "Kampung Tiram Duku 2",
+    "latitude": 1.3862,
+    "longitude": 103.57669,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004226",
+    "name": "OPP BSN Senai",
+    "latitude": 1.61284,
+    "longitude": 103.64736,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80004229",
+    "name": "Opp GIAT MARA",
+    "latitude": 1.382,
+    "longitude": 103.56702,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004231",
+    "name": "Opp SK Tiram Duku",
+    "latitude": 1.38183,
+    "longitude": 103.56577,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004233",
+    "name": "SK Tiram Duku",
+    "latitude": 1.38167,
+    "longitude": 103.56583,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004234",
+    "name": "Simpang PTP",
+    "latitude": 1.37767,
+    "longitude": 103.56101,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004239",
+    "name": "Masjid Al Muhamadi Kampung Pekajang",
+    "latitude": 1.36921,
+    "longitude": 103.55832,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004250",
+    "name": "Opp SK Tanjung Adang",
+    "latitude": 1.35319,
+    "longitude": 103.56495,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004251",
+    "name": "JB Sentral",
+    "latitude": 1.46352,
+    "longitude": 103.76496,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J21",
+      "J22",
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80004252",
+    "name": "Pejabat Pos Besar",
+    "latitude": 1.45546,
+    "longitude": 103.76188,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J22",
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80004253",
+    "name": "SK Tanjung Adang",
+    "latitude": 1.35356,
+    "longitude": 103.56644,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004256",
+    "name": "Opp Jalan Tun Abdul Razak",
+    "latitude": 1.48034,
+    "longitude": 103.75299,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80004258",
+    "name": "Opp Saujana Seafood",
+    "latitude": 1.35224,
+    "longitude": 103.57165,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004260",
+    "name": "Saujana Seafood",
+    "latitude": 1.35192,
+    "longitude": 103.57108,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004270",
+    "name": "Larkin Sentral",
+    "latitude": 1.49487,
+    "longitude": 103.74263,
+    "routes": [
+      "J13",
+      "J16",
+      "J40",
+      "J44",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004271",
+    "name": "Kampung Pok",
+    "latitude": 1.35757,
+    "longitude": 103.58028,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004272",
+    "name": "Kampung Pok Besar",
+    "latitude": 1.3583,
+    "longitude": 103.58216,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004275",
+    "name": "OPP Pertubuhan Peladang",
+    "latitude": 1.64518,
+    "longitude": 103.61653,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80004277",
+    "name": "Al Ikhsan Taman U",
+    "latitude": 1.53965,
+    "longitude": 103.63174,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004278",
+    "name": "SK Murni Pok",
+    "latitude": 1.35996,
+    "longitude": 103.58738,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004281",
+    "name": "KSL City",
+    "latitude": 1.48571,
+    "longitude": 103.76297,
+    "routes": [
+      "J100"
+    ]
+  },
+  {
+    "stop_id": "80004285",
+    "name": "Jeti Kampung Pok",
+    "latitude": 1.36012,
+    "longitude": 103.59131,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004286",
+    "name": "Opp Holiday Plaza",
+    "latitude": 1.48807,
+    "longitude": 103.75941,
+    "routes": [
+      "J100"
+    ]
+  },
+  {
+    "stop_id": "80004288",
+    "name": "Warung Santai Cik Ton",
+    "latitude": 1.35591,
+    "longitude": 103.60771,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004289",
+    "name": "Danga City Mall",
+    "latitude": 1.4758,
+    "longitude": 103.75446,
+    "routes": [
+      "J100",
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80004292",
+    "name": "SK TG Kupang",
+    "latitude": 1.3595,
+    "longitude": 103.61238,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004296",
+    "name": "Kampung Ladang",
+    "latitude": 1.36596,
+    "longitude": 103.61968,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004298",
+    "name": "Kampung Ladang 2",
+    "latitude": 1.36983,
+    "longitude": 103.62503,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004299",
+    "name": "Warung Rosalina Kampung Ladang",
+    "latitude": 1.37327,
+    "longitude": 103.62832,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004302",
+    "name": "Kampung Pendas Baru",
+    "latitude": 1.37868,
+    "longitude": 103.63418,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80004317",
+    "name": "Opp Masjid Tan Sri Ainuddin",
+    "latitude": 1.53022,
+    "longitude": 103.62352,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004318",
+    "name": "Opp Kelab Sukan dan Rekreasi Taman Unive",
+    "latitude": 1.53436,
+    "longitude": 103.62227,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004320",
+    "name": "Perpustakaan Awam Taman Universiti",
+    "latitude": 1.53757,
+    "longitude": 103.62539,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004321",
+    "name": "Opp Pangsapuri Meranti",
+    "latitude": 1.54468,
+    "longitude": 103.62485,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004322",
+    "name": "U MALL",
+    "latitude": 1.54666,
+    "longitude": 103.62268,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004325",
+    "name": "Taman Teratai 1",
+    "latitude": 1.57142,
+    "longitude": 103.6155,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004327",
+    "name": "SRI PULAI PERDANA (1)",
+    "latitude": 1.56574,
+    "longitude": 103.61151,
+    "routes": [
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004329",
+    "name": "SRI PULAI PERDANA 2",
+    "latitude": 1.56549,
+    "longitude": 103.59807,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004330",
+    "name": "Petronas Kangkar Pulai",
+    "latitude": 1.55812,
+    "longitude": 103.5953,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004334",
+    "name": "Opp SK Kangkar Pulai 2",
+    "latitude": 1.55167,
+    "longitude": 103.5807,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004336",
+    "name": "Taman Pulai Indah (2)",
+    "latitude": 1.54408,
+    "longitude": 103.58069,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004345",
+    "name": "SImpang Jalan Kemuliaan 30",
+    "latitude": 1.52689,
+    "longitude": 103.62491,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004347",
+    "name": "SK Taman Universiti 3",
+    "latitude": 1.52658,
+    "longitude": 103.61965,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004351",
+    "name": "Surau Al Mukminun Taman U",
+    "latitude": 1.53571,
+    "longitude": 103.61411,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004353",
+    "name": "SK Taman Universiti 1",
+    "latitude": 1.53608,
+    "longitude": 103.61822,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004354",
+    "name": "Opp AEON Taman Universiti",
+    "latitude": 1.54144,
+    "longitude": 103.62828,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004356",
+    "name": "TAMAN SRI SKUDAI",
+    "latitude": 1.54969,
+    "longitude": 103.65196,
+    "routes": [
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004358",
+    "name": "SMK Skudai",
+    "latitude": 1.54873,
+    "longitude": 103.65399,
+    "routes": [
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004360",
+    "name": "Caltex Tuta",
+    "latitude": 1.52719,
+    "longitude": 103.66507,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80004363",
+    "name": "Masjid Tan Sri Ainuddin Taman U",
+    "latitude": 1.53037,
+    "longitude": 103.62349,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004365",
+    "name": "SK Taman Universiti 4",
+    "latitude": 1.53427,
+    "longitude": 103.62701,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004366",
+    "name": "Medan Selera MBIP",
+    "latitude": 1.53558,
+    "longitude": 103.62818,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004369",
+    "name": "SImpang Jalan Kemuliaan 21",
+    "latitude": 1.52912,
+    "longitude": 103.62434,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004370",
+    "name": "Surau Al Falah Taman U",
+    "latitude": 1.52489,
+    "longitude": 103.62155,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004371",
+    "name": "Jalan Penyiaran",
+    "latitude": 1.52952,
+    "longitude": 103.61659,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004373",
+    "name": "SK Taman Universiti 2",
+    "latitude": 1.53212,
+    "longitude": 103.61377,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004374",
+    "name": "SA Taman Universiti",
+    "latitude": 1.53401,
+    "longitude": 103.61237,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004375",
+    "name": "Simpang Jalan Penyiaran 51",
+    "latitude": 1.53718,
+    "longitude": 103.61565,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004377",
+    "name": "Kelab Sukan dan Rekreasi Taman Universit",
+    "latitude": 1.53408,
+    "longitude": 103.62178,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004378",
+    "name": "Kawasan Perindustrian Taman Universiti",
+    "latitude": 1.53597,
+    "longitude": 103.62366,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004382",
+    "name": "Medan Selera Taman Sri Pulai 1",
+    "latitude": 1.56745,
+    "longitude": 103.61881,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004385",
+    "name": "Taman Teratai 2",
+    "latitude": 1.57144,
+    "longitude": 103.61345,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004387",
+    "name": "Opp SMK Pasir Gudang",
+    "latitude": 1.47041,
+    "longitude": 103.90556,
+    "routes": [
+      "J205",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80004388",
+    "name": "SK Taman Cendana",
+    "latitude": 1.4866,
+    "longitude": 103.90475,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80004389",
+    "name": "Taman Cendana Blok 10",
+    "latitude": 1.48834,
+    "longitude": 103.90683,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80004390",
+    "name": "Opp Taman Cendana Blok 34",
+    "latitude": 1.4878,
+    "longitude": 103.91074,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80004391",
+    "name": "Taman Sri Pulai (Jalan Batai 9)",
+    "latitude": 1.57133,
+    "longitude": 103.61695,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004392",
+    "name": "Medan Selera Taman Sri Pulai 2",
+    "latitude": 1.56848,
+    "longitude": 103.61883,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004393",
+    "name": "Opp Medan Selera Taman Sri Pulai 1",
+    "latitude": 1.56731,
+    "longitude": 103.6189,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004395",
+    "name": "Petron Jalan Sri Pulai",
+    "latitude": 1.56409,
+    "longitude": 103.6188,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004398",
+    "name": "Opp Kampung Nesa",
+    "latitude": 1.56651,
+    "longitude": 103.60628,
+    "routes": [
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004399",
+    "name": "Opp Petronas Kangkar Pulai",
+    "latitude": 1.55849,
+    "longitude": 103.59523,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004401",
+    "name": "Dewan Raya Kangkar Pulai",
+    "latitude": 1.55731,
+    "longitude": 103.5935,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004411",
+    "name": "JALAN PULAI BESTARI 22 (2)",
+    "latitude": 1.55757,
+    "longitude": 103.58943,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80004414",
+    "name": "Simpang Empat Bandar Pulai Jaya",
+    "latitude": 1.56663,
+    "longitude": 103.59875,
+    "routes": [
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004416",
+    "name": "Opp SRI PULAI PERDANA (1)",
+    "latitude": 1.56591,
+    "longitude": 103.61144,
+    "routes": [
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004417",
+    "name": "Sri Pulai Perdana (2)",
+    "latitude": 1.56631,
+    "longitude": 103.60915,
+    "routes": [
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004419",
+    "name": "Opp Arked Pulai Perdana",
+    "latitude": 1.56517,
+    "longitude": 103.61347,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004420",
+    "name": "Opp Taman Sri Pulai (Lebuhraya Skudai -",
+    "latitude": 1.5627,
+    "longitude": 103.61757,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80004424",
+    "name": "Blok 64",
+    "latitude": 1.50664,
+    "longitude": 103.6523,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80004425",
+    "name": "SK Taman Damai Jaya",
+    "latitude": 1.50244,
+    "longitude": 103.64829,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80004426",
+    "name": "Jalan Makmur 1 / Makmur 2",
+    "latitude": 1.50069,
+    "longitude": 103.64669,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80004428",
+    "name": "Opp Pasaraya Everjoy",
+    "latitude": 1.49546,
+    "longitude": 103.64333,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80004429",
+    "name": "Taman Nusajaya Mas 1",
+    "latitude": 1.49339,
+    "longitude": 103.64148,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80004430",
+    "name": "Taman Nusa Jaya Mas 2",
+    "latitude": 1.49184,
+    "longitude": 103.64016,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80004431",
+    "name": "Pasaraya Golden Moon",
+    "latitude": 1.48906,
+    "longitude": 103.63948,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80004432",
+    "name": "Taman Selesa Jaya",
+    "latitude": 1.48795,
+    "longitude": 103.63917,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80004440",
+    "name": "Jalan Makmur 15",
+    "latitude": 1.50287,
+    "longitude": 103.6487,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80004447",
+    "name": "Pasaraya Yos Jalan Tembikai 2",
+    "latitude": 1.48443,
+    "longitude": 103.95374,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80004463",
+    "name": "BEST VISION",
+    "latitude": 1.52948,
+    "longitude": 103.665,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80004488",
+    "name": "Terminal Bas Masai",
+    "latitude": 1.48682,
+    "longitude": 103.88541,
+    "routes": [
+      "J20",
+      "J200",
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80004491",
+    "name": "Opp Hentian Bas Taman Sri Saujana",
+    "latitude": 1.67211,
+    "longitude": 103.85071,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80004492",
+    "name": "Kuil Sri Maha Mariamman",
+    "latitude": 1.69147,
+    "longitude": 103.86961,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80005497",
+    "name": "CIDB Johor",
+    "latitude": 1.51479,
+    "longitude": 103.73728,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80005498",
+    "name": "Opp CIDB Johor",
+    "latitude": 1.51457,
+    "longitude": 103.73727,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80005504",
+    "name": "Opp Legoland",
+    "latitude": 1.42762,
+    "longitude": 103.63418,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80005505",
+    "name": "Legoland",
+    "latitude": 1.42782,
+    "longitude": 103.63396,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80005515",
+    "name": "ZY Motorsport",
+    "latitude": 1.53075,
+    "longitude": 103.6185,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80005516",
+    "name": "Terminal Putri Kulai",
+    "latitude": 1.65547,
+    "longitude": 103.57217,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80006517",
+    "name": "Opp SMK Gelang Patah",
+    "latitude": 1.44931,
+    "longitude": 103.59066,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80006519",
+    "name": "Opp Econsave Pontian",
+    "latitude": 1.48038,
+    "longitude": 103.39694,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006520",
+    "name": "Opp THE COOKIES FACTORY",
+    "latitude": 1.48391,
+    "longitude": 103.4059,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006521",
+    "name": "THE COOKIES FACTORY",
+    "latitude": 1.48372,
+    "longitude": 103.40597,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006522",
+    "name": "Opp Pekan Nenas",
+    "latitude": 1.50227,
+    "longitude": 103.5173,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006523",
+    "name": "KILANG JCS",
+    "latitude": 1.48545,
+    "longitude": 103.41997,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006524",
+    "name": "Taman Impian Indah",
+    "latitude": 1.48464,
+    "longitude": 103.40949,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006525",
+    "name": "KAMPUNG PARIT KECHIL",
+    "latitude": 1.48731,
+    "longitude": 103.42331,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006526",
+    "name": "Opp KAMPUNG PARIT KECHIL",
+    "latitude": 1.48728,
+    "longitude": 103.42299,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006528",
+    "name": "Taman Desa Molek",
+    "latitude": 1.49162,
+    "longitude": 103.43025,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006529",
+    "name": "Klinik Desa Pengkalan Raja",
+    "latitude": 1.52356,
+    "longitude": 103.47752,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006530",
+    "name": "Opp TAMAN MUTIARA (SMK TAN SRI OTHMAN MO",
+    "latitude": 1.49458,
+    "longitude": 103.43513,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006531",
+    "name": "TAMAN MUTIARA (SMK TAN SRI OTHMAN MOHD S",
+    "latitude": 1.49441,
+    "longitude": 103.43452,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006532",
+    "name": "OPP SIMPANG PARIT HAJI OTHMAN",
+    "latitude": 1.50015,
+    "longitude": 103.4421,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006533",
+    "name": "SIMPANG PARIT HAJI OTHMAN",
+    "latitude": 1.5014,
+    "longitude": 103.44292,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006534",
+    "name": "Mardi Pontian",
+    "latitude": 1.50885,
+    "longitude": 103.44487,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006535",
+    "name": "OPP Mardi Pontian",
+    "latitude": 1.5091,
+    "longitude": 103.44479,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80006536",
+    "name": "TM Point Skudai / MZ WORLD",
+    "latitude": 1.52655,
+    "longitude": 103.66744,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80006537",
+    "name": "Shell Tun Aminah",
+    "latitude": 1.52242,
+    "longitude": 103.66333,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80006538",
+    "name": "PERSATUAN PENGANUT BUDHA BAO LIAN SI",
+    "latitude": 1.51757,
+    "longitude": 103.65909,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80006558",
+    "name": "PERUMAHAN RAKYAT LIMA KEDAI",
+    "latitude": 1.50418,
+    "longitude": 103.62169,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80007569",
+    "name": "Opp TAMAN NUSA BESTARI 3",
+    "latitude": 1.49334,
+    "longitude": 103.65753,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80007570",
+    "name": "TAMAN NUSA BESTARI 3",
+    "latitude": 1.49319,
+    "longitude": 103.65743,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80007581",
+    "name": "Petronas Tampoi Utama",
+    "latitude": 1.50194,
+    "longitude": 103.68721,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80007582",
+    "name": "Opp Petronas Tampoi Utama",
+    "latitude": 1.50212,
+    "longitude": 103.68712,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80007583",
+    "name": "Medan Selera Perling",
+    "latitude": 1.49835,
+    "longitude": 103.6818,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80007584",
+    "name": "Opp Medan Selera Perling",
+    "latitude": 1.49791,
+    "longitude": 103.68107,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80007586",
+    "name": "Regency Specialist Hospital",
+    "latitude": 1.49699,
+    "longitude": 103.87177,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80007588",
+    "name": "Main Entrance Sutera Mall",
+    "latitude": 1.51703,
+    "longitude": 103.67147,
+    "routes": [
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80007594",
+    "name": "Opp Mcdonalds Taman Sutera",
+    "latitude": 1.52261,
+    "longitude": 103.67966,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80007596",
+    "name": "Opp Taman Tasek",
+    "latitude": 1.48677,
+    "longitude": 103.72432,
+    "routes": [
+      "J40",
+      "J44",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80007597",
+    "name": "Taman Tasek",
+    "latitude": 1.4872,
+    "longitude": 103.72468,
+    "routes": [
+      "J40",
+      "J44",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80007598",
+    "name": "Opp Burger King",
+    "latitude": 1.48875,
+    "longitude": 103.72764,
+    "routes": [
+      "J40",
+      "J44",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80007599",
+    "name": "Burger King",
+    "latitude": 1.48856,
+    "longitude": 103.72768,
+    "routes": [
+      "J40",
+      "J44",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80007615",
+    "name": "Impian Business Park",
+    "latitude": 1.48729,
+    "longitude": 103.75137,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80007617",
+    "name": "SJK (C) Foon Yew 3",
+    "latitude": 1.49207,
+    "longitude": 103.75142,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80007619",
+    "name": "Opp Stadium Larkin",
+    "latitude": 1.49565,
+    "longitude": 103.75094,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80007620",
+    "name": "Stadium Larkin",
+    "latitude": 1.49654,
+    "longitude": 103.75074,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80007624",
+    "name": "Perkuburan Mahmoodiah",
+    "latitude": 1.46262,
+    "longitude": 103.74703,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80007675",
+    "name": "Opp Taman Timur",
+    "latitude": 1.49916,
+    "longitude": 103.64761,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80007676",
+    "name": "Taman Timur",
+    "latitude": 1.49904,
+    "longitude": 103.64754,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80007691",
+    "name": "Masjid Taman Perling",
+    "latitude": 1.49583,
+    "longitude": 103.67892,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80007696",
+    "name": "Prima Regency 1",
+    "latitude": 1.52357,
+    "longitude": 103.81146,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80007697",
+    "name": "OPP Prima Regency 1",
+    "latitude": 1.52343,
+    "longitude": 103.81139,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80007699",
+    "name": "Opp Restoran Pekin Johor Jaya",
+    "latitude": 1.52427,
+    "longitude": 103.80767,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80007700",
+    "name": "Restoran Pekin Johor Jaya",
+    "latitude": 1.52418,
+    "longitude": 103.80761,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80007705",
+    "name": "Opp Balai Polis Johor Jaya",
+    "latitude": 1.52979,
+    "longitude": 103.79442,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80007707",
+    "name": "Balai Polis Johor Jaya",
+    "latitude": 1.5298,
+    "longitude": 103.79458,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80007708",
+    "name": "Taman Molek",
+    "latitude": 1.53196,
+    "longitude": 103.79258,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80007709",
+    "name": "Opp Taman Molek",
+    "latitude": 1.53273,
+    "longitude": 103.7921,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80007713",
+    "name": "Desa Perwira",
+    "latitude": 1.53513,
+    "longitude": 103.78953,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80007723",
+    "name": "Puteri Harbour Ferry Terminal",
+    "latitude": 1.4142,
+    "longitude": 103.6599,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80007739",
+    "name": "Hostel Kilang",
+    "latitude": 1.54065,
+    "longitude": 103.64076,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80007740",
+    "name": "Opp Hostel Kilang",
+    "latitude": 1.54114,
+    "longitude": 103.64133,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80007741",
+    "name": "BHP Tmn Desa Skudai",
+    "latitude": 1.54457,
+    "longitude": 103.64393,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80007742",
+    "name": "Opp BHP Tmn Desa Skudai",
+    "latitude": 1.5448,
+    "longitude": 103.64401,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80007751",
+    "name": "Bakar Batu",
+    "latitude": 1.49612,
+    "longitude": 103.78418,
+    "routes": [
+      "J21",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80007757",
+    "name": "OPP Pulada",
+    "latitude": 1.63064,
+    "longitude": 103.82491,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80007758",
+    "name": "Pulada",
+    "latitude": 1.62952,
+    "longitude": 103.82371,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80007760",
+    "name": "OPP Ladang Tai Tak",
+    "latitude": 1.686,
+    "longitude": 103.86444,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80007761",
+    "name": "Opp Econsave Taman Putri",
+    "latitude": 1.65845,
+    "longitude": 103.57844,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80007762",
+    "name": "Econsave Taman Putri",
+    "latitude": 1.65842,
+    "longitude": 103.57844,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80007763",
+    "name": "Todays Mall",
+    "latitude": 1.60837,
+    "longitude": 103.8218,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80007764",
+    "name": "OPP Todays Mall",
+    "latitude": 1.60695,
+    "longitude": 103.82202,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80007765",
+    "name": "opp Taman Tiram Jaya",
+    "latitude": 1.60291,
+    "longitude": 103.82083,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80007766",
+    "name": "Taman Tiram Jaya",
+    "latitude": 1.60307,
+    "longitude": 103.82071,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80007781",
+    "name": "Opp Jejantas Kampung Ubi",
+    "latitude": 1.51839,
+    "longitude": 103.75644,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80007782",
+    "name": "Jejantas Kampung Ubi",
+    "latitude": 1.51829,
+    "longitude": 103.75546,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80007783",
+    "name": "Jenjantas Kampug Melayu",
+    "latitude": 1.5185,
+    "longitude": 103.75312,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80007784",
+    "name": "Opp Jejantas Kampung Melayu",
+    "latitude": 1.51862,
+    "longitude": 103.75315,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80007786",
+    "name": "Shell Taman Gembira",
+    "latitude": 1.51809,
+    "longitude": 103.74445,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80007787",
+    "name": "Opp Shell Taman Gembira",
+    "latitude": 1.51802,
+    "longitude": 103.74456,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80007852",
+    "name": "GP Sentral",
+    "latitude": 1.47861,
+    "longitude": 103.58321,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80008035",
+    "name": "Taman Johor",
+    "latitude": 1.51153,
+    "longitude": 103.68748,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80008037",
+    "name": "Kondominium Datin Halimah",
+    "latitude": 1.50346,
+    "longitude": 103.73481,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80008055",
+    "name": "Lot 10",
+    "latitude": 1.45426,
+    "longitude": 103.75828,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80008080",
+    "name": "Petronas Selesa Jaya",
+    "latitude": 1.48552,
+    "longitude": 103.63862,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80008081",
+    "name": "Bandar Selesa Jaya",
+    "latitude": 1.48445,
+    "longitude": 103.63706,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80008097",
+    "name": "Johor Tourist Information Center",
+    "latitude": 1.4568,
+    "longitude": 103.75929,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80008117",
+    "name": "HAB TAMAN TAN SRI YAACOB",
+    "latitude": 1.49726,
+    "longitude": 103.65983,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80008192",
+    "name": "OPP Kondo Datin Halimah",
+    "latitude": 1.50409,
+    "longitude": 103.73447,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80008194",
+    "name": "OPP Shell Pandan",
+    "latitude": 1.52639,
+    "longitude": 103.77486,
+    "routes": [
+      "J10",
+      "J11",
+      "J16",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80008195",
+    "name": "Opp Smart Pandan",
+    "latitude": 1.53383,
+    "longitude": 103.78399,
+    "routes": [
+      "J10",
+      "J16",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80008196",
+    "name": "IKEA Tebrau Jalan Tebrau",
+    "latitude": 1.55211,
+    "longitude": 103.80101,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80008197",
+    "name": "Kuil Arulmigu Sri Muniswarar",
+    "latitude": 1.56971,
+    "longitude": 103.81274,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80008198",
+    "name": "Opp Kawasan Perindustrian Jalan Johor",
+    "latitude": 1.70023,
+    "longitude": 103.87952,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80008199",
+    "name": "OPP SMK Tun Habab",
+    "latitude": 1.72145,
+    "longitude": 103.8972,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80008200",
+    "name": "Opp Taman Kota Intan",
+    "latitude": 1.71732,
+    "longitude": 103.8844,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80008298",
+    "name": "Apartment Larkin Indah",
+    "latitude": 1.49804,
+    "longitude": 103.73695,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80008418",
+    "name": "Terminal Bas Pasir Gudang",
+    "latitude": 1.46583,
+    "longitude": 103.90133,
+    "routes": [
+      "J205",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80008435",
+    "name": "Prima Regency 2",
+    "latitude": 1.52325,
+    "longitude": 103.81282,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80008436",
+    "name": "Opp Prima Regency 2",
+    "latitude": 1.52327,
+    "longitude": 103.81269,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80008455",
+    "name": "Opp SK Taman Damai Jaya",
+    "latitude": 1.50247,
+    "longitude": 103.64838,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80008477",
+    "name": "Opp TAMAN SRI SKUDAI",
+    "latitude": 1.55066,
+    "longitude": 103.65003,
+    "routes": [
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80008480",
+    "name": "Opp Hutan Bandar MPJBT",
+    "latitude": 1.51305,
+    "longitude": 103.63318,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80008481",
+    "name": "Jalan Sri Orkid 33",
+    "latitude": 1.50781,
+    "longitude": 103.63747,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80008488",
+    "name": "Nusa Sentral 2 B. Stop",
+    "latitude": 1.46828,
+    "longitude": 103.61654,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80008489",
+    "name": "OPP Nusa Sentral 2 Bus Stop",
+    "latitude": 1.46834,
+    "longitude": 103.61644,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80008490",
+    "name": "Paradigm Mall",
+    "latitude": 1.51513,
+    "longitude": 103.68491,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80008491",
+    "name": "Opp Paradigm Mall",
+    "latitude": 1.51525,
+    "longitude": 103.68457,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80008535",
+    "name": "Jalan Setia 1 Opp Setia Park",
+    "latitude": 1.56961,
+    "longitude": 103.75623,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80008541",
+    "name": "Orchid Valley",
+    "latitude": 1.55881,
+    "longitude": 103.56919,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80008542",
+    "name": "PULAI HIJAUAN",
+    "latitude": 1.55986,
+    "longitude": 103.57625,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80008545",
+    "name": "Maybank Taman Nusantara",
+    "latitude": 1.46231,
+    "longitude": 103.58423,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80008546",
+    "name": "Opp Maybank Taman Nusantara",
+    "latitude": 1.4616,
+    "longitude": 103.58466,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80008551",
+    "name": "Opp Maybank Bandar Seri Alam",
+    "latitude": 1.493078,
+    "longitude": 103.874256,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80008557",
+    "name": "AEON (MAIN) Permas Jaya",
+    "latitude": 1.4958,
+    "longitude": 103.81655,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80008558",
+    "name": "Istana Pasir Pelangi",
+    "latitude": 1.47813,
+    "longitude": 103.7813,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80008565",
+    "name": "Shell Jambatan Permas",
+    "latitude": 1.492396,
+    "longitude": 103.805058,
+    "routes": [
+      "J21",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80008566",
+    "name": "Opp Shell Jambatan Permas",
+    "latitude": 1.49247,
+    "longitude": 103.80522,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80008571",
+    "name": "Kg Bakar Batu",
+    "latitude": 1.49596,
+    "longitude": 103.78445,
+    "routes": [
+      "J21",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80008572",
+    "name": "Opp Todays Market (Jalan Masai Lama)",
+    "latitude": 1.49342,
+    "longitude": 103.87228,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80008573",
+    "name": "Opp Desa Perwira",
+    "latitude": 1.53525,
+    "longitude": 103.78947,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80008583",
+    "name": "Dewan Serbaguna Permas Jaya",
+    "latitude": 1.497679,
+    "longitude": 103.824135,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80008584",
+    "name": "Surau Al Hidayah",
+    "latitude": 1.48928,
+    "longitude": 103.68653,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80008597",
+    "name": "Pangsapuri Ledang Jalan Padi Mahsuri",
+    "latitude": 1.49763,
+    "longitude": 103.71266,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80008598",
+    "name": "Opp SMK Bandar Baru Uda",
+    "latitude": 1.49665,
+    "longitude": 103.71755,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80008599",
+    "name": "SK Bandar Baru Uda 2",
+    "latitude": 1.49431,
+    "longitude": 103.7208,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80008600",
+    "name": "Taman Suria Muafakat",
+    "latitude": 1.48805,
+    "longitude": 103.72266,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80008601",
+    "name": "Sekolah Tun Fatimah",
+    "latitude": 1.49102,
+    "longitude": 103.735121,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80008602",
+    "name": "DEWAN JKR JOHOR BAHRU",
+    "latitude": 1.491747,
+    "longitude": 103.740822,
+    "routes": [
+      "J16",
+      "J40",
+      "J44",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80008605",
+    "name": "SJK C Tampoi",
+    "latitude": 1.500556,
+    "longitude": 103.704948,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80008608",
+    "name": "Tangki Air Taman Molek",
+    "latitude": 1.52799,
+    "longitude": 103.79592,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80008609",
+    "name": "Opp Tangki Air Tmn Molek",
+    "latitude": 1.52844,
+    "longitude": 103.79586,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80008610",
+    "name": "ROSMERAH 9",
+    "latitude": 1.526422,
+    "longitude": 103.800695,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80008612",
+    "name": "Warung Abadi",
+    "latitude": 1.52543,
+    "longitude": 103.80451,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80008616",
+    "name": "MASJID KAMPUNG KANGKAR TEBRAU/SK KANGKAR",
+    "latitude": 1.53372,
+    "longitude": 103.75552,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80008617",
+    "name": "Flat Jalan Bertam 1",
+    "latitude": 1.53816,
+    "longitude": 103.763,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80008620",
+    "name": "Opp Petron Jalan Daya",
+    "latitude": 1.56122,
+    "longitude": 103.7583,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80008629",
+    "name": "KFC TUTA /FARMASI PERENNIAL",
+    "latitude": 1.52406,
+    "longitude": 103.66498,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80008630",
+    "name": "Shell TUTA",
+    "latitude": 1.52264,
+    "longitude": 103.66364,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80008631",
+    "name": "Opp Blok 33 & 34",
+    "latitude": 1.51144,
+    "longitude": 103.65051,
+    "routes": [
+      "J32",
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80008632",
+    "name": "Pasaraya Everjoy",
+    "latitude": 1.49474,
+    "longitude": 103.64298,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80008633",
+    "name": "28 mart",
+    "latitude": 1.49789,
+    "longitude": 103.64678,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80008636",
+    "name": "Opp SMK Skudai",
+    "latitude": 1.54911,
+    "longitude": 103.65405,
+    "routes": [
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80008637",
+    "name": "Opp MBIP Skudai",
+    "latitude": 1.5375,
+    "longitude": 103.66291,
+    "routes": [
+      "J30",
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80008638",
+    "name": "Kampung Nesa",
+    "latitude": 1.56663,
+    "longitude": 103.60605,
+    "routes": [
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80008639",
+    "name": "SK Kangkar Pulai 2",
+    "latitude": 1.55249,
+    "longitude": 103.58055,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80008640",
+    "name": "Taman Pulai Indah (1 )",
+    "latitude": 1.5451,
+    "longitude": 103.58074,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80008641",
+    "name": "Opp Pejabat Pos Skudai",
+    "latitude": 1.53982,
+    "longitude": 103.6606,
+    "routes": [
+      "J30",
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80008643",
+    "name": "Opp ZY Motorsport",
+    "latitude": 1.53073,
+    "longitude": 103.61862,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80008747",
+    "name": "AEON Dato Onn",
+    "latitude": 1.56337,
+    "longitude": 103.734,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80008754",
+    "name": "Opp AEON Bukit Indah",
+    "latitude": 1.4812434724464252,
+    "longitude": 103.65718220942426,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80008774",
+    "name": "Taman Kota Kulai",
+    "latitude": 1.66866,
+    "longitude": 103.58029,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80008806",
+    "name": "SOGO Mid Valley",
+    "latitude": 1.50061,
+    "longitude": 103.77667,
+    "routes": [
+      "J15"
+    ]
+  },
+  {
+    "stop_id": "80008836",
+    "name": "Opp Universal Cable",
+    "latitude": 1.53553,
+    "longitude": 103.75949,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80008917",
+    "name": "Taman Sri Pulai (Lebuhraya Skudai - Pont",
+    "latitude": 1.56255,
+    "longitude": 103.61756,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80008923",
+    "name": "KFC Taman Puteri Wangsa",
+    "latitude": 1.57196,
+    "longitude": 103.81358,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80008933",
+    "name": "Opp TJ Mart Saleng",
+    "latitude": 1.633561327222587,
+    "longitude": 103.63262677813464,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80010015",
+    "name": "Tadika Setia indah",
+    "latitude": 1.57255,
+    "longitude": 103.75127,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80010038",
+    "name": "Sekolah Agama Taman Daya",
+    "latitude": 1.55426886334,
+    "longitude": 103.754164686,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80010072",
+    "name": "PPR Setia Indah",
+    "latitude": 1.57011,
+    "longitude": 103.75416,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80010078",
+    "name": "Bus Stop Opp TD Point",
+    "latitude": 1.56645,
+    "longitude": 103.75927,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80010079",
+    "name": "TD Point",
+    "latitude": 1.56660507485,
+    "longitude": 103.75894841,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80010093",
+    "name": "Fraser Place",
+    "latitude": 1.413472,
+    "longitude": 103.654806,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80010094",
+    "name": "Teega Suits",
+    "latitude": 1.414111,
+    "longitude": 103.653056,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80010095",
+    "name": "Opp Persiaran Laksamana",
+    "latitude": 1.41864,
+    "longitude": 103.64858,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80010110",
+    "name": "Petronas Sri Orkid",
+    "latitude": 1.50751,
+    "longitude": 103.63973,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80010112",
+    "name": "2N Shop Jalan Hang Jebat",
+    "latitude": 1.51193,
+    "longitude": 103.6455,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80010127",
+    "name": "Pangsapuri Permas Jaya Zon 1",
+    "latitude": 1.49921,
+    "longitude": 103.82691,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80010128",
+    "name": "Masjid Permas 8",
+    "latitude": 1.50005,
+    "longitude": 103.8248,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80010255",
+    "name": "Taman Desa Baiduri",
+    "latitude": 1.66623,
+    "longitude": 103.57721,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80010256",
+    "name": "Opp Jalan Sri Putri 1/15",
+    "latitude": 1.66662,
+    "longitude": 103.57665,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80010272",
+    "name": "Kampung Sepakat",
+    "latitude": 1.58173,
+    "longitude": 103.65426,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80010273",
+    "name": "Opp kampung Sepakat",
+    "latitude": 1.58197,
+    "longitude": 103.65337,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80010275",
+    "name": "Masjid Taman Pulai Indah",
+    "latitude": 1.5382,
+    "longitude": 103.582,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80010281",
+    "name": "Opp FLAT KANGKAR PULAI (1)",
+    "latitude": 1.55394,
+    "longitude": 103.58939,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80010282",
+    "name": "FLAT KANGKAR PULAI (1)",
+    "latitude": 1.55383,
+    "longitude": 103.5895,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80010283",
+    "name": "Opp SRI PULAI PERDANA 2 (1)",
+    "latitude": 1.56538,
+    "longitude": 103.59822,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80010284",
+    "name": "Opp Simpang Empat Bandar Pulai Jaya",
+    "latitude": 1.56652,
+    "longitude": 103.59868,
+    "routes": [
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80010286",
+    "name": "Sekolah Agama Taman Sri Pulai",
+    "latitude": 1.57026,
+    "longitude": 103.61873,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80010287",
+    "name": "Opp Petron Taman Sri Pulai",
+    "latitude": 1.56378,
+    "longitude": 103.61888,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80010301",
+    "name": "Padang Awam MDKT",
+    "latitude": 1.72427,
+    "longitude": 103.89871,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80010302",
+    "name": "Econsave Sri Lalang",
+    "latitude": 1.71927,
+    "longitude": 103.89346,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80010303",
+    "name": "Opp Econsave Sri Lalang",
+    "latitude": 1.71939,
+    "longitude": 103.89344,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80010304",
+    "name": "Petronas Taman Sri Saujana",
+    "latitude": 1.67567,
+    "longitude": 103.85238,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80010305",
+    "name": "Opp Petronas Taman Sri Saujana",
+    "latitude": 1.67563,
+    "longitude": 103.85224,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80010310",
+    "name": "Taman Pulai Flora",
+    "latitude": 1.55067,
+    "longitude": 103.62434,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80010317",
+    "name": "SImpang Jalan Kemuliaan 9",
+    "latitude": 1.52924,
+    "longitude": 103.61981,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80010438",
+    "name": "R&F Mall",
+    "latitude": 1.46001,
+    "longitude": 103.76859,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80010439",
+    "name": "OPP R&F Mall",
+    "latitude": 1.459885,
+    "longitude": 103.768063,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80010460",
+    "name": "1 Medini Hub",
+    "latitude": 1.4193,
+    "longitude": 103.63671,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011088",
+    "name": "Smart Pandan",
+    "latitude": 1.5336,
+    "longitude": 103.78338,
+    "routes": [
+      "J10",
+      "J16",
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80011124",
+    "name": "Opp Taman Rosmerah",
+    "latitude": 1.526865,
+    "longitude": 103.798388,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80011147",
+    "name": "Flat Taman Selesa Jaya",
+    "latitude": 1.48241374139556,
+    "longitude": 103.637886748995,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80011149",
+    "name": "Opp Taman Pulai Flora",
+    "latitude": 1.55029,
+    "longitude": 103.62425,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011151",
+    "name": "Jalan Masai Lama 1",
+    "latitude": 1.51627,
+    "longitude": 103.82765,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80011152",
+    "name": "Opp KipMall Masai",
+    "latitude": 1.48148,
+    "longitude": 103.89174,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80011158",
+    "name": "OPP Kia Motors Plentong",
+    "latitude": 1.52614,
+    "longitude": 103.81684,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80011159",
+    "name": "Taman Bunga Ros",
+    "latitude": 1.52119,
+    "longitude": 103.82066,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80011274",
+    "name": "Opp TM Auto Tyre",
+    "latitude": 1.55529,
+    "longitude": 103.75833,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80011276",
+    "name": "Perling Height",
+    "latitude": 1.47449,
+    "longitude": 103.67902,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011277",
+    "name": "Sg Danga",
+    "latitude": 1.47019,
+    "longitude": 103.69172,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011278",
+    "name": "Opp Sg Danga",
+    "latitude": 1.47039,
+    "longitude": 103.69187,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011279",
+    "name": "Lebuh Medini Utama",
+    "latitude": 1.42295,
+    "longitude": 103.63257,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011280",
+    "name": "Opp Lebuh Medini Utama",
+    "latitude": 1.42306,
+    "longitude": 103.6324,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011281",
+    "name": "Puteri Harbour",
+    "latitude": 1.41688,
+    "longitude": 103.65638,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011283",
+    "name": "Opp Medan Selera Kulai",
+    "latitude": 1.65428,
+    "longitude": 103.60954,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80011284",
+    "name": "MPKU",
+    "latitude": 1.65895,
+    "longitude": 103.60669,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80011285",
+    "name": "Opp MPKU",
+    "latitude": 1.65905,
+    "longitude": 103.60679,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80011286",
+    "name": "Opp SMK Munshi Abdullah",
+    "latitude": 1.66448,
+    "longitude": 103.59633,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80011287",
+    "name": "MENARA MSC CYBERPORT",
+    "latitude": 1.46215,
+    "longitude": 103.77208,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011288",
+    "name": "Opp Menara MSC Cyberport",
+    "latitude": 1.46209,
+    "longitude": 103.77256,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011289",
+    "name": "Masjid Kampung Kangkar Tebrau",
+    "latitude": 1.53383,
+    "longitude": 103.75577,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80011290",
+    "name": "Opp Taman Delima",
+    "latitude": 1.53648,
+    "longitude": 103.76272,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80011291",
+    "name": "Taman Daya",
+    "latitude": 1.54698,
+    "longitude": 103.75797,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80011292",
+    "name": "Jalan Rumbia 39 1",
+    "latitude": 1.54638,
+    "longitude": 103.75572,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80011293",
+    "name": "Opp Tadika Mutiara Taman Daya",
+    "latitude": 1.55827,
+    "longitude": 103.75814,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80011294",
+    "name": "Tadika Mutiara Taman Daya",
+    "latitude": 1.55832,
+    "longitude": 103.75825,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80011295",
+    "name": "Taman Setia Indah",
+    "latitude": 1.56891,
+    "longitude": 103.75934,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80011296",
+    "name": "Opp Hankook Tyre",
+    "latitude": 1.55907,
+    "longitude": 103.75816,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80011297",
+    "name": "Opp Taman Setia Indah",
+    "latitude": 1.5688,
+    "longitude": 103.7594,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80011298",
+    "name": "Wisma Peladang",
+    "latitude": 1.45602,
+    "longitude": 103.7654,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J22",
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80011299",
+    "name": "Opp Johor International School",
+    "latitude": 1.4628,
+    "longitude": 103.73158,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80011300",
+    "name": "Klinik Kesihatan Tampoi",
+    "latitude": 1.49244,
+    "longitude": 103.70725,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011301",
+    "name": "Opp Klinik Kesihatan Tampoi",
+    "latitude": 1.49263,
+    "longitude": 103.70768,
+    "routes": [
+      "J16",
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011302",
+    "name": "SK Pengkalan Rinting",
+    "latitude": 1.49382,
+    "longitude": 103.70509,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011303",
+    "name": "Opp SK Pengkalan Rinting",
+    "latitude": 1.49447,
+    "longitude": 103.70527,
+    "routes": [
+      "J16",
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011304",
+    "name": "B5 Johor Street Market / Plaza Angsana",
+    "latitude": 1.49582,
+    "longitude": 103.70333,
+    "routes": [
+      "J16",
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011305",
+    "name": "Opp Plaza Angsana",
+    "latitude": 1.49493,
+    "longitude": 103.70351,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011306",
+    "name": "SK TAMAN PERLING",
+    "latitude": 1.4946,
+    "longitude": 103.68442,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011307",
+    "name": "Opp Persisiran Perling Spg Jalan Pucung",
+    "latitude": 1.49185,
+    "longitude": 103.68607,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011308",
+    "name": "Persisiran Perling 1",
+    "latitude": 1.49171,
+    "longitude": 103.68597,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011309",
+    "name": "Simpang Jalan Belibis",
+    "latitude": 1.48733,
+    "longitude": 103.68676,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011310",
+    "name": "Opp Simpang Jalan Belibis",
+    "latitude": 1.48743,
+    "longitude": 103.68685,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011311",
+    "name": "Simpang Jalan Sutera",
+    "latitude": 1.48529,
+    "longitude": 103.68715,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011312",
+    "name": "Opp Simpang Jalan Sutera",
+    "latitude": 1.48531,
+    "longitude": 103.68704,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011313",
+    "name": "Dewan Raya Taman Perling",
+    "latitude": 1.484,
+    "longitude": 103.68659,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011314",
+    "name": "Opp Dewan Raya Taman Perling",
+    "latitude": 1.48418,
+    "longitude": 103.6868,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011315",
+    "name": "Shell Taman Perling",
+    "latitude": 1.47963,
+    "longitude": 103.68308,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011316",
+    "name": "Opp Shell Taman Perling",
+    "latitude": 1.47983,
+    "longitude": 103.68344,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011317",
+    "name": "JALAN ISMAIL SULTAN",
+    "latitude": 1.47266,
+    "longitude": 103.6765,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011318",
+    "name": "Opp Lotus Bukit Indah",
+    "latitude": 1.48166,
+    "longitude": 103.66174,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011319",
+    "name": "Lotus Bukit Indah",
+    "latitude": 1.48173,
+    "longitude": 103.6618,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011320",
+    "name": "PERSIARAN INDAH (1)",
+    "latitude": 1.47863,
+    "longitude": 103.65573,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011321",
+    "name": "Opp PERSIARAN INDAH (1)",
+    "latitude": 1.47871,
+    "longitude": 103.65565,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011322",
+    "name": "PERSIARAN INDAH (2)",
+    "latitude": 1.47779,
+    "longitude": 103.65061,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011323",
+    "name": "Opp PERSIARAN INDAH (2)",
+    "latitude": 1.47769,
+    "longitude": 103.65077,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011327",
+    "name": "PERSIARAN INDAH UTAMA",
+    "latitude": 1.48677,
+    "longitude": 103.65095,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011328",
+    "name": "Opp JALAN INDAH 2/1 - 2/11",
+    "latitude": 1.488,
+    "longitude": 103.65658,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011329",
+    "name": "JALAN INDAH 2/1 - 2/11",
+    "latitude": 1.48812,
+    "longitude": 103.65657,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011330",
+    "name": "7-ELEVEN BUKIT INDAH",
+    "latitude": 1.48032,
+    "longitude": 103.66498,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011331",
+    "name": "Opp 7-ELEVEN BUKIT INDAH",
+    "latitude": 1.48086,
+    "longitude": 103.66502,
+    "routes": [
+      "J33",
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011332",
+    "name": "Opp Tune Hotel",
+    "latitude": 1.48383,
+    "longitude": 103.7197,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80011333",
+    "name": "Johor International School",
+    "latitude": 1.46304,
+    "longitude": 103.73155,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80011334",
+    "name": "99 SPEEDMART JALAN NIBONG",
+    "latitude": 1.55492,
+    "longitude": 103.75588,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80011335",
+    "name": "OPP TAMAN JOHOR",
+    "latitude": 1.51163,
+    "longitude": 103.68694,
+    "routes": [
+      "J30",
+      "J31",
+      "J32",
+      "J34",
+      "J40",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011336",
+    "name": "SJK KUO KUANG",
+    "latitude": 1.52824,
+    "longitude": 103.66904,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011337",
+    "name": "TAMAN PERMAINAN TAMAN SRI ORKID",
+    "latitude": 1.51099,
+    "longitude": 103.63978,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011338",
+    "name": "JALAN SKUDAI-GELANG PATAH / LOTUS MUTIAR",
+    "latitude": 1.51301463347767,
+    "longitude": 103.631503337211,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011339",
+    "name": "MASJID KG MELAYU LIMA KEDAI",
+    "latitude": 1.5069,
+    "longitude": 103.62547,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011340",
+    "name": "STADIUM SULTAN IBRAHIM",
+    "latitude": 1.48249,
+    "longitude": 103.61547,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011341",
+    "name": "NUSA SENTRAL 1 B.STOP",
+    "latitude": 1.4696966366725628,
+    "longitude": 103.61641993088892,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011342",
+    "name": "68 AVENUE",
+    "latitude": 1.4527687336023059,
+    "longitude": 103.59882698609323,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011343",
+    "name": "PEJABAT POS GELANG PATAH",
+    "latitude": 1.44855,
+    "longitude": 103.59053,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011344",
+    "name": "DOMINOS TAMAN NUSANTARA",
+    "latitude": 1.4711004033083,
+    "longitude": 103.584793102038,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011345",
+    "name": "OPP DOMINO TAMAN NUSANTARA",
+    "latitude": 1.4717041476809705,
+    "longitude": 103.58520878413884,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011346",
+    "name": "OPP BALAI POLIS GELANG PATAH",
+    "latitude": 1.44752,
+    "longitude": 103.58779,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011347",
+    "name": "OPP PEJABAT POS GELANG PATAH",
+    "latitude": 1.44856,
+    "longitude": 103.59043,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011348",
+    "name": "OPP 68 AVENUE",
+    "latitude": 1.45298,
+    "longitude": 103.59857,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011349",
+    "name": "OPP NUSA SENTRAL 1 B.STOP",
+    "latitude": 1.46968,
+    "longitude": 103.61611,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011350",
+    "name": "OPP STADIUM SULTAN IBRAHIM",
+    "latitude": 1.482159253765107,
+    "longitude": 103.61515951194475,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011351",
+    "name": "Jb Sentral 2",
+    "latitude": 1.46297,
+    "longitude": 103.76529,
+    "routes": [
+      "J100"
+    ]
+  },
+  {
+    "stop_id": "80011352",
+    "name": "OPP MASJID KG MELAYU LIMA KEDAI",
+    "latitude": 1.50719,
+    "longitude": 103.62545,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011353",
+    "name": "OPP JALAN SKUDAI-GELANG PATAH / LOTUS MU",
+    "latitude": 1.51298792394617,
+    "longitude": 103.631228791792,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011354",
+    "name": "TAMAN SRI ORKID",
+    "latitude": 1.509502483226149,
+    "longitude": 103.63720025085274,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011355",
+    "name": "PANGSAPURI JASA",
+    "latitude": 1.5121631130543285,
+    "longitude": 103.64402175950329,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011356",
+    "name": "OPP 2N SHOP JALAN HANG JEBAT",
+    "latitude": 1.51202,
+    "longitude": 103.64548,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011357",
+    "name": "OPP DEWAN JKR JOHOR BAHRU",
+    "latitude": 1.49164263335481,
+    "longitude": 103.740645515202,
+    "routes": [
+      "J16",
+      "J40",
+      "J44",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011358",
+    "name": "OPP CALTEX TASEK SENTRAL",
+    "latitude": 1.51283,
+    "longitude": 103.65683,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011359",
+    "name": "PETRONAS NUSA PERINTIS",
+    "latitude": 1.45088,
+    "longitude": 103.59521,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011360",
+    "name": "SURAU NUR HIDAYAH",
+    "latitude": 1.50041,
+    "longitude": 103.61828,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011361",
+    "name": "BLOK 58",
+    "latitude": 1.50866727564498,
+    "longitude": 103.651893131148,
+    "routes": [
+      "J40"
+    ]
+  },
+  {
+    "stop_id": "80011370",
+    "name": "Opp Tampoi Indah",
+    "latitude": 1.50172,
+    "longitude": 103.68519,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011372",
+    "name": "Tampoi Indah",
+    "latitude": 1.50184,
+    "longitude": 103.68504,
+    "routes": [
+      "J33"
+    ]
+  },
+  {
+    "stop_id": "80011497",
+    "name": "TAMAN ROSMERAH",
+    "latitude": 1.5270125301749276,
+    "longitude": 103.79859711640934,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80011498",
+    "name": "Kampung Baru Masai",
+    "latitude": 1.49044,
+    "longitude": 103.88103,
+    "routes": [
+      "J20",
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80011499",
+    "name": "OPP JNT Taman Masai Utama",
+    "latitude": 1.48789,
+    "longitude": 103.88181,
+    "routes": [
+      "J20",
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80011500",
+    "name": "OPP KPJ Pasir Gudang",
+    "latitude": 1.47808,
+    "longitude": 103.89549,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80011501",
+    "name": "KPJ Pasir Gudang",
+    "latitude": 1.478150071894286,
+    "longitude": 103.89524283712439,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80011502",
+    "name": "SMK Pasir Gudang",
+    "latitude": 1.470404951062544,
+    "longitude": 103.90605105629392,
+    "routes": [
+      "J205",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80011506",
+    "name": "Taman Cendana Blok 34",
+    "latitude": 1.4879311461244105,
+    "longitude": 103.91186043209818,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80011511",
+    "name": "Sekolah Agama Kota Masai",
+    "latitude": 1.48048,
+    "longitude": 103.95195,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80011513",
+    "name": "Opp Taman Cendana Blok 10",
+    "latitude": 1.48836385309527,
+    "longitude": 103.906682735588,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80011514",
+    "name": "KipMall Masai",
+    "latitude": 1.48153,
+    "longitude": 103.89167,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80011515",
+    "name": "JNT Taman Masai Utama",
+    "latitude": 1.48808399686518,
+    "longitude": 103.881531500317,
+    "routes": [
+      "J20",
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80011516",
+    "name": "Opp Kampung Baru Masai",
+    "latitude": 1.49044030563854,
+    "longitude": 103.88084737898,
+    "routes": [
+      "J20",
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80011517",
+    "name": "Opp Sri Plentong",
+    "latitude": 1.51938133843487,
+    "longitude": 103.825353217762,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80011518",
+    "name": "Opp Sekolah Islam At-Tahfiz Taman Mawar",
+    "latitude": 1.46823441552008,
+    "longitude": 103.898782424642,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80011519",
+    "name": "Opp Jalan Bayu 11 (Caltex)",
+    "latitude": 1.49964132979013,
+    "longitude": 103.863302917783,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80011520",
+    "name": "Opp Taman Ria Plentong",
+    "latitude": 1.52042,
+    "longitude": 103.82433,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80011521",
+    "name": "Opp Petron Pasir Gudang East",
+    "latitude": 1.50328747466317,
+    "longitude": 103.853511051888,
+    "routes": [
+      "J20"
+    ]
+  },
+  {
+    "stop_id": "80011522",
+    "name": "Opp Skudai Parade",
+    "latitude": 1.5415614731517646,
+    "longitude": 103.65878422583813,
+    "routes": [
+      "J30",
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011523",
+    "name": "Taman Desa Skudai",
+    "latitude": 1.5464369805422322,
+    "longitude": 103.64456754648978,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011524",
+    "name": "Opp Taman Desa Skudai",
+    "latitude": 1.5461635191012162,
+    "longitude": 103.64443684740391,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011525",
+    "name": "Desa Skudai Apartment",
+    "latitude": 1.5370151718432798,
+    "longitude": 103.63498075905956,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011526",
+    "name": "Opp Desa Skudai Apartment",
+    "latitude": 1.53708,
+    "longitude": 103.63505,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011527",
+    "name": "Perumahan Staf UTM Desa Skudai",
+    "latitude": 1.5365,
+    "longitude": 103.63342,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011528",
+    "name": "Opp Perumahan Staf UTM Desa Skudai",
+    "latitude": 1.536520270643371,
+    "longitude": 103.63332083998895,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011529",
+    "name": "SMK Taman Universiti 2",
+    "latitude": 1.535683633544582,
+    "longitude": 103.63262492860024,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011530",
+    "name": "Opp SMK Taman Universiti 2",
+    "latitude": 1.5357202654521378,
+    "longitude": 103.6325695816513,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011531",
+    "name": "Tadika Nuri",
+    "latitude": 1.5383874201742262,
+    "longitude": 103.6307336778426,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011532",
+    "name": "Opp U Mall",
+    "latitude": 1.5467278942964342,
+    "longitude": 103.62318690000306,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011533",
+    "name": "Pangsapuri Meranti",
+    "latitude": 1.54392,
+    "longitude": 103.62594,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011534",
+    "name": "Opp Taman Awam MBIP Taman U",
+    "latitude": 1.5426601237850788,
+    "longitude": 103.62695483034852,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011535",
+    "name": "Taman Awam MBIP Taman U",
+    "latitude": 1.5428,
+    "longitude": 103.62712,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011540",
+    "name": "Opp Medan Selera Tmn Sri Pulai 2",
+    "latitude": 1.5684997058957133,
+    "longitude": 103.61897173415962,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011541",
+    "name": "Opp Sekolah Agama Taman Sri Pulai",
+    "latitude": 1.57023463566769,
+    "longitude": 103.618928310888,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011542",
+    "name": "Jalan Palas 5 Taman Teratai",
+    "latitude": 1.5705908922033176,
+    "longitude": 103.61223047196947,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011543",
+    "name": "Jalan Teratai Taman Teratai",
+    "latitude": 1.57005889599442,
+    "longitude": 103.6123976791684,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011544",
+    "name": "Opp Sri Pulai Perdana (2)",
+    "latitude": 1.56659994713035,
+    "longitude": 103.609183181763,
+    "routes": [
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011545",
+    "name": "Opp Pasaraya Songmart SriPulai Perdana 2",
+    "latitude": 1.56229030945843,
+    "longitude": 103.598217522922,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011546",
+    "name": "Pasaraya Songmart SriPulai Perdana 2",
+    "latitude": 1.56238093886963,
+    "longitude": 103.598103984863,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011547",
+    "name": "Jalan Pulai Bestari 22(1)",
+    "latitude": 1.55858,
+    "longitude": 103.59098,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011548",
+    "name": "Opp JALAN PULAI BESTARI 22 (2)",
+    "latitude": 1.55766,
+    "longitude": 103.58955,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011550",
+    "name": "Flat Kangkar Pulai (2)",
+    "latitude": 1.55335579427907,
+    "longitude": 103.58800208828863,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011551",
+    "name": "Flat Kangkar Pulai (3)",
+    "latitude": 1.5533791962857515,
+    "longitude": 103.58647954609614,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011554",
+    "name": "Opp Shell Tmn Puteri Skudai",
+    "latitude": 1.54437,
+    "longitude": 103.65784,
+    "routes": [
+      "J30",
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011555",
+    "name": "Opp TM Skudai",
+    "latitude": 1.5356996391339357,
+    "longitude": 103.66472268303048,
+    "routes": [
+      "J30",
+      "J31",
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011556",
+    "name": "Opp Taman D Utama",
+    "latitude": 1.47141055891541,
+    "longitude": 103.685963929207,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011557",
+    "name": "Taman D Utama",
+    "latitude": 1.47107,
+    "longitude": 103.68612,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011559",
+    "name": "Kampung Tanjung Kupang",
+    "latitude": 1.3511986661526,
+    "longitude": 103.600168092956,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80011560",
+    "name": "Pusat Komuniti Desa Pok",
+    "latitude": 1.354743639374179,
+    "longitude": 103.59462484685139,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80011561",
+    "name": "Sekolah Agama Kenangan Murni Kampung Pok",
+    "latitude": 1.35990146375385,
+    "longitude": 103.586304230186,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80011562",
+    "name": "Kampung Pekajang",
+    "latitude": 1.3590311861405275,
+    "longitude": 103.56046891304138,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80011563",
+    "name": "Hostel PTP",
+    "latitude": 1.3614916758700675,
+    "longitude": 103.55605771057236,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80011564",
+    "name": "I - Park",
+    "latitude": 1.36865212199267,
+    "longitude": 103.564218289585,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80011565",
+    "name": "GIAT MARA",
+    "latitude": 1.3821665853917304,
+    "longitude": 103.56708569916479,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80011566",
+    "name": "Aspira Square",
+    "latitude": 1.4203307890303212,
+    "longitude": 103.5940301540909,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80011567",
+    "name": "Opp SK Murni Pok",
+    "latitude": 1.3602483527141052,
+    "longitude": 103.58721388851282,
+    "routes": [
+      "J42"
+    ]
+  },
+  {
+    "stop_id": "80011568",
+    "name": "Opp Pejabat Pos Besar",
+    "latitude": 1.45487,
+    "longitude": 103.76126,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J22",
+      "J30",
+      "J31",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80011573",
+    "name": "AEON Taman Universiti",
+    "latitude": 1.54169,
+    "longitude": 103.6282,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80011633",
+    "name": "SK Seri Alam 2",
+    "latitude": 1.49544,
+    "longitude": 103.88458,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80011648",
+    "name": "Opp Horizon Hills",
+    "latitude": 1.46112,
+    "longitude": 103.6524,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011658",
+    "name": "Horizon Hills",
+    "latitude": 1.46013,
+    "longitude": 103.65217,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80011659",
+    "name": "Arked Pulai Perdana",
+    "latitude": 1.56488,
+    "longitude": 103.61356,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011660",
+    "name": "Opp Petronas Pulai Perdana 2",
+    "latitude": 1.56687,
+    "longitude": 103.59484,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011661",
+    "name": "Petronas Pulai Perdana 2",
+    "latitude": 1.567255978887001,
+    "longitude": 103.59506634710323,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011662",
+    "name": "Bandar Baru Kangkar Pulai",
+    "latitude": 1.56431800827983,
+    "longitude": 103.587445537663,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011663",
+    "name": "Kampung Kangkar Pulai",
+    "latitude": 1.5618548232084597,
+    "longitude": 103.58333108369727,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011664",
+    "name": "Nature at Work (NURSERY)",
+    "latitude": 1.55656825659485,
+    "longitude": 103.565425293644,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011665",
+    "name": "Taman Perindustrian Pekan Nenas",
+    "latitude": 1.4960387616082107,
+    "longitude": 103.52534643928354,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011666",
+    "name": "Opp BSN Pekan Nenas",
+    "latitude": 1.50732,
+    "longitude": 103.51225,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011667",
+    "name": "BSN Pekan Nenas",
+    "latitude": 1.50749,
+    "longitude": 103.51247,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011668",
+    "name": "Medan Selera",
+    "latitude": 1.5088571719140107,
+    "longitude": 103.50717396380679,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011669",
+    "name": "Sekolah Agama Pengkalan Raja",
+    "latitude": 1.51685514756826,
+    "longitude": 103.487313661957,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011670",
+    "name": "Setia Ibarat",
+    "latitude": 1.5122955383528338,
+    "longitude": 103.44622084199008,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011671",
+    "name": "KAMPUNG PINANG SARI",
+    "latitude": 1.49588748423952,
+    "longitude": 103.437177590859,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011672",
+    "name": "TAMAN PONTIAN PERDANA",
+    "latitude": 1.48928622389414,
+    "longitude": 103.426285000068,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011673",
+    "name": "Pertiwi Sejagat",
+    "latitude": 1.4837803300090813,
+    "longitude": 103.41275813960598,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011674",
+    "name": "Opp JKR Pontian",
+    "latitude": 1.4816767417498116,
+    "longitude": 103.40122678495895,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011675",
+    "name": "JPN Pontian",
+    "latitude": 1.481066018296358,
+    "longitude": 103.39912852293858,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011676",
+    "name": "Baitulmal Pontian",
+    "latitude": 1.4786877901199673,
+    "longitude": 103.39151496418721,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011677",
+    "name": "EcoShop Pontian",
+    "latitude": 1.4779716136769723,
+    "longitude": 103.38856181230616,
+    "routes": [
+      "J50"
+    ]
+  },
+  {
+    "stop_id": "80011746",
+    "name": "Terminal Bas Masai 2",
+    "latitude": 1.48661,
+    "longitude": 103.88494,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80011773",
+    "name": "Kacang Pool Hj",
+    "latitude": 1.49054,
+    "longitude": 103.75143,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80011774",
+    "name": "Taman Dato Onn",
+    "latitude": 1.49341,
+    "longitude": 103.75142,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80011775",
+    "name": "Sekolah Agama Dato Onn",
+    "latitude": 1.49795,
+    "longitude": 103.74806,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80011776",
+    "name": "Ranhill SAJ Sdn Bhd",
+    "latitude": 1.49713,
+    "longitude": 103.74549,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80011778",
+    "name": "Medan Selera Stulang Walk",
+    "latitude": 1.4730171542615644,
+    "longitude": 103.77987335015806,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011779",
+    "name": "Masjid Pasir Pelangi",
+    "latitude": 1.4881,
+    "longitude": 103.78599,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011780",
+    "name": "Pangsapuri Pasir Pelangi",
+    "latitude": 1.49412,
+    "longitude": 103.78397,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011781",
+    "name": "MBSB Mid Valley",
+    "latitude": 1.4976,
+    "longitude": 103.77735,
+    "routes": [
+      "J15"
+    ]
+  },
+  {
+    "stop_id": "80011782",
+    "name": "UNI Klinik",
+    "latitude": 1.49766,
+    "longitude": 103.81722,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011783",
+    "name": "Aeon (Back)",
+    "latitude": 1.49764,
+    "longitude": 103.81871,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011784",
+    "name": "Jalan Permas 8/1",
+    "latitude": 1.4976411016065534,
+    "longitude": 103.82173363612982,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011785",
+    "name": "Jalan Permas 1/18",
+    "latitude": 1.51325381842701,
+    "longitude": 103.820600548499,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011786",
+    "name": "Jalan Permas 1/6",
+    "latitude": 1.5170530435237872,
+    "longitude": 103.82175917720528,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011787",
+    "name": "Jalan Permas 3",
+    "latitude": 1.508526657665778,
+    "longitude": 103.82071478919563,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011788",
+    "name": "Pasar Mini Jin Seng",
+    "latitude": 1.505826491720921,
+    "longitude": 103.82084023674494,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011789",
+    "name": "Jalan Permas 4/6",
+    "latitude": 1.5048017608247064,
+    "longitude": 103.81974099739149,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011790",
+    "name": "Jalan Permas Utara",
+    "latitude": 1.50422457867991,
+    "longitude": 103.81780302827,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80011791",
+    "name": "AEON (Parking)",
+    "latitude": 1.49472,
+    "longitude": 103.81859,
+    "routes": [
+      "J21",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80011792",
+    "name": "Simpang Jalan Tenang 1",
+    "latitude": 1.5047624297986295,
+    "longitude": 103.65054144927319,
+    "routes": [
+      "J32"
+    ]
+  },
+  {
+    "stop_id": "80011793",
+    "name": "Jalan Permas 9/17",
+    "latitude": 1.4944575171161179,
+    "longitude": 103.82299059967562,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80011794",
+    "name": "Jalan Permas 15/1",
+    "latitude": 1.4942047671808225,
+    "longitude": 103.82300167603405,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80012156",
+    "name": "Menara TH",
+    "latitude": 1.45822,
+    "longitude": 103.75896,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80012157",
+    "name": "Wisma Persekutuan",
+    "latitude": 1.46062,
+    "longitude": 103.75777,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80012158",
+    "name": "Sekolah Kebangsaan IJ Convent",
+    "latitude": 1.46453,
+    "longitude": 103.75429,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80012159",
+    "name": "Pusat Khidmat Pelanggan TNB @ Johor Bahr",
+    "latitude": 1.46692,
+    "longitude": 103.75249,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80012166",
+    "name": "Shell Tebrau",
+    "latitude": 1.54705,
+    "longitude": 103.7955,
+    "routes": [
+      "J10",
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012167",
+    "name": "Opp Shell Tebrau",
+    "latitude": 1.54684,
+    "longitude": 103.79545,
+    "routes": [
+      "J10",
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012169",
+    "name": "Opp KFC Taman Puteri Wangsa",
+    "latitude": 1.57183,
+    "longitude": 103.81368,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80012170",
+    "name": "TKPM Ulu Tiram",
+    "latitude": 1.63439,
+    "longitude": 103.829,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80012171",
+    "name": "Opp Kuil Sri Maha Mariamman",
+    "latitude": 1.69173,
+    "longitude": 103.8701,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80012172",
+    "name": "Pasar Borong Kota Tinggi",
+    "latitude": 1.70473,
+    "longitude": 103.87907,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80012173",
+    "name": "Opp Pasar Borong Kota Tinggi",
+    "latitude": 1.7052,
+    "longitude": 103.87919,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80012174",
+    "name": "Gereja Bethany",
+    "latitude": 1.71113,
+    "longitude": 103.88055,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80012175",
+    "name": "Opp Gereja Bethany",
+    "latitude": 1.71147,
+    "longitude": 103.88072,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80012176",
+    "name": "Taman Sri Lalang",
+    "latitude": 1.71905,
+    "longitude": 103.89008,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80012177",
+    "name": "Opp Taman Sri Lalang",
+    "latitude": 1.71892,
+    "longitude": 103.8901,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80012178",
+    "name": "Jalan Tun Sri Lanang",
+    "latitude": 1.72956,
+    "longitude": 103.90005,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80012179",
+    "name": "Opp Jalan Tun Sri Lanang",
+    "latitude": 1.72947,
+    "longitude": 103.90009,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80012180",
+    "name": "NSK Ulu Tiram",
+    "latitude": 1.59493,
+    "longitude": 103.82056,
+    "routes": [
+      "J10"
+    ]
+  },
+  {
+    "stop_id": "80012240",
+    "name": "Opp UTM Skudai",
+    "latitude": 1.5654,
+    "longitude": 103.66071,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80012241",
+    "name": "Opp Taman Teknologi",
+    "latitude": 1.57091,
+    "longitude": 103.6608,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80012242",
+    "name": "Masjid Jamek Bandar Senai",
+    "latitude": 1.60573,
+    "longitude": 103.64764,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80012243",
+    "name": "Opp Masjid Jamek Bandar Senai",
+    "latitude": 1.60639,
+    "longitude": 103.64782,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80012244",
+    "name": "Taman Scientex Senai",
+    "latitude": 1.58407,
+    "longitude": 103.65027,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80012245",
+    "name": "Opp Taman Scientex Senai",
+    "latitude": 1.58417,
+    "longitude": 103.65035,
+    "routes": [
+      "J30"
+    ]
+  },
+  {
+    "stop_id": "80012266",
+    "name": "Jejantas Datin Halimah",
+    "latitude": 1.49607,
+    "longitude": 103.73822,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012267",
+    "name": "Opp Jejantas Datin Halimah",
+    "latitude": 1.49608,
+    "longitude": 103.73834,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012268",
+    "name": "Opp Kolej Vokasional ERT Azizah",
+    "latitude": 1.50235,
+    "longitude": 103.73544,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012269",
+    "name": "Opp Pejabat Fama Negeri Johor",
+    "latitude": 1.50616,
+    "longitude": 103.73375,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012270",
+    "name": "BHP Tampoi",
+    "latitude": 1.51107,
+    "longitude": 103.73334,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012271",
+    "name": "Opp BHP Tampoi",
+    "latitude": 1.51121,
+    "longitude": 103.73359,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012272",
+    "name": "Opp 23 Motorspot",
+    "latitude": 1.51228,
+    "longitude": 103.73371,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012273",
+    "name": "23 Motorspot",
+    "latitude": 1.51219,
+    "longitude": 103.73375,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012274",
+    "name": "Opp Malaya Glass Factory",
+    "latitude": 1.51365,
+    "longitude": 103.73552,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012275",
+    "name": "Malaya Glass Factory",
+    "latitude": 1.51364,
+    "longitude": 103.73534,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012276",
+    "name": "Simpang 4 Kampung Ungku Mohsin",
+    "latitude": 1.5154,
+    "longitude": 103.74049,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012277",
+    "name": "Opp Simpang 4 Kampung Ungku Mohsin",
+    "latitude": 1.51531,
+    "longitude": 103.74072,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012278",
+    "name": "Paragon Market Place",
+    "latitude": 1.51594,
+    "longitude": 103.74284,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012279",
+    "name": "Opp Paragon Market Place",
+    "latitude": 1.516,
+    "longitude": 103.74275,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012280",
+    "name": "Petron Taman Gembira",
+    "latitude": 1.51955,
+    "longitude": 103.74556,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012281",
+    "name": "Opp Petron Taman Gembira",
+    "latitude": 1.51938,
+    "longitude": 103.74577,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012282",
+    "name": "Opp F&N",
+    "latitude": 1.52065,
+    "longitude": 103.74692,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012283",
+    "name": "F&N",
+    "latitude": 1.52076,
+    "longitude": 103.74687,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012284",
+    "name": "MSU Jalan Tampoi",
+    "latitude": 1.5208,
+    "longitude": 103.75059,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012285",
+    "name": "Opp MSU Jalan Tampoi",
+    "latitude": 1.5209,
+    "longitude": 103.75063,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012286",
+    "name": "Opp Al Mizan",
+    "latitude": 1.5198,
+    "longitude": 103.76002,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012287",
+    "name": "Al Mizan",
+    "latitude": 1.51877,
+    "longitude": 103.75876,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80012288",
+    "name": "Opp Taman Kota Kulai",
+    "latitude": 1.66877,
+    "longitude": 103.58028,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80012289",
+    "name": "Opp Simpang Jln Sengkang",
+    "latitude": 1.66891,
+    "longitude": 103.58294,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80012290",
+    "name": "Opp Lotus Kulai",
+    "latitude": 1.6676,
+    "longitude": 103.57679,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80012291",
+    "name": "Lotus Kulai",
+    "latitude": 1.66745,
+    "longitude": 103.57659,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80012292",
+    "name": "Stadium Kulai",
+    "latitude": 1.66064,
+    "longitude": 103.57552,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80012293",
+    "name": "Opp Taman Putri Persiaran Sri Putri 3(2)",
+    "latitude": 1.65682,
+    "longitude": 103.58255,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80012294",
+    "name": "Taman Putri Persiaran Sri Putri 3(2)",
+    "latitude": 1.65695,
+    "longitude": 103.58219,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80012295",
+    "name": "Opp Taman Putri Persiaran Sri Putri 3(3)",
+    "latitude": 1.65093,
+    "longitude": 103.58009,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80012296",
+    "name": "Taman Putri Persiaran Sri Putri 3(3)",
+    "latitude": 1.65097,
+    "longitude": 103.57995,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80012297",
+    "name": "Perumahan Flat Cengal",
+    "latitude": 1.65417,
+    "longitude": 103.5739,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80012298",
+    "name": "Opp Perumahan Flat Cengal",
+    "latitude": 1.65523,
+    "longitude": 103.57459,
+    "routes": [
+      "J300"
+    ]
+  },
+  {
+    "stop_id": "80012299",
+    "name": "Simpang Jalan Kemuliaan 2",
+    "latitude": 1.53087,
+    "longitude": 103.61999,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80012300",
+    "name": "Simpang Jalan Penyiaran 9",
+    "latitude": 1.53385,
+    "longitude": 103.62057,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80012301",
+    "name": "Opp Kawasan Perindustrian Taman Universi",
+    "latitude": 1.53599,
+    "longitude": 103.6238,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80012302",
+    "name": "Opp Perpustakaan Awam Taman Universiti",
+    "latitude": 1.53792,
+    "longitude": 103.62555,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013271",
+    "name": "Mydin Taman Rinting 2",
+    "latitude": 1.49136,
+    "longitude": 103.8676,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80013276",
+    "name": "Pusat Latihan JPJ Kebun Teh",
+    "latitude": 1.48341167311875,
+    "longitude": 103.754095,
+    "routes": [
+      "J100",
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80013277",
+    "name": "Opp Johor Tourist Information Center",
+    "latitude": 1.45723,
+    "longitude": 103.75915,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80013278",
+    "name": "Opp Menara TH",
+    "latitude": 1.45782,
+    "longitude": 103.75904,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80013279",
+    "name": "Opp Wisma Persekutuan",
+    "latitude": 1.45996,
+    "longitude": 103.75839,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80013280",
+    "name": "Opp Sekolah Kebangsaan IJ Convent",
+    "latitude": 1.46386,
+    "longitude": 103.75489,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80013281",
+    "name": "Opp Pusat Khidmat Pelanggan TNB JB",
+    "latitude": 1.46653,
+    "longitude": 103.75269,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J15",
+      "J20",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80013282",
+    "name": "SJK C NAM HENG",
+    "latitude": 1.50316,
+    "longitude": 103.87965,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80013283",
+    "name": "Simpang Jalan Firma 3/1",
+    "latitude": 1.53424,
+    "longitude": 103.74937,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80013284",
+    "name": "Kilang Bika",
+    "latitude": 1.53622,
+    "longitude": 103.75155,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80013285",
+    "name": "Hostel Jalan Firma 3",
+    "latitude": 1.53535,
+    "longitude": 103.7529,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80013286",
+    "name": "JCY Jalan Firma 3",
+    "latitude": 1.53296,
+    "longitude": 103.75137,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80013287",
+    "name": "Taman Seri Austin",
+    "latitude": 1.5769,
+    "longitude": 103.74831,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80013288",
+    "name": "Simpang Jalan Setia 4/12",
+    "latitude": 1.57444,
+    "longitude": 103.74918,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80013289",
+    "name": "Macdonalds Seri Austin",
+    "latitude": 1.57833,
+    "longitude": 103.75057,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80013290",
+    "name": "Opp Wisma Peladang",
+    "latitude": 1.45652,
+    "longitude": 103.76484,
+    "routes": [
+      "J10",
+      "J100",
+      "J11",
+      "J13",
+      "J15",
+      "J20",
+      "J22",
+      "J30",
+      "J32",
+      "J33",
+      "J34"
+    ]
+  },
+  {
+    "stop_id": "80013291",
+    "name": "Opp Jalan Setia 3/12",
+    "latitude": 1.57647,
+    "longitude": 103.75917,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80013293",
+    "name": "Bank Muamalat Kebun Teh",
+    "latitude": 1.4847,
+    "longitude": 103.75279,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80013294",
+    "name": "Toppen Tebrau",
+    "latitude": 1.5514,
+    "longitude": 103.79759,
+    "routes": [
+      "J10",
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80013298",
+    "name": "Opp Wisma Daiman",
+    "latitude": 1.4952,
+    "longitude": 103.76674,
+    "routes": [
+      "J15",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80013299",
+    "name": "Wisma Daiman",
+    "latitude": 1.49506,
+    "longitude": 103.7668,
+    "routes": [
+      "J15",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80013300",
+    "name": "Opp CIMB Southkey",
+    "latitude": 1.49582,
+    "longitude": 103.77659,
+    "routes": [
+      "J15",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80013301",
+    "name": "CIMB Southkey",
+    "latitude": 1.49598,
+    "longitude": 103.77645,
+    "routes": [
+      "J15",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80013308",
+    "name": "Petronas Jalan Rinting",
+    "latitude": 1.49244,
+    "longitude": 103.86747,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80013309",
+    "name": "Opp Petronas Jalan Rinting",
+    "latitude": 1.49227,
+    "longitude": 103.86749,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80013310",
+    "name": "Opp Beside Todays Market Jalan Suria",
+    "latitude": 1.49374,
+    "longitude": 103.8735,
+    "routes": [
+      "J200"
+    ]
+  },
+  {
+    "stop_id": "80013323",
+    "name": "Lotus Kota Masai",
+    "latitude": 1.48444,
+    "longitude": 103.9359,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80013325",
+    "name": "Viscaria Pulai Indah",
+    "latitude": 1.54304,
+    "longitude": 103.58057,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013326",
+    "name": "Opp Viscaria Pulai Indah",
+    "latitude": 1.5429,
+    "longitude": 103.58072,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013327",
+    "name": "Opp Masjid Taman Pulai Indah",
+    "latitude": 1.5383,
+    "longitude": 103.58189,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013328",
+    "name": "Persiaran Pulai Mutiara 1",
+    "latitude": 1.53451,
+    "longitude": 103.58189,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013329",
+    "name": "Opp Persiaran Pulai Mutiara 1",
+    "latitude": 1.53456,
+    "longitude": 103.58178,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013330",
+    "name": "Opp Persiaran Pulai Mutiara 2",
+    "latitude": 1.53265,
+    "longitude": 103.58174,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013331",
+    "name": "Persiaran Pulai Mutiara 2",
+    "latitude": 1.5323,
+    "longitude": 103.58183,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013332",
+    "name": "Taman Pulai Mutiara 1",
+    "latitude": 1.5283,
+    "longitude": 103.58275,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013333",
+    "name": "Taman Pulai Mutiara 2",
+    "latitude": 1.52856,
+    "longitude": 103.58487,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013334",
+    "name": "Taman Pulai Mutiara 3",
+    "latitude": 1.52852,
+    "longitude": 103.58792,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013335",
+    "name": "Taman Pulai Mutiara 4",
+    "latitude": 1.52378,
+    "longitude": 103.58682,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013336",
+    "name": "Taman Pulai Mutiara 5",
+    "latitude": 1.52469,
+    "longitude": 103.58288,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013337",
+    "name": "Taman Pulai Mutiara 6",
+    "latitude": 1.52741,
+    "longitude": 103.58221,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013338",
+    "name": "Pangsapuri Pulai Mutiara 1",
+    "latitude": 1.52384,
+    "longitude": 103.58836,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013339",
+    "name": "Pangsapuri Pulai Mutiara 2",
+    "latitude": 1.52489,
+    "longitude": 103.58955,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013340",
+    "name": "Opp Taman Pulai Indah (1)",
+    "latitude": 1.54511,
+    "longitude": 103.5806,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013341",
+    "name": "Opp Taman Pulai Indah (2)",
+    "latitude": 1.54409,
+    "longitude": 103.58059,
+    "routes": [
+      "J31"
+    ]
+  },
+  {
+    "stop_id": "80013342",
+    "name": "Nusa Idaman",
+    "latitude": 1.46499,
+    "longitude": 103.65284,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80013343",
+    "name": "Opp Medini Hub",
+    "latitude": 1.41915,
+    "longitude": 103.63666,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80013344",
+    "name": "Ramada",
+    "latitude": 1.42118,
+    "longitude": 103.63101,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80013345",
+    "name": "Opp Ramada",
+    "latitude": 1.42089,
+    "longitude": 103.63113,
+    "routes": [
+      "J44"
+    ]
+  },
+  {
+    "stop_id": "80014060",
+    "name": "Klinik Kesihatan Mahmoodiah",
+    "latitude": 1.46298,
+    "longitude": 103.74831,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80014075",
+    "name": "Opp Pintu Gerbang Bandar Dato' Onn",
+    "latitude": 1.57098,
+    "longitude": 103.74435,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80014076",
+    "name": "Pintu Gerbang Bandar Dato' Onn",
+    "latitude": 1.57104,
+    "longitude": 103.74464,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80014077",
+    "name": "Opp Pangsapuri Kasturi",
+    "latitude": 1.56499,
+    "longitude": 103.73296,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80014078",
+    "name": "Perjiranan 8 Dato Onn",
+    "latitude": 1.57234,
+    "longitude": 103.73696,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80014079",
+    "name": "Perjiranan 9 Dato Onn",
+    "latitude": 1.57097,
+    "longitude": 103.73942,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80014080",
+    "name": "Opp Poliklinik Penawar Taman Istimewa",
+    "latitude": 1.52956,
+    "longitude": 103.76822,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80014081",
+    "name": "Surau Hajjah Fatimah",
+    "latitude": 1.53091,
+    "longitude": 103.76627,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80014082",
+    "name": "Opp Restoran Pokok Ceri",
+    "latitude": 1.53259,
+    "longitude": 103.76388,
+    "routes": [
+      "J11"
+    ]
+  },
+  {
+    "stop_id": "80014083",
+    "name": "Warung Saga",
+    "latitude": 1.46532,
+    "longitude": 103.75289,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80014084",
+    "name": "Restoran ZZ",
+    "latitude": 1.46114,
+    "longitude": 103.74504,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80014085",
+    "name": "Restoran Yasin",
+    "latitude": 1.46113,
+    "longitude": 103.74457,
+    "routes": [
+      "J13"
+    ]
+  },
+  {
+    "stop_id": "80014086",
+    "name": "Southkey Park & Ride",
+    "latitude": 1.49817,
+    "longitude": 103.77907,
+    "routes": [
+      "J15"
+    ]
+  },
+  {
+    "stop_id": "80014087",
+    "name": "Opp Taman Sentosa Jalan Bakar Batu",
+    "latitude": 1.49565,
+    "longitude": 103.77237,
+    "routes": [
+      "J15",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014088",
+    "name": "Taman Sentosa Jalan Bakar Batu",
+    "latitude": 1.49549,
+    "longitude": 103.7722,
+    "routes": [
+      "J15",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014096",
+    "name": "Opp MBSB Mid Valley",
+    "latitude": 1.49753,
+    "longitude": 103.77726,
+    "routes": [
+      "J15"
+    ]
+  },
+  {
+    "stop_id": "80014100",
+    "name": "Asrama Putera Jalan Tun Abdul Razak",
+    "latitude": 1.49049,
+    "longitude": 103.73158,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80014101",
+    "name": "Pusat Kegiatan Kurikulum",
+    "latitude": 1.48892,
+    "longitude": 103.72769,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80014102",
+    "name": "MPC Bndar Baru Uda",
+    "latitude": 1.49305,
+    "longitude": 103.72251,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80014104",
+    "name": "RHB Bandar Baru UDA",
+    "latitude": 1.50034,
+    "longitude": 103.70824,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80014130",
+    "name": "Opp Lembaga Nanas Malaysia BBU",
+    "latitude": 1.49909,
+    "longitude": 103.71063,
+    "routes": [
+      "J16"
+    ]
+  },
+  {
+    "stop_id": "80014131",
+    "name": "GIATMARA Pasir Gudang",
+    "latitude": 1.49293,
+    "longitude": 103.81651,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80014132",
+    "name": "Jalan Permas 13/1",
+    "latitude": 1.49033,
+    "longitude": 103.81699,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80014133",
+    "name": "Jalan Permas 16/1",
+    "latitude": 1.48949,
+    "longitude": 103.81995,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80014134",
+    "name": "Jalan Permas 17/1",
+    "latitude": 1.48871,
+    "longitude": 103.8227,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80014135",
+    "name": "SMK Permas Jaya 3",
+    "latitude": 1.48961,
+    "longitude": 103.82391,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80014136",
+    "name": "Jalan Permas 15/2",
+    "latitude": 1.49217,
+    "longitude": 103.82505,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80014137",
+    "name": "Opp Pangsapuri Pasir Pelangi",
+    "latitude": 1.49401,
+    "longitude": 103.78373,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80014138",
+    "name": "Opp Masjid Pasir Pelangi",
+    "latitude": 1.48809,
+    "longitude": 103.78629,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80014139",
+    "name": "Opp Jalan Permas Utara",
+    "latitude": 1.50425,
+    "longitude": 103.81774,
+    "routes": [
+      "J21"
+    ]
+  },
+  {
+    "stop_id": "80014140",
+    "name": "Jalan Merbah 2 Taman Scientex",
+    "latitude": 1.52291,
+    "longitude": 103.9164,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014141",
+    "name": "Jalan Kenari 3 Taman Scientex",
+    "latitude": 1.52121,
+    "longitude": 103.91627,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014142",
+    "name": "Jalan Merak 4 Taman Scientex",
+    "latitude": 1.51995,
+    "longitude": 103.91639,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014143",
+    "name": "Jalan Kenari 8 Taman Scientex",
+    "latitude": 1.51908,
+    "longitude": 103.91624,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014144",
+    "name": "Opp Jalan Kenari 8 Taman Scientex",
+    "latitude": 1.51907,
+    "longitude": 103.91637,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014145",
+    "name": "Opp Jalan Kenari 15 Taman Scientex",
+    "latitude": 1.51674,
+    "longitude": 103.91639,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014146",
+    "name": "Jalan Kenari 15 Taman Scientex",
+    "latitude": 1.5168,
+    "longitude": 103.91624,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014147",
+    "name": "Opp Jalan Kenari Taman Scientex",
+    "latitude": 1.51476,
+    "longitude": 103.91639,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014148",
+    "name": "Jalan Kenari Taman Scientex",
+    "latitude": 1.5148,
+    "longitude": 103.91625,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014149",
+    "name": "Flat Pelanduk",
+    "latitude": 1.50998,
+    "longitude": 103.91641,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014150",
+    "name": "Opp Flat Pelanduk",
+    "latitude": 1.51011,
+    "longitude": 103.91654,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014151",
+    "name": "Politeknik Pasir Gudang",
+    "latitude": 1.50574,
+    "longitude": 103.91628,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014152",
+    "name": "Opp Politeknik Pasir Gudang",
+    "latitude": 1.50578,
+    "longitude": 103.91615,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014153",
+    "name": "Kuarters Guru Taman Scientex",
+    "latitude": 1.50236,
+    "longitude": 103.91606,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014154",
+    "name": "Opp Kuarters Guru Taman Scientex",
+    "latitude": 1.50231,
+    "longitude": 103.91594,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014155",
+    "name": "Simpang Nuri Utama",
+    "latitude": 1.49928,
+    "longitude": 103.91558,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014156",
+    "name": "Opp Simpang Nuri Utama",
+    "latitude": 1.4993,
+    "longitude": 103.91572,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014157",
+    "name": "Kolej Komuniti Pasir Gudang",
+    "latitude": 1.49615,
+    "longitude": 103.91326,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014158",
+    "name": "Opp Kolej Komuniti Pasir Gudang",
+    "latitude": 1.49622,
+    "longitude": 103.91305,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014159",
+    "name": "Taman Dahlia Jalan Sekuntum 2",
+    "latitude": 1.48327,
+    "longitude": 103.90498,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014160",
+    "name": "Bukit Layang Layang",
+    "latitude": 1.4736,
+    "longitude": 103.90788,
+    "routes": [
+      "J205",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014161",
+    "name": "Opp Bukit Layang Layang",
+    "latitude": 1.47371,
+    "longitude": 103.90809,
+    "routes": [
+      "J205",
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014162",
+    "name": "TMIYC",
+    "latitude": 1.46642,
+    "longitude": 103.89763,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014163",
+    "name": "Stadium Pasir Gudang",
+    "latitude": 1.46321,
+    "longitude": 103.89618,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014164",
+    "name": "Lebuhraya Pasir Gudang 2",
+    "latitude": 1.48444,
+    "longitude": 103.88021,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014165",
+    "name": "Opp Lebuhraya Pasir Gudang 2",
+    "latitude": 1.48437,
+    "longitude": 103.87989,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014166",
+    "name": "Lebuhraya Pasir Gudang 1",
+    "latitude": 1.4888,
+    "longitude": 103.87596,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014167",
+    "name": "Opp Lebuhraya Pasir Gudang 1",
+    "latitude": 1.48871,
+    "longitude": 103.87581,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014168",
+    "name": "Simpang Kg Sg Rinting",
+    "latitude": 1.48791,
+    "longitude": 103.86969,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014169",
+    "name": "Padang Bola Balau",
+    "latitude": 1.48424,
+    "longitude": 103.8685,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014170",
+    "name": "KRT Sierra Perdana",
+    "latitude": 1.48216,
+    "longitude": 103.86661,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014171",
+    "name": "7 Eleven Sierra Perdana",
+    "latitude": 1.47965,
+    "longitude": 103.86961,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014172",
+    "name": "Jalan Sierra Perdana 1/12",
+    "latitude": 1.47764,
+    "longitude": 103.87139,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014173",
+    "name": "Jalan Sierra Perdana 3/18",
+    "latitude": 1.47509,
+    "longitude": 103.87032,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014174",
+    "name": "Opp Jalan Sierra Perdana 3/18",
+    "latitude": 1.475,
+    "longitude": 103.87039,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014175",
+    "name": "Meridin Bayvue",
+    "latitude": 1.47495,
+    "longitude": 103.86728,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014176",
+    "name": "Opp Meridin Bayvue",
+    "latitude": 1.47482,
+    "longitude": 103.86784,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014177",
+    "name": "Cahaya Kota Puteri 1",
+    "latitude": 1.49043,
+    "longitude": 103.83971,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014178",
+    "name": "Opp Cahaya Kota Puteri 1",
+    "latitude": 1.49023,
+    "longitude": 103.8396,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014179",
+    "name": "COURTs Southkey",
+    "latitude": 1.49608,
+    "longitude": 103.77817,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014180",
+    "name": "Opp COURTs Southkey",
+    "latitude": 1.49597,
+    "longitude": 103.77853,
+    "routes": [
+      "J22"
+    ]
+  },
+  {
+    "stop_id": "80014181",
+    "name": "Jalan Eco Perniagaan 27",
+    "latitude": 1.49061,
+    "longitude": 103.94044,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014182",
+    "name": "Opp Jalan Eco Perniagaan 27",
+    "latitude": 1.49038,
+    "longitude": 103.94046,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014183",
+    "name": "Simpang Jalan Pulasan 3",
+    "latitude": 1.48961,
+    "longitude": 103.95563,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014184",
+    "name": "Padang Jalan Pulasan",
+    "latitude": 1.4881,
+    "longitude": 103.95565,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014185",
+    "name": "Simpang Jalan Pulasan 15",
+    "latitude": 1.48608,
+    "longitude": 103.95563,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014186",
+    "name": "Opp Pasaraya Yos Jalan Tembikai 2",
+    "latitude": 1.48457,
+    "longitude": 103.95351,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014187",
+    "name": "Jalan Nanas 1",
+    "latitude": 1.48445,
+    "longitude": 103.95004,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014188",
+    "name": "Opp Jalan Nanas 1",
+    "latitude": 1.48453,
+    "longitude": 103.94994,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014189",
+    "name": "Jalan Nanas 13",
+    "latitude": 1.48267,
+    "longitude": 103.9483,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014190",
+    "name": "Opp Jalan Nanas 13",
+    "latitude": 1.48297,
+    "longitude": 103.9483,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014191",
+    "name": "Opp Simpang Jalan Mangga 13",
+    "latitude": 1.48146,
+    "longitude": 103.9483,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014192",
+    "name": "Rakyat Grocer / Dewan Serbaguna",
+    "latitude": 1.48046,
+    "longitude": 103.95028,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014193",
+    "name": "Simpang Jalan Mangga 13",
+    "latitude": 1.48197,
+    "longitude": 103.9483,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014194",
+    "name": "Jalan Tembika 11",
+    "latitude": 1.48052,
+    "longitude": 103.95518,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014195",
+    "name": "SMK Kota Masai 2",
+    "latitude": 1.47949,
+    "longitude": 103.95562,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014196",
+    "name": "Jalan Tembikai Utama",
+    "latitude": 1.4749,
+    "longitude": 103.95566,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014197",
+    "name": "Jalan Delima",
+    "latitude": 1.47423,
+    "longitude": 103.95499,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014198",
+    "name": "Simpang Jalan Persiaran Cermai",
+    "latitude": 1.47681,
+    "longitude": 103.94926,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014199",
+    "name": "Jalan Nanas 20/7",
+    "latitude": 1.47833,
+    "longitude": 103.94832,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014200",
+    "name": "Jalan Mangga",
+    "latitude": 1.48439,
+    "longitude": 103.94642,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014201",
+    "name": "Opp Jalan Mangga",
+    "latitude": 1.48452,
+    "longitude": 103.94631,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014202",
+    "name": "Eco Business Park 3",
+    "latitude": 1.48437,
+    "longitude": 103.94193,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014203",
+    "name": "Opp Eco Business Park 3",
+    "latitude": 1.48449,
+    "longitude": 103.94197,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014204",
+    "name": "Sampan Shellout",
+    "latitude": 1.48431,
+    "longitude": 103.93738,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014205",
+    "name": "Opp Sampan Shellout",
+    "latitude": 1.48445,
+    "longitude": 103.93728,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014206",
+    "name": "Opp Masjid Taman Pasir Putih",
+    "latitude": 1.47727,
+    "longitude": 103.93366,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014207",
+    "name": "Masjid Taman Pasir Putih",
+    "latitude": 1.47723,
+    "longitude": 103.93356,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014208",
+    "name": "Jalan Canngung 6",
+    "latitude": 1.4758,
+    "longitude": 103.9337,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014209",
+    "name": "opp Jalan Canngung 6",
+    "latitude": 1.47575,
+    "longitude": 103.93361,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014210",
+    "name": "E&Y Nazir",
+    "latitude": 1.47404,
+    "longitude": 103.93158,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014211",
+    "name": "Opp E&Y Nazir",
+    "latitude": 1.47411,
+    "longitude": 103.93146,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014212",
+    "name": "Opp Kilang Panasonic",
+    "latitude": 1.47402,
+    "longitude": 103.92572,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014213",
+    "name": "Kilang Panasonic",
+    "latitude": 1.47413,
+    "longitude": 103.92565,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014214",
+    "name": "U - Sentral Masai",
+    "latitude": 1.48606,
+    "longitude": 103.89003,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014215",
+    "name": "Opp U - Sentral Masai",
+    "latitude": 1.48631,
+    "longitude": 103.88932,
+    "routes": [
+      "J205"
+    ]
+  },
+  {
+    "stop_id": "80014216",
+    "name": "Opp SJK C Pei Hwa / Masjid Taman Perling",
+    "latitude": 1.49587,
+    "longitude": 103.68331,
+    "routes": [
+      "J33"
+    ]
+  }
+]

@@ -1,0 +1,1499 @@
+[
+  {
+    "stop_id": "S6520",
+    "name": "MATANG JAYA",
+    "latitude": 1.573178,
+    "longitude": 110.296775,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6521",
+    "name": "TERMINAL SAUJANA PARKING",
+    "latitude": 1.557719,
+    "longitude": 110.342517,
+    "routes": [
+      "R30403",
+      "R30404",
+      "R30395",
+      "R30402",
+      "R30401",
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6523",
+    "name": "EMART MATANG",
+    "latitude": 1.572653,
+    "longitude": 110.302853,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6524",
+    "name": "SATOK 1",
+    "latitude": 1.553003,
+    "longitude": 110.336086,
+    "routes": [
+      "R30397",
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6525",
+    "name": "SATOK 2",
+    "latitude": 1.553211,
+    "longitude": 110.333206,
+    "routes": [
+      "R30401",
+      "R30395",
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6526",
+    "name": "SATOK 3",
+    "latitude": 1.553467,
+    "longitude": 110.328956,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6527",
+    "name": "OPP BANGUNAN MARZUKI ",
+    "latitude": 1.556814,
+    "longitude": 110.322778,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6530",
+    "name": "PENDIDIKAN JALAN MATANG",
+    "latitude": 1.564783,
+    "longitude": 110.312733,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6534",
+    "name": "COPAL SATOK",
+    "latitude": 1.554181,
+    "longitude": 110.335272,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6535",
+    "name": "SEGO PRECINT 1",
+    "latitude": 1.554325,
+    "longitude": 110.332047,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6537",
+    "name": "TAMAN SEJOLI",
+    "latitude": 1.564611,
+    "longitude": 110.3215,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6539",
+    "name": "AMBANK SATOK",
+    "latitude": 1.554839,
+    "longitude": 110.338447,
+    "routes": [
+      "R30401",
+      "R30397",
+      "R30395",
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6541",
+    "name": "BANGUNAN MARZUKI",
+    "latitude": 1.556761,
+    "longitude": 110.323217,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6542",
+    "name": "TAMAN HUSSEIN",
+    "latitude": 1.564244,
+    "longitude": 110.321806,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6543",
+    "name": "JALAN SEMARAK",
+    "latitude": 1.563486,
+    "longitude": 110.315975,
+    "routes": [
+      "R30395"
+    ]
+  },
+  {
+    "stop_id": "S6544",
+    "name": "JALAN MATANG 4 EVERHYPER AUTO ",
+    "latitude": 1.564503,
+    "longitude": 110.313442,
+    "routes": [
+      "R30395"
+    ]
+  },
+  {
+    "stop_id": "S6545",
+    "name": "TAMAN DAHLIA",
+    "latitude": 1.567378,
+    "longitude": 110.310244,
+    "routes": [
+      "R30395"
+    ]
+  },
+  {
+    "stop_id": "S6546",
+    "name": "MATANG JAYA 2",
+    "latitude": 1.573072,
+    "longitude": 110.301647,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6547",
+    "name": "TERMINAL KING CENTRE",
+    "latitude": 1.529029,
+    "longitude": 110.359371,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6548",
+    "name": "JALAN TUN JUGAH 1",
+    "latitude": 1.527889,
+    "longitude": 110.357689,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6549",
+    "name": "MATANG JAYA 1",
+    "latitude": 1.573269,
+    "longitude": 110.298839,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6550",
+    "name": "JALAN TUN JUGAH 2",
+    "latitude": 1.525183,
+    "longitude": 110.355856,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6551",
+    "name": "JLN LAKSAMANA CHENG HO 1",
+    "latitude": 1.522047,
+    "longitude": 110.351708,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6552",
+    "name": "JLN LAKSAMANA CHENG HO 2",
+    "latitude": 1.522217,
+    "longitude": 110.348328,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6554",
+    "name": "JLN LAKSAMANA CHENG HO 3",
+    "latitude": 1.522936,
+    "longitude": 110.344206,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6558",
+    "name": "BOULEVARD",
+    "latitude": 1.507922,
+    "longitude": 110.335478,
+    "routes": [
+      "R30402",
+      "R30397",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6559",
+    "name": "JALAN DB MUSTAPHA ",
+    "latitude": 1.499489,
+    "longitude": 110.333686,
+    "routes": [
+      "R30402",
+      "R30397",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6560",
+    "name": "SRBCH BATU 4 1/2",
+    "latitude": 1.502053,
+    "longitude": 110.332778,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6561",
+    "name": "JLN DA KALONG NINGKAN 1",
+    "latitude": 1.505953,
+    "longitude": 110.333433,
+    "routes": [
+      "R30402",
+      "R30397",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6562",
+    "name": "JLN DA KALONG NINGKAN 2",
+    "latitude": 1.507883,
+    "longitude": 110.333664,
+    "routes": [
+      "R30402",
+      "R30397",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6563",
+    "name": "JLN DA KALONG NINGKAN 3",
+    "latitude": 1.514878,
+    "longitude": 110.333564,
+    "routes": [
+      "R30402",
+      "R30397",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6566",
+    "name": "JLN TAZA (OPP BELIA SUKAN)",
+    "latitude": 1.539211,
+    "longitude": 110.337172,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6568",
+    "name": "JLN TAZA (OPP SGH)",
+    "latitude": 1.543331,
+    "longitude": 110.337356,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6570",
+    "name": "JLN TAZA (KEK LAPIS WARISAN)",
+    "latitude": 1.546672,
+    "longitude": 110.337494,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6571",
+    "name": "JLN TAZA (OPP BADARUDDIN)",
+    "latitude": 1.550458,
+    "longitude": 110.337617,
+    "routes": [
+      "R30397",
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S6577",
+    "name": "JALAN POH KWONG",
+    "latitude": 1.546728,
+    "longitude": 110.323856,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6578",
+    "name": "POH KWONG PARK",
+    "latitude": 1.54075,
+    "longitude": 110.328353,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6579",
+    "name": "JALAN BATU KAWA RPR",
+    "latitude": 1.515306,
+    "longitude": 110.318142,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6580",
+    "name": "OPPOSITE LAVIZO",
+    "latitude": 1.519139,
+    "longitude": 110.329281,
+    "routes": [
+      "R30403",
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6581",
+    "name": "SUNNY HILL",
+    "latitude": 1.521283,
+    "longitude": 110.3352,
+    "routes": [
+      "R30403",
+      "R30402",
+      "R30397",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6582",
+    "name": "OPPOSITE TIMBERLAND",
+    "latitude": 1.522656,
+    "longitude": 110.338933,
+    "routes": [
+      "R30403",
+      "R30402",
+      "R30397",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6583",
+    "name": "JALAN ROCK 1",
+    "latitude": 1.526917,
+    "longitude": 110.341222,
+    "routes": [
+      "R30403",
+      "R30402",
+      "R30397",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6584",
+    "name": " JALAN ROCK 2",
+    "latitude": 1.531556,
+    "longitude": 110.341767,
+    "routes": [
+      "R30402",
+      "R30403",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6585",
+    "name": " JALAN ROCK 3",
+    "latitude": 1.534222,
+    "longitude": 110.341314,
+    "routes": [
+      "R30403",
+      "R30402",
+      "R30397",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6586",
+    "name": "TM BATU LINTANG",
+    "latitude": 1.534631,
+    "longitude": 110.345392,
+    "routes": [
+      "R30397",
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S6587",
+    "name": "OPP KUCHING WATER BOARD",
+    "latitude": 1.535392,
+    "longitude": 110.348669,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S6588",
+    "name": "SHELL BATU LINTANG",
+    "latitude": 1.540011,
+    "longitude": 110.353414,
+    "routes": [
+      "R30397",
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S6589",
+    "name": "THE SPRING KUCHING",
+    "latitude": 1.536758,
+    "longitude": 110.356328,
+    "routes": [
+      "R30397",
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S6590",
+    "name": "BANGUNAN SULTAN ISKANDAR ",
+    "latitude": 1.5320537,
+    "longitude": 110.3587649,
+    "routes": [
+      "R30397",
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S6591",
+    "name": "WATERFRONT 1",
+    "latitude": 1.560269,
+    "longitude": 110.344997,
+    "routes": [
+      "R30405",
+      "R30399",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6592",
+    "name": "WATERFRONT 2",
+    "latitude": 1.557758,
+    "longitude": 110.348589,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6593",
+    "name": "WATERFRONT 3",
+    "latitude": 1.558278,
+    "longitude": 110.351192,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6595",
+    "name": "JALAN ABELL",
+    "latitude": 1.556958,
+    "longitude": 110.355125,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6596",
+    "name": "PADUNGAN 1 OB",
+    "latitude": 1.552528,
+    "longitude": 110.3616,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6597",
+    "name": "PADUNGAN 2",
+    "latitude": 1.552317,
+    "longitude": 110.363881,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6598",
+    "name": " PADUNGAN 3",
+    "latitude": 1.550658,
+    "longitude": 110.367503,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6603",
+    "name": "DEMAK 1",
+    "latitude": 1.580964,
+    "longitude": 110.381178,
+    "routes": [
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6604",
+    "name": "DEMAK 2",
+    "latitude": 1.581317,
+    "longitude": 110.387108,
+    "routes": [
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6625",
+    "name": "JALAN DEMAK 1",
+    "latitude": 1.587308,
+    "longitude": 110.410944,
+    "routes": [
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6626",
+    "name": "JALAN DEMAK 2",
+    "latitude": 1.581064,
+    "longitude": 110.387414,
+    "routes": [
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6627",
+    "name": "JALAN DEMAK 3",
+    "latitude": 1.580722,
+    "longitude": 110.382053,
+    "routes": [
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6628",
+    "name": "SMK TUN ABANG HJ OPENG",
+    "latitude": 1.572478,
+    "longitude": 110.362564,
+    "routes": [
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6629",
+    "name": "JALAN KWONG LEE BANK",
+    "latitude": 1.554106,
+    "longitude": 110.381253,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6630",
+    "name": "JLN PENDING 1 IB",
+    "latitude": 1.549517,
+    "longitude": 110.379197,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6631",
+    "name": "JLN PENDING 2 IB",
+    "latitude": 1.548658,
+    "longitude": 110.376061,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6632",
+    "name": "JLN PENDING 3 IB",
+    "latitude": 1.549706,
+    "longitude": 110.374222,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6633",
+    "name": "JLN PENDING 4 IB",
+    "latitude": 1.549647,
+    "longitude": 110.370869,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6634",
+    "name": "JLN PADUNGAN 1 IB",
+    "latitude": 1.550033,
+    "longitude": 110.367514,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6635",
+    "name": "JLN PADUNGAN 2 IB",
+    "latitude": 1.552314,
+    "longitude": 110.362097,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6636",
+    "name": "RIVERSIDE MAJESTIC HOTEL",
+    "latitude": 1.558186,
+    "longitude": 110.351792,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6638",
+    "name": "HERITAGE GARDEN",
+    "latitude": 1.560731,
+    "longitude": 110.321789,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6639",
+    "name": "SMK PETRAJAYA",
+    "latitude": 1.565642,
+    "longitude": 110.318608,
+    "routes": [
+      "R30395",
+      "R30401"
+    ]
+  },
+  {
+    "stop_id": "S6678",
+    "name": "SK HARDWARE",
+    "latitude": 1.491278,
+    "longitude": 110.330506,
+    "routes": [
+      "R30402",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6679",
+    "name": "SIMPANG SEMABA",
+    "latitude": 1.494578,
+    "longitude": 110.331142,
+    "routes": [
+      "R30402",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6680",
+    "name": "SJKCH BATU 4 1/2",
+    "latitude": 1.502,
+    "longitude": 110.332792,
+    "routes": [
+      "R30402",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6684",
+    "name": "JALAN RR (TMC)",
+    "latitude": 1.521889,
+    "longitude": 110.338108,
+    "routes": [
+      "R30402",
+      "R30397",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6688",
+    "name": "KOZI SQUARE",
+    "latitude": 1.540884,
+    "longitude": 110.341255,
+    "routes": [
+      "R30402",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6689",
+    "name": "SGH",
+    "latitude": 1.542892,
+    "longitude": 110.341134,
+    "routes": [
+      "R30403",
+      "R30402",
+      "R30399",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6690",
+    "name": "BADARUDDIN",
+    "latitude": 1.549569,
+    "longitude": 110.341292,
+    "routes": [
+      "R30402",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6691",
+    "name": "TM JALAN WERE",
+    "latitude": 1.552194,
+    "longitude": 110.341953,
+    "routes": [
+      "R30402",
+      "R30399",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6692",
+    "name": "ST TERESA",
+    "latitude": 1.552083,
+    "longitude": 110.342097,
+    "routes": [
+      "R30402",
+      "R30399",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6693",
+    "name": "JALAN TAHO 1",
+    "latitude": 1.547519,
+    "longitude": 110.341664,
+    "routes": [
+      "R30402",
+      "R30399",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6695",
+    "name": "OPP LORENZO",
+    "latitude": 1.538319,
+    "longitude": 110.341311,
+    "routes": [
+      "R30402",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6696",
+    "name": "JALAN ROCK ROAD 1",
+    "latitude": 1.534833,
+    "longitude": 110.341264,
+    "routes": [
+      "R30402",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6697",
+    "name": "JALAN ROCK ROAD 2",
+    "latitude": 1.530931,
+    "longitude": 110.341792,
+    "routes": [
+      "R30402",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6698",
+    "name": "JALAN ROCK ROAD 3",
+    "latitude": 1.526972,
+    "longitude": 110.341464,
+    "routes": [
+      "R30402",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6699",
+    "name": "JALAN DATUK TAWI SLI",
+    "latitude": 1.514883,
+    "longitude": 110.335928,
+    "routes": [
+      "R30402",
+      "R30397",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6702",
+    "name": "FARLEY KCH",
+    "latitude": 1.484703,
+    "longitude": 110.331497,
+    "routes": [
+      "R30402",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S6716",
+    "name": "BALAI POLIS BADARUDDIN",
+    "latitude": 1.550433,
+    "longitude": 110.337872,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6717",
+    "name": "JALAN TAZA 1",
+    "latitude": 1.547797,
+    "longitude": 110.337769,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6718",
+    "name": "JALAN TAZA 2",
+    "latitude": 1.539456,
+    "longitude": 110.337372,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6719",
+    "name": "JALAN TAZA 3",
+    "latitude": 1.536297,
+    "longitude": 110.337225,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6720",
+    "name": "PASAR BATU 3",
+    "latitude": 1.534531,
+    "longitude": 110.337064,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6721",
+    "name": "JALAN BATU KAWA 1",
+    "latitude": 1.518653,
+    "longitude": 110.328433,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6722",
+    "name": "JALAN BATU KAWA 2",
+    "latitude": 1.516872,
+    "longitude": 110.323336,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6723",
+    "name": "JALAN BATU KAWA 3",
+    "latitude": 1.514883,
+    "longitude": 110.317494,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6724",
+    "name": "JALAN BATU KAWA 4 MJC",
+    "latitude": 1.512756,
+    "longitude": 110.310881,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6725",
+    "name": "JALAN BATU KAWA 5",
+    "latitude": 1.509467,
+    "longitude": 110.301044,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6726",
+    "name": "JALAN BATU KAWA 6",
+    "latitude": 1.507825,
+    "longitude": 110.295728,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6727",
+    "name": "JALAN SEMABA 1",
+    "latitude": 1.491728,
+    "longitude": 110.294158,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6779",
+    "name": "PENDING 1 OB",
+    "latitude": 1.54965,
+    "longitude": 110.370433,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6780",
+    "name": "PENDING 2 OB",
+    "latitude": 1.549811,
+    "longitude": 110.374383,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6781",
+    "name": "PENDING 3 OB",
+    "latitude": 1.548828,
+    "longitude": 110.377108,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6782",
+    "name": "PENDING 4 OB",
+    "latitude": 1.549808,
+    "longitude": 110.379289,
+    "routes": [
+      "R30405",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6783",
+    "name": "JALAN UTAMA 1",
+    "latitude": 1.557717,
+    "longitude": 110.383117,
+    "routes": [
+      "R30405"
+    ]
+  },
+  {
+    "stop_id": "S6784",
+    "name": "JALAN UTAMA 2",
+    "latitude": 1.560583,
+    "longitude": 110.384842,
+    "routes": [
+      "R30405"
+    ]
+  },
+  {
+    "stop_id": "S6875",
+    "name": "RPR DEMAK",
+    "latitude": 1.597672,
+    "longitude": 110.410814,
+    "routes": [
+      "R30405"
+    ]
+  },
+  {
+    "stop_id": "S6876",
+    "name": "SARAWAK ENERGY",
+    "latitude": 1.559233,
+    "longitude": 110.401822,
+    "routes": [
+      "R30405"
+    ]
+  },
+  {
+    "stop_id": "S6877",
+    "name": "MEDAN PELITA",
+    "latitude": 1.562214,
+    "longitude": 110.395803,
+    "routes": [
+      "R30405"
+    ]
+  },
+  {
+    "stop_id": "S6878",
+    "name": "JALAN KEMAJUAN",
+    "latitude": 1.565897,
+    "longitude": 110.388481,
+    "routes": [
+      "R30405"
+    ]
+  },
+  {
+    "stop_id": "S6879",
+    "name": "JALAN UTAMA 1 WHITE HORSE",
+    "latitude": 1.564917,
+    "longitude": 110.385822,
+    "routes": [
+      "R30405"
+    ]
+  },
+  {
+    "stop_id": "S6880",
+    "name": "JALAN UTAMA 2 MBKS",
+    "latitude": 1.562008,
+    "longitude": 110.385647,
+    "routes": [
+      "R30405"
+    ]
+  },
+  {
+    "stop_id": "S6881",
+    "name": "JALAN UTAMA 3",
+    "latitude": 1.560206,
+    "longitude": 110.384911,
+    "routes": [
+      "R30405"
+    ]
+  },
+  {
+    "stop_id": "S6882",
+    "name": "JALAN UTAMA 4",
+    "latitude": 1.557117,
+    "longitude": 110.383047,
+    "routes": [
+      "R30405"
+    ]
+  },
+  {
+    "stop_id": "S6929",
+    "name": "JALAN BATU KAWA 7 (ACH QUARY)",
+    "latitude": 1.508133,
+    "longitude": 110.290147,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6934",
+    "name": "JALAN SEGEDUP",
+    "latitude": 1.508561,
+    "longitude": 110.287192,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6935",
+    "name": "TAMAN VISION LAND",
+    "latitude": 1.508014,
+    "longitude": 110.2957,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6954",
+    "name": "DESA WIRA",
+    "latitude": 1.510231,
+    "longitude": 110.3027,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6957",
+    "name": "MJC CITY 1",
+    "latitude": 1.514281,
+    "longitude": 110.307775,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6959",
+    "name": "MJC CITY 2",
+    "latitude": 1.514808,
+    "longitude": 110.311672,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6963",
+    "name": "RPR BATU KAWA",
+    "latitude": 1.515272,
+    "longitude": 110.318133,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6972",
+    "name": "PALM ROAD",
+    "latitude": 1.550425,
+    "longitude": 110.337653,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S6973",
+    "name": "OPEN AIR MARKET",
+    "latitude": 1.558621,
+    "longitude": 110.341297,
+    "routes": [
+      "R30405",
+      "R30399",
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S6992",
+    "name": "WISMA SABERKAS",
+    "latitude": 1.539781,
+    "longitude": 110.341636,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S6993",
+    "name": "JKR BATU LINTANG",
+    "latitude": 1.535681,
+    "longitude": 110.341872,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S6994",
+    "name": "KWB",
+    "latitude": 1.535222,
+    "longitude": 110.348667,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S6997",
+    "name": "ARENA SUKAN",
+    "latitude": 1.529031,
+    "longitude": 110.361858,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S6998",
+    "name": "CONDO FLORIDALE",
+    "latitude": 1.528825,
+    "longitude": 110.363936,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S6999",
+    "name": "OPPOSITE VIVACITY",
+    "latitude": 1.527522,
+    "longitude": 110.370233,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7000",
+    "name": "TABUAN JAYA",
+    "latitude": 1.525547,
+    "longitude": 110.376797,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7001",
+    "name": "EMART TABUAN JAYA",
+    "latitude": 1.515617,
+    "longitude": 110.386142,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7069",
+    "name": "SMK TABUAN JAYA",
+    "latitude": 1.514667,
+    "longitude": 110.386056,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7070",
+    "name": "SARAWAK SKILLS",
+    "latitude": 1.518019,
+    "longitude": 110.383664,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7071",
+    "name": "TABUAN JAYA 1",
+    "latitude": 1.524528,
+    "longitude": 110.377972,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7072",
+    "name": "TABUAN JAYA 2",
+    "latitude": 1.525778,
+    "longitude": 110.375972,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7073",
+    "name": "VIVACITY",
+    "latitude": 1.526814,
+    "longitude": 110.3723,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7074",
+    "name": "JALAN WAN ALWI 1",
+    "latitude": 1.528294,
+    "longitude": 110.365264,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7075",
+    "name": "JALAN WAN ALWI 2",
+    "latitude": 1.52875,
+    "longitude": 110.363172,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7076",
+    "name": "BATU LINTANG 1",
+    "latitude": 1.540583,
+    "longitude": 110.354444,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7077",
+    "name": "BATU LINTANG 2",
+    "latitude": 1.538919,
+    "longitude": 110.351422,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7079",
+    "name": "BOMBA BATU LINTANG",
+    "latitude": 1.5342,
+    "longitude": 110.346019,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7080",
+    "name": "OPPOSITE JKR BATU LINTANG",
+    "latitude": 1.535394,
+    "longitude": 110.342064,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7081",
+    "name": "KOZY SQUARE",
+    "latitude": 1.5395,
+    "longitude": 110.341472,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7082",
+    "name": "ST3",
+    "latitude": 1.535861,
+    "longitude": 110.356472,
+    "routes": [
+      "R30399"
+    ]
+  },
+  {
+    "stop_id": "S7083",
+    "name": "SATOK 3 (JLN RR BARAT 3)",
+    "latitude": 1.551434,
+    "longitude": 110.329822,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S7084",
+    "name": "BOSCH-COURT MAMOTH",
+    "latitude": 1.529452,
+    "longitude": 110.341391,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S7085",
+    "name": "BAHTERANGKUT",
+    "latitude": 1.531751,
+    "longitude": 110.341839,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S7086",
+    "name": "JBALB (KCH)",
+    "latitude": 1.535369,
+    "longitude": 110.342533,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S7089",
+    "name": "JALAN BAKO 8",
+    "latitude": 1.586704,
+    "longitude": 110.416391,
+    "routes": [
+      "R30400"
+    ]
+  },
+  {
+    "stop_id": "S7090",
+    "name": "OPP SGH",
+    "latitude": 1.5428706,
+    "longitude": 110.3412945,
+    "routes": [
+      "R30402",
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S7091",
+    "name": "INDIAN ASSOCIATION",
+    "latitude": 1.534614,
+    "longitude": 110.341153,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S7092",
+    "name": "CARMELITE MONASTERY",
+    "latitude": 1.53986,
+    "longitude": 110.341538,
+    "routes": [
+      "R30403"
+    ]
+  },
+  {
+    "stop_id": "S7093",
+    "name": "BAU 26",
+    "latitude": 1.4943,
+    "longitude": 110.3313097,
+    "routes": [
+      "R30404"
+    ]
+  },
+  {
+    "stop_id": "S7098",
+    "name": "TERMINAL SAUJANA",
+    "latitude": 1.557788,
+    "longitude": 110.342466,
+    "routes": [
+      "R30397"
+    ]
+  },
+  {
+    "stop_id": "S7099",
+    "name": "OPP SUNNY HILL",
+    "latitude": 1.521028,
+    "longitude": 110.334747,
+    "routes": [
+      "R30397"
+    ]
+  }
+]

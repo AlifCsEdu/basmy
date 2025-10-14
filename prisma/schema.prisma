@@ -1,0 +1,108 @@
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider   = "postgresql"
+  url        = env("DATABASE_URL")
+  extensions = [postgis]
+}
+
+model City {
+  id        Int       @id @default(autoincrement())
+  slug      String    @unique
+  name      String
+  active    Boolean   @default(true)
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  routes    Route[]
+  stops     Stop[]
+  schedules Schedule[]
+}
+
+model Stop {
+  id             Int       @id
+  cityId         Int
+  city           City      @relation(fields: [cityId], references: [id])
+  code           String?
+  name           String
+  latitude       Decimal   @db.Decimal(10, 8)
+  longitude      Decimal   @db.Decimal(11, 8)
+  location       String    @db.Text
+  servingRoutes  String[]
+  facilities     String[]
+  active         Boolean   @default(true)
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+  routeStops     RouteStop[]
+
+  @@index([cityId])
+  @@index([code])
+}
+
+model Route {
+  id             Int       @id
+  cityId         Int
+  city           City      @relation(fields: [cityId], references: [id])
+  code           String
+  name           String
+  directionId    Int
+  directionName  String
+  originStop     String
+  destinationStop String
+  stopCount      Int
+  distanceMeters Int?
+  geometry       Json?
+  color          String?   @default("#3b82f6")
+  active         Boolean   @default(true)
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+  routeStops     RouteStop[]
+
+  @@unique([cityId, code, directionId])
+  @@index([cityId, code])
+}
+
+model RouteStop {
+  id              Int      @id @default(autoincrement())
+  routeId         Int
+  route           Route    @relation(fields: [routeId], references: [id], onDelete: Cascade)
+  stopId          Int
+  stop            Stop     @relation(fields: [stopId], references: [id])
+  sequence        Int
+  travelTimeToNext Int?
+  createdAt       DateTime @default(now())
+
+  @@unique([routeId, sequence])
+  @@index([routeId, sequence])
+}
+
+model Schedule {
+  id             Int      @id @default(autoincrement())
+  cityId         Int
+  city           City     @relation(fields: [cityId], references: [id])
+  routeCode      String
+  routeName      String
+  dayDescription String
+  pairedType     String?
+  directionName  String
+  departureTime  String
+  allTimes       String?
+  scheduleImage  String?
+  active         Boolean  @default(true)
+  createdAt      DateTime @default(now())
+
+  @@index([cityId, routeCode, directionName])
+  @@unique([cityId, routeCode, directionName, departureTime])
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  password  String
+  name      String?
+  role      String   @default("admin")
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+}

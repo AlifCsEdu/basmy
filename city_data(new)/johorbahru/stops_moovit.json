@@ -1,0 +1,2816 @@
+[
+  {
+    "stop_id": "moovit:johorbahru:865392472",
+    "name": "28 Mart",
+    "latitude": "1.4980113",
+    "longitude": "103.6469152"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877657752",
+    "name": "2n Shop Jalan Hang Jebat",
+    "latitude": "1.5118461",
+    "longitude": "103.6454849"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603707",
+    "name": "68 Avenue",
+    "latitude": "1.4545841",
+    "longitude": "103.5994674"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458408",
+    "name": "99 Speedmart Jalan Kempas",
+    "latitude": "1.4917713",
+    "longitude": "103.8500778"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603209",
+    "name": "Aeon Bukit Indah",
+    "latitude": "1.4811055",
+    "longitude": "103.6569426"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603211",
+    "name": "Aft Jalan Changkat Indah Utama",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:35610577",
+    "name": "Aft Jalan Kempas Lama",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:879370908",
+    "name": "Aft Jalan Pakis 8",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603294",
+    "name": "Aft Jalan Pasir Pelangi 1",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543611",
+    "name": "Aft Jalan Pulai Harmoni 3",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604025",
+    "name": "Aft Jalan Tasek 59",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603775",
+    "name": "Aft Jln Ara 23",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603769",
+    "name": "Aft Jln Baiduri 2",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603978",
+    "name": "Aft Jln Bukit Bahagia",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603966",
+    "name": "Aft Jln Bukit Kucing",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603447",
+    "name": "Aft Jln Kemuliaan 30",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604018",
+    "name": "Aft Jln Legoland",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603981",
+    "name": "Aft Jln Pak Imam",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603634",
+    "name": "Aft Jln Parit Selangor",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603967",
+    "name": "Aft Jln Paya Mengkuang",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603335",
+    "name": "Aft Jln Permas 1/24",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603339",
+    "name": "Aft Jln Permas 8/14",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603937",
+    "name": "Aft Jln Ros Merah 4",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603936",
+    "name": "Aft Jln Ros Merah 9",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604022",
+    "name": "Aft Jln Suria 80",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604032",
+    "name": "Aft Jln Tasek 64",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603772",
+    "name": "Aft Jln Tropika",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604341",
+    "name": "Aft Kpj Pasir Gudang",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603965",
+    "name": "Aft Leisure Farm Main Entrance",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603621",
+    "name": "Aft Lorong Kemang",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603620",
+    "name": "Aft Lorong Pisang",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603771",
+    "name": "Aft Soon Brothers Landscape Sdn Bhd",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:868218815",
+    "name": "Aft Tw Destang Agarwood",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:874291355",
+    "name": "Aft Unigold Automobile Trading",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458410",
+    "name": "Apartmen Ria 1",
+    "latitude": "3.1222313",
+    "longitude": "101.6771368"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603365",
+    "name": "Arked Mara",
+    "latitude": "4.7545406",
+    "longitude": "115.0095904"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603776",
+    "name": "Automotive Corporation (M) Sdn. Bhd",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603319",
+    "name": "Balai Polis Gelang Patah",
+    "latitude": "1.4473692",
+    "longitude": "103.5877879"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603176",
+    "name": "Bandar Baru Uda",
+    "latitude": "1.4972879",
+    "longitude": "103.7212307"
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543614",
+    "name": "Bandar Pulai Jaya",
+    "latitude": "1.4845767",
+    "longitude": "103.6370543"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865392478",
+    "name": "Bandar Selesa Jaya",
+    "latitude": "1.4896456",
+    "longitude": "103.6354234"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877227001",
+    "name": "Bank Muamalat Kebun Teh",
+    "latitude": "1.4849731",
+    "longitude": "103.7532902"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603766",
+    "name": "Bef Army Combat Training Centre",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603774",
+    "name": "Bef Arulmigu Sri Muniswarar Evasthanam Temple",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603973",
+    "name": "Bef Dewanraya Kg Pekajang",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603977",
+    "name": "Bef Jalan Saiman",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543617",
+    "name": "Bef Jalan Teratai",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603513",
+    "name": "Bef Jln Abiad",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603760",
+    "name": "Bef Jln Kobis",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603932",
+    "name": "Bef Jln Masai Baru",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603938",
+    "name": "Bef Jln Molek 1/5b",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603443",
+    "name": "Bef Jln Pertanian 54",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603635",
+    "name": "Bef Kg Parit Batu",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603770",
+    "name": "Bef Petronas Bandar Tiram",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603658",
+    "name": "Bef Taman Emas Merah",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603343",
+    "name": "Beletime",
+    "latitude": "1.4626522",
+    "longitude": "103.7315691"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458397",
+    "name": "Beside Todays Market Jalan Suria",
+    "latitude": "1.4939559",
+    "longitude": "103.8733976"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603777",
+    "name": "Bhpetrol Jln Kota Tinggi",
+    "latitude": "1.6077219",
+    "longitude": "103.8224536"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603297",
+    "name": "Block 18",
+    "latitude": "1.4581986",
+    "longitude": "103.7649059"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603393",
+    "name": "Block 58",
+    "latitude": "1.4581986",
+    "longitude": "103.7649059"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865392468",
+    "name": "Blok 64",
+    "latitude": "1.5066035",
+    "longitude": "103.6523198"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603544",
+    "name": "Bukit Indah 2",
+    "latitude": "1.4775490",
+    "longitude": "103.6521683"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603170",
+    "name": "Burger King",
+    "latitude": "1.5422327",
+    "longitude": "103.6289077"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603488",
+    "name": "Bus Stop Opp Td Point",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603489",
+    "name": "Bus Stop Petron Jalan Daya",
+    "latitude": "1.5611435",
+    "longitude": "103.7584921"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603496",
+    "name": "Bus Stop SK Kangkar Tebrau",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603494",
+    "name": "Bus Stop TNB Taman Daya",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603550",
+    "name": "Caltex Taman Perling",
+    "latitude": "1.4764563",
+    "longitude": "103.6800009"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865392467",
+    "name": "Caltex Tasek Central",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603291",
+    "name": "Caltex Tasek Central",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603624",
+    "name": "Chinese Temple Pontian",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603316",
+    "name": "CIMB Gelang Patah",
+    "latitude": "1.4507406",
+    "longitude": "103.5937947"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603344",
+    "name": "Danga Bay",
+    "latitude": "1.4811812",
+    "longitude": "103.7184589"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603473",
+    "name": "Danga City Mall",
+    "latitude": "1.4740920",
+    "longitude": "103.7555591"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603399",
+    "name": "Dataran Bandaraya Johor Bahru / Sri Gela",
+    "latitude": "1.4595070",
+    "longitude": "103.7387010"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865475725",
+    "name": "Dewan Raya Taman Perling",
+    "latitude": "1.4840183",
+    "longitude": "103.6865012"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603656",
+    "name": "Dewan Tuanku Ibrahim Ismail",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604021",
+    "name": "Dewanraya Bandar Seri Alam Jalan Suria",
+    "latitude": "1.4962792",
+    "longitude": "103.8808473"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877657760",
+    "name": "Domino's Taman Nusantara",
+    "latitude": "1.4709174",
+    "longitude": "103.5848469"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603759",
+    "name": "Econsave Taman Daiman Jaya",
+    "latitude": "1.7182514",
+    "longitude": "103.8952883"
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543618",
+    "name": "Econsave Taman Teratai",
+    "latitude": "1.5675940",
+    "longitude": "103.6116118"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458403",
+    "name": "Flat Jalan Balau Blok E",
+    "latitude": "1.4839942",
+    "longitude": "103.8660879"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458405",
+    "name": "Flat Ketapang",
+    "latitude": "1.4867840",
+    "longitude": "103.8578498"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865261924",
+    "name": "Flat Taman Selesa Jaya",
+    "latitude": "1.4825154",
+    "longitude": "103.6377333"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604027",
+    "name": "Flat Tasek",
+    "latitude": "1.4820773",
+    "longitude": "103.7440336"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877408965",
+    "name": "Fraser Place",
+    "latitude": "1.4133969",
+    "longitude": "103.6549638"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603480",
+    "name": "Gelang Patah Sentral",
+    "latitude": "1.4781556",
+    "longitude": "103.5830176"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603641",
+    "name": "Giatmara Malaysia",
+    "latitude": "3.1579157",
+    "longitude": "101.6977523"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604428",
+    "name": "Grand Paragon Hotel",
+    "latitude": "1.4813979",
+    "longitude": "103.7613967"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603374",
+    "name": "Hab Pekan Senai",
+    "latitude": "1.6013182",
+    "longitude": "103.6450786"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877789142",
+    "name": "Hankook Tyre",
+    "latitude": "1.5591634",
+    "longitude": "103.7583294"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603487",
+    "name": "Hentian Setia Indah",
+    "latitude": "1.5733074",
+    "longitude": "103.7594327"
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543615",
+    "name": "Hosin (M) Sdn Bhd",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603510",
+    "name": "Hospital Columbia",
+    "latitude": "1.5015435",
+    "longitude": "103.7651354"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603164",
+    "name": "Hospital Sultanah Aminah (0004171)",
+    "latitude": "1.4600801",
+    "longitude": "103.7469025"
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543625",
+    "name": "Hostel Kilang",
+    "latitude": "1.5408258",
+    "longitude": "103.6408393"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604033",
+    "name": "House 60. Jln Tasek 13",
+    "latitude": "1.5003501",
+    "longitude": "103.8827534"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603442",
+    "name": "House No 12 Jln Penyiaraan 54",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603541",
+    "name": "Hub Persiaran Perdana",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603705",
+    "name": "Hutan Bandar MBIP",
+    "latitude": "1.5102559",
+    "longitude": "103.6325128"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603149",
+    "name": "Ibu Pejabat Polis Kontijen Johor",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877227000",
+    "name": "Impian Business Park",
+    "latitude": "1.4873026",
+    "longitude": "103.7512502"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877226999",
+    "name": "Impian Business Park",
+    "latitude": "1.4873026",
+    "longitude": "103.7512502"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458404",
+    "name": "Jalan Balau 11",
+    "latitude": "1.4841709",
+    "longitude": "103.8647897"
+  },
+  {
+    "stop_id": "moovit:johorbahru:862759425",
+    "name": "Jalan Bestari",
+    "latitude": "1.4956686",
+    "longitude": "103.6164929"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458409",
+    "name": "Jalan Cenderai 7",
+    "latitude": "1.4949777",
+    "longitude": "103.8521465"
+  },
+  {
+    "stop_id": "moovit:johorbahru:868218816",
+    "name": "Jalan Enau 2 Shophouses",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:868218817",
+    "name": "Jalan Enau 2 Shophouses",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877789147",
+    "name": "Jalan Firma 3 10",
+    "latitude": "1.5339171",
+    "longitude": "103.7519767"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877789146",
+    "name": "Jalan Firma 3 3",
+    "latitude": "1.5339171",
+    "longitude": "103.7519767"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603318",
+    "name": "Jalan Gelang Patah 16 (0000524)",
+    "latitude": "1.5269565",
+    "longitude": "103.6515695"
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543623",
+    "name": "Jalan Kebangsaan 19, 58",
+    "latitude": "1.5373372",
+    "longitude": "103.6306099"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603290",
+    "name": "Jalan Kebudayaan 03 (0004366)",
+    "latitude": "1.5329626",
+    "longitude": "103.6259970"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603386",
+    "name": "Jalan Makmur 1",
+    "latitude": "1.5017694",
+    "longitude": "103.6476853"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865392470",
+    "name": "Jalan Makmur 1 / Makmur 2",
+    "latitude": "1.5009408",
+    "longitude": "103.6468107"
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543622",
+    "name": "Jalan Meranti 2 Shophouses",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603275",
+    "name": "Jalan Palas 5 Taman Teratai",
+    "latitude": "1.5693955",
+    "longitude": "103.6118250"
+  },
+  {
+    "stop_id": "moovit:johorbahru:862759423",
+    "name": "Jalan Pendekar 18",
+    "latitude": "1.5132593",
+    "longitude": "103.6537472"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458416",
+    "name": "Jalan Permas 15/1",
+    "latitude": "1.4937104",
+    "longitude": "103.8228761"
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543624",
+    "name": "Jalan Sejahtera 16",
+    "latitude": "1.5391648",
+    "longitude": "103.6358832"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877657755",
+    "name": "Jalan Skudai-Gelang Patah / Lotus Mutiar",
+    "latitude": "1.5132310",
+    "longitude": "103.6317915"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877657754",
+    "name": "Jalan Sri Orkid 33",
+    "latitude": "1.5077920",
+    "longitude": "103.6373967"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603921",
+    "name": "Jalan Tanjung Shophouses",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603472",
+    "name": "Jalan Tun Abdul Razak (Opp)",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:868608281",
+    "name": "Jalan Tun Abdul Razak 2378",
+    "latitude": "1.4737434",
+    "longitude": "103.7552310"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603252",
+    "name": "Jalan Tun Aminah 07 (0006538)",
+    "latitude": "1.5211819",
+    "longitude": "103.6622850"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603104",
+    "name": "Jb Sentral Bus Ter (47711)",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603337",
+    "name": "Jln Permas 5/6",
+    "latitude": "1.5034350",
+    "longitude": "103.8181838"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604034",
+    "name": "Jln Tasek 10",
+    "latitude": "1.4997820",
+    "longitude": "103.8797400"
+  },
+  {
+    "stop_id": "moovit:johorbahru:829830028",
+    "name": "Jnt Taman Masai Utama",
+    "latitude": "1.4879504",
+    "longitude": "103.8816655"
+  },
+  {
+    "stop_id": "moovit:johorbahru:868558737",
+    "name": "Johor Tourist Information Center",
+    "latitude": "1.4566305",
+    "longitude": "103.7593276"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877102301",
+    "name": "Kacang Pool Hj",
+    "latitude": "1.4905396",
+    "longitude": "103.7513601"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603179",
+    "name": "Kampong Pasir",
+    "latitude": "1.4966718",
+    "longitude": "103.7012020"
+  },
+  {
+    "stop_id": "moovit:johorbahru:829830029",
+    "name": "Kampung Baru Masai",
+    "latitude": "1.4907495",
+    "longitude": "103.8834578"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603371",
+    "name": "Kampung Baru Saleng",
+    "latitude": "1.6297070",
+    "longitude": "103.6335456"
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543612",
+    "name": "Kampung Kangkar Pulai",
+    "latitude": "1.5618124",
+    "longitude": "103.5834736"
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543616",
+    "name": "Kampung Nesa",
+    "latitude": "1.5666594",
+    "longitude": "103.6057033"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603639",
+    "name": "Kampung Pengkalan Raja",
+    "latitude": "1.5252665",
+    "longitude": "103.4714777"
+  },
+  {
+    "stop_id": "moovit:johorbahru:849422381",
+    "name": "Kampung Sepakat",
+    "latitude": "3.3560820",
+    "longitude": "101.2652459"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458401",
+    "name": "Kampung Sungai Rinting D",
+    "latitude": "1.4888975",
+    "longitude": "103.8703846"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603971",
+    "name": "Kedai Makan Jln Tanjung Kupang",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603299",
+    "name": "Kfc Stulang Laut",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603783",
+    "name": "Kg Aman",
+    "latitude": "1.5051629",
+    "longitude": "103.7368027"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458418",
+    "name": "Kg Bakar Batu",
+    "latitude": "1.4731455",
+    "longitude": "103.7101170"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603762",
+    "name": "Kg Batu 25",
+    "latitude": "6.1149281",
+    "longitude": "100.3993150"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877789148",
+    "name": "Kilang Bika",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604342",
+    "name": "Kipmall Masai",
+    "latitude": "1.4815449",
+    "longitude": "103.8916572"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603203",
+    "name": "Kipmart Tampoi",
+    "latitude": "1.5080612",
+    "longitude": "103.6892615"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603205",
+    "name": "Kipmart Tampoi",
+    "latitude": "1.5080612",
+    "longitude": "103.6892615"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603638",
+    "name": "Klinik Desa Pengkalan Raja",
+    "latitude": "1.5240571",
+    "longitude": "103.4766264"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603346",
+    "name": "Klinik Kesihatan Tampoi",
+    "latitude": "1.4920833",
+    "longitude": "103.7067419"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603975",
+    "name": "Km 11 - Kg Pendas",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603198",
+    "name": "Kompleks Pekan Rabu",
+    "latitude": "1.5007295",
+    "longitude": "103.6960003"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603756",
+    "name": "Kota Tinggi Terminal",
+    "latitude": "1.7292818",
+    "longitude": "103.9021573"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604429",
+    "name": "Ksl City",
+    "latitude": "1.4853626",
+    "longitude": "103.7623222"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603587",
+    "name": "Kuarters Pub",
+    "latitude": "1.5542028",
+    "longitude": "103.6590027"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603763",
+    "name": "Kulim (M) Bhd - Ladang Rem",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603155",
+    "name": "Larkin Terminal",
+    "latitude": "1.4957105",
+    "longitude": "103.7425587"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603780",
+    "name": "Lian Hup Soon Development Sdn Bhd Jln Tampoi",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603151",
+    "name": "Lot 10",
+    "latitude": "1.4541818",
+    "longitude": "103.7582248"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865475720",
+    "name": "Lotus Bukit Indah",
+    "latitude": "1.4818961",
+    "longitude": "103.6617592"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877454529",
+    "name": "Lotus Kota Masai",
+    "latitude": "1.4845760",
+    "longitude": "103.9359224"
+  },
+  {
+    "stop_id": "moovit:johorbahru:849422387",
+    "name": "M-Suites",
+    "latitude": "1.4647664",
+    "longitude": "103.7300174"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877789139",
+    "name": "Macdonalds Seri Austin",
+    "latitude": "1.5783359",
+    "longitude": "103.7506908"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604382",
+    "name": "Masai Terminal",
+    "latitude": "1.4863175",
+    "longitude": "103.8854021"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603384",
+    "name": "Masjid Hjh. Mominbi Ahmad Angullia",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603448",
+    "name": "Masjid Jamek Taman Universiti",
+    "latitude": "1.5308219",
+    "longitude": "103.6232557"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877789145",
+    "name": "Masjid Kampung Kangkar Tebrau",
+    "latitude": "1.5338177",
+    "longitude": "103.7558524"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877657756",
+    "name": "Masjid Kg Melayu Lima Kedai",
+    "latitude": "1.5068549",
+    "longitude": "103.6256674"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603637",
+    "name": "Masjid Kg Pengkalan Raja",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603906",
+    "name": "Maybank Bdr Seri Alam",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877657759",
+    "name": "Maybank Taman Nusantara",
+    "latitude": "1.4620811",
+    "longitude": "103.5842152"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603224",
+    "name": "Mcdonald's Taman Sutera",
+    "latitude": "1.5229697",
+    "longitude": "103.6789474"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603366",
+    "name": "Medan Selera Kulai",
+    "latitude": "1.6541835",
+    "longitude": "103.6097029"
+  },
+  {
+    "stop_id": "moovit:johorbahru:868558738",
+    "name": "Menara Th",
+    "latitude": "3.1311779",
+    "longitude": "101.6834615"
+  },
+  {
+    "stop_id": "moovit:johorbahru:874291356",
+    "name": "Menera Kastam Johor",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603330",
+    "name": "Mon Glori Apartment",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603509",
+    "name": "Mutiara Motors",
+    "latitude": "1.5036845",
+    "longitude": "103.7645419"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458400",
+    "name": "Mydin Taman Rinting 2",
+    "latitude": "1.4913374",
+    "longitude": "103.8675662"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603963",
+    "name": "Nishinihon (Malaysia) Sdn Bhd",
+    "latitude": "1.4348188",
+    "longitude": "103.5909832"
+  },
+  {
+    "stop_id": "moovit:johorbahru:862759422",
+    "name": "Opp 7 Eleven Sri Orkid",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:865475722",
+    "name": "Opp 7-Eleven Bukit Indah",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603370",
+    "name": "Opp 7-Eleven Saleng",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458417",
+    "name": "Opp Aeon (Parking)",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603135",
+    "name": "Opp Aeon Tebrau City",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458425",
+    "name": "Opp Affin Bank",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603761",
+    "name": "Opp Air Fish Sdn Bhd",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603930",
+    "name": "Opp Al Ku Motor Plentong",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:865475721",
+    "name": "Opp Ambank Bukit Indah",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603786",
+    "name": "Opp Apartment Larkin Indah",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603622",
+    "name": "Opp Bahagian Perolehan Dan Perbekalan J.K.R. Daerah Pontian",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603922",
+    "name": "Opp Balai Polis Masai",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603175",
+    "name": "Opp Bandar Baru Uda",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603380",
+    "name": "Opp Beletime",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603636",
+    "name": "Opp Bend Weld Engineering",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603395",
+    "name": "Opp Blok 33 & 34",
+    "latitude": "1.5114332",
+    "longitude": "103.6504812"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603171",
+    "name": "Opp Burger King",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603146",
+    "name": "Opp Caltex Taman Melodies",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458419",
+    "name": "Opp CIMB Southkey",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603512",
+    "name": "Opp Crystal Crown Hotel",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603601",
+    "name": "Opp Danga Bay",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603153",
+    "name": "Opp Dataran Bandaraya Johor Bahru / Sri",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603784",
+    "name": "Opp Datin Halimah Condo",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603298",
+    "name": "Opp De Stulang",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458392",
+    "name": "Opp Dewan Serbaguna Taman Cendana 2",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603925",
+    "name": "Opp Diamond Ice Sdn Bhd",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458390",
+    "name": "Opp Eco Tropics",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603491",
+    "name": "Opp Gerai Muafakat Johor",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604430",
+    "name": "Opp Holiday Plaza",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603369",
+    "name": "Opp Hospital Kulai",
+    "latitude": "1.6397578",
+    "longitude": "103.6245824"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603567",
+    "name": "Opp Hospital Sultanah Aminah",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603778",
+    "name": "Opp Ikea Tebrau",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:862978617",
+    "name": "Opp Indah Court Apartment",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603414",
+    "name": "Opp Indahpura Iris Park",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603924",
+    "name": "Opp Infofactor",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603515",
+    "name": "Opp Ipk Johor",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543619",
+    "name": "Opp Jalan Batai 14",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603286",
+    "name": "Opp Jalan Harmoni 12",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603543",
+    "name": "Opp Jalan Indah 1/14 - 1/20",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:865475718",
+    "name": "Opp Jalan Indah 2/1 - 2/11",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603548",
+    "name": "Opp Jalan Ismail Sultan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603276",
+    "name": "Opp Jalan Kabong",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877789140",
+    "name": "Opp Jalan Setia 3/12",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604024",
+    "name": "Opp Jalan Tasek 15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603939",
+    "name": "Opp Jb I Auto",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603969",
+    "name": "Opp Jln Duku Kiri, Tiram Duku",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603767",
+    "name": "Opp Jln Resam 9",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:868558731",
+    "name": "Opp Johor Tourist Information Center",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603630",
+    "name": "Opp Kampung Medan Sari",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603506",
+    "name": "Opp Kampung Melayu Majidee",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603507",
+    "name": "Opp Kampung Melayu Majidee",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603183",
+    "name": "Opp Kampung Pasir",
+    "latitude": "1.4969421",
+    "longitude": "103.7017484"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603382",
+    "name": "Opp Kfc Tuta /Farmasi Perennial",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603931",
+    "name": "Opp Kia Motors",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:849422385",
+    "name": "Opp Klinik Kesihatan Tampoi",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603920",
+    "name": "Opp Kolej Kediaman Luar Kampus",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603785",
+    "name": "Opp Kolej Vokasional (Ert) Azizah Johor Bahru",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603782",
+    "name": "Opp Kompleks Cidb Negeri Johor",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603632",
+    "name": "Opp Kompleks Iprs Pontian",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603197",
+    "name": "Opp Kompleks Pekan Rabu",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603764",
+    "name": "Opp Ladang Tai Tak (Kota Tinggi) Sdn Bhd",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877454530",
+    "name": "Opp Lotus`S Bandar Seri Alam",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603974",
+    "name": "Opp Masjid Al-Muhammadi Pekajang",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603497",
+    "name": "Opp Masjid Kg Kangkar Tebrau",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458396",
+    "name": "Opp Maybank Bandar Seri Alam",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:849422382",
+    "name": "Opp MBIP Skudai",
+    "latitude": "1.5373435",
+    "longitude": "103.6632267"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603225",
+    "name": "Opp Mcdonald's Taman Sutera",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458391",
+    "name": "Opp Mcdonalds Jalan Kong Kong",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603256",
+    "name": "Opp Mcdonalds Tun Aminah / Kedai Buah",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543621",
+    "name": "Opp Medan Selera MBIP Taman Sri Pulai",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603557",
+    "name": "Opp Medan Selera Perling",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:868558732",
+    "name": "Opp Menara Th",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603626",
+    "name": "Opp Mitsumi Technology",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:849362385",
+    "name": "Opp Mpku",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877657758",
+    "name": "Opp Nusa Sentral 1 Bus Stop",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603706",
+    "name": "Opp Nusa Sentral 2 Bus Stop",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543610",
+    "name": "Opp Pangsapuri Jentayu Block B1",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604026",
+    "name": "Opp Pangsapuri Sri Ilham",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603710",
+    "name": "Opp Paradigm Mall Johor Bahru",
+    "latitude": "1.5161879",
+    "longitude": "103.6836347"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603504",
+    "name": "Opp Pasar Borong Pandan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603373",
+    "name": "Opp Pejabat LLM",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:849427114",
+    "name": "Opp Pejabat Pos Besar",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:46233368",
+    "name": "Opp Pejabat Pos Skudai",
+    "latitude": "1.5397252",
+    "longitude": "103.6608225"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604017",
+    "name": "Opp Pejabat Tanah & Galian Johor",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603549",
+    "name": "Opp Perling Heights",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603545",
+    "name": "Opp Persiaran Indah (1)",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:865475719",
+    "name": "Opp Persiaran Indah (2)",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603240",
+    "name": "Opp Persiaran Indah (3)",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603222",
+    "name": "Opp Persiaran Indah Utama",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603368",
+    "name": "Opp Pertubuhan Peladang",
+    "latitude": "3.1138029",
+    "longitude": "101.8161390"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603505",
+    "name": "Opp Petron Kg Melayu Majidee",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603139",
+    "name": "Opp Petron Pandan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603226",
+    "name": "Opp Petron Tuta",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603304",
+    "name": "Opp Petronas Bayu Puteri",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603239",
+    "name": "Opp Petronas Bkt Indah 1",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603546",
+    "name": "Opp Petronas Bukit Indah",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458399",
+    "name": "Opp Petronas Jalan Rinting",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603917",
+    "name": "Opp Petronas Kota Masai Bacang",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603315",
+    "name": "Opp Petronas Nusa Perintis",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:865475730",
+    "name": "Opp Petronas Tampoi Utama",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:849427117",
+    "name": "Opp Plaza Angsana",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603933",
+    "name": "Opp Prima Regency Condo",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603367",
+    "name": "Opp Public Bank Kulai (0003121)",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603152",
+    "name": "Opp Pusat Islam Negeri Johor",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603928",
+    "name": "Opp Pusat Majodi",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458414",
+    "name": "Opp Rasa Al Aqsa Nasi Arab",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458398",
+    "name": "Opp Regency Specialist Hospital",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603340",
+    "name": "Opp Renaissance",
+    "latitude": "1.4938734",
+    "longitude": "103.8130680"
+  },
+  {
+    "stop_id": "moovit:johorbahru:862759424",
+    "name": "Opp Restoran 777",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603508",
+    "name": "Opp Restoran Aliff",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603317",
+    "name": "Opp Rumah Rakyat Iskandar",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603940",
+    "name": "Opp S'Mart Pandan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458415",
+    "name": "Opp Sds Jalan Kota",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603444",
+    "name": "Opp Sek Keb Taman Universiti 2",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603923",
+    "name": "Opp Sek Men Keb Dato Penggawa Timur",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604340",
+    "name": "Opp Sek Men Keb Pasir Gudang",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:847162010",
+    "name": "Opp Sekolah Agama Taman Bukit Dahlia",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603585",
+    "name": "Opp Sepakat Jaya",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603138",
+    "name": "Opp Shell Kiosk Pandan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603377",
+    "name": "Opp Shell Tmn Puteri Skudai",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603383",
+    "name": "Opp Shell Tuta",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603220",
+    "name": "Opp Simpang Jalan Indah 1/10",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:865475726",
+    "name": "Opp Simpang Jalan Sutera",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603180",
+    "name": "Opp SK Kampung Pasir / Giant Tampoi",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603600",
+    "name": "Opp SK Pengkalan Rinting",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603375",
+    "name": "Opp SK Senai",
+    "latitude": "1.6013182",
+    "longitude": "103.6450786"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865261930",
+    "name": "Opp SK Taman Damai Jaya",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603547",
+    "name": "Opp SK Taman Perling 3",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603758",
+    "name": "Opp SMK Tun Habab",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877102211",
+    "name": "Opp Stadium Larkin",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:865475727",
+    "name": "Opp Surau Al Hidayah",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603264",
+    "name": "Opp Surau Nur Hidayah",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603376",
+    "name": "Opp Tamam Teknologi",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:847162011",
+    "name": "Opp Taman Bukit Dahlia 1",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458394",
+    "name": "Opp Taman Bukit Dahlia 2",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604360",
+    "name": "Opp Taman Bukit Dahlia 3",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458393",
+    "name": "Opp Taman Cendana Blok 34",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:849427118",
+    "name": "Opp Taman Johor",
+    "latitude": "1.5345062",
+    "longitude": "103.7951568"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603231",
+    "name": "Opp Taman Nusa Bestari 3",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603927",
+    "name": "Opp Taman Perindustrian Sri Plentong",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603773",
+    "name": "Opp Taman Puteri Wangsa",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877789141",
+    "name": "Opp Taman Setia Indah",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603173",
+    "name": "Opp Taman Tasek",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:865392471",
+    "name": "Opp Taman Timur",
+    "latitude": "2.9967759",
+    "longitude": "101.7909749"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603254",
+    "name": "Opp Tan Furniture",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458424",
+    "name": "Opp Tanah Perkuburan Jepun",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458423",
+    "name": "Opp Tanah Perkuburan Tamil",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603628",
+    "name": "Opp Tangki Air Bt 34",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877408966",
+    "name": "Opp Teega Residences",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458395",
+    "name": "Opp Terminal Bas Masai",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603234",
+    "name": "Opp Terminal Tuta",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603623",
+    "name": "Opp the Cookies Factory",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:849422380",
+    "name": "Opp Tj Mart Saleng",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877789143",
+    "name": "Opp Tm Auto Tyre",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:46233369",
+    "name": "Opp Tm Skudai",
+    "latitude": "1.5358367",
+    "longitude": "103.6646981"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603768",
+    "name": "Opp Today's Mall Ulu Tiram",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:849422386",
+    "name": "Opp Tune Hotel",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877789144",
+    "name": "Opp Universal Cable",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603968",
+    "name": "Opp Utility Pole Jtk 135",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603586",
+    "name": "Opp Utm Skudai",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458413",
+    "name": "Oyo Jalan Bayan",
+    "latitude": "1.5000578",
+    "longitude": "103.8510025"
+  },
+  {
+    "stop_id": "moovit:johorbahru:879416357",
+    "name": "Pangsapuri Meranti",
+    "latitude": "1.5445318",
+    "longitude": "103.6260137"
+  },
+  {
+    "stop_id": "moovit:johorbahru:849422383",
+    "name": "Paradigm Mall",
+    "latitude": "1.5146529",
+    "longitude": "103.6854368"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865392473",
+    "name": "Pasaraya Everjoy",
+    "latitude": "1.4954273",
+    "longitude": "103.6432727"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865392476",
+    "name": "Pasaraya Golden Moon",
+    "latitude": "1.4890820",
+    "longitude": "103.6393467"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604339",
+    "name": "Pasir Gudang Bus Terminal",
+    "latitude": "1.4660048",
+    "longitude": "103.9011473"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603293",
+    "name": "Pejabat Daerah Tanah Johor Bahru",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603156",
+    "name": "Pejabat Pos Besar",
+    "latitude": "1.4555319",
+    "longitude": "103.7617171"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603980",
+    "name": "Pendas",
+    "latitude": "1.3845893",
+    "longitude": "103.6193067"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458422",
+    "name": "Perbadanan Islam",
+    "latitude": "1.4953477",
+    "longitude": "103.7601202"
+  },
+  {
+    "stop_id": "moovit:johorbahru:35610576",
+    "name": "Perbadanan Perpustakaan Awam Johor",
+    "latitude": "1.4672790",
+    "longitude": "103.7513477"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603552",
+    "name": "Perling Apartment",
+    "latitude": "1.4821963",
+    "longitude": "103.6852400"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603333",
+    "name": "Permas Jaya Bus Terminal",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603217",
+    "name": "Persiaran Medini 01 (0005505)",
+    "latitude": "1.4250209",
+    "longitude": "103.6370934"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865475728",
+    "name": "Persisiran Perling 1",
+    "latitude": "1.4947096",
+    "longitude": "103.6840610"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603631",
+    "name": "Pertama Springrolls Manufacture",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603757",
+    "name": "Petron Kota Tinggi",
+    "latitude": "1.7426240",
+    "longitude": "103.9190764"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603926",
+    "name": "Petron Pasir Gudang East",
+    "latitude": "1.5031815",
+    "longitude": "103.8533735"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603227",
+    "name": "Petron Tuta",
+    "latitude": "1.5281170",
+    "longitude": "103.6709911"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865392477",
+    "name": "Petronas Selesa Jaya",
+    "latitude": "1.4861381",
+    "longitude": "103.6385147"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603259",
+    "name": "Petronas Selesa Jaya",
+    "latitude": "1.4861381",
+    "longitude": "103.6385147"
+  },
+  {
+    "stop_id": "moovit:johorbahru:849422384",
+    "name": "Plaza Angsana",
+    "latitude": "1.4957667",
+    "longitude": "103.7035624"
+  },
+  {
+    "stop_id": "moovit:johorbahru:868218818",
+    "name": "Plaza Angsana",
+    "latitude": "1.4957667",
+    "longitude": "103.7035624"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603148",
+    "name": "Plaza Pelangi",
+    "latitude": "1.4801581",
+    "longitude": "103.7651541"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603502",
+    "name": "Poliklinik Penawar Taman Istimewa",
+    "latitude": "1.5297078",
+    "longitude": "103.7681759"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603619",
+    "name": "Pontian Terminal",
+    "latitude": "1.4793330",
+    "longitude": "103.3882441"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603972",
+    "name": "Port Of Tg Pelepas",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:862834953",
+    "name": "Pos Malaysia Gelang Patah",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458406",
+    "name": "Ppr Megah Ria",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603163",
+    "name": "Pusat Islam Negeri Johor",
+    "latitude": "1.4572226",
+    "longitude": "103.7494983"
+  },
+  {
+    "stop_id": "moovit:johorbahru:868558735",
+    "name": "Pusat Khidmat Pelanggan",
+    "latitude": "1.4667922",
+    "longitude": "103.7524071"
+  },
+  {
+    "stop_id": "moovit:johorbahru:868558736",
+    "name": "Pusat Khidmat Pelanggan",
+    "latitude": "1.4667922",
+    "longitude": "103.7524071"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603184",
+    "name": "Puteri Harbour Ferry Terminal (0008130)",
+    "latitude": "1.4141664",
+    "longitude": "103.6601955"
+  },
+  {
+    "stop_id": "moovit:johorbahru:868683850",
+    "name": "R&F Mall",
+    "latitude": "1.4595603",
+    "longitude": "103.7699112"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877376745",
+    "name": "Ranhill Saj Sdn Bhd",
+    "latitude": "1.4970748",
+    "longitude": "103.7455193"
+  },
+  {
+    "stop_id": "moovit:johorbahru:829830032",
+    "name": "Regency Specialist Hospital",
+    "latitude": "1.4969837",
+    "longitude": "103.8717681"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603934",
+    "name": "Restoran Pekin Johor Jaya",
+    "latitude": "1.5238703",
+    "longitude": "103.8070618"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603500",
+    "name": "Restoran Pokok Ceri",
+    "latitude": "1.5327841",
+    "longitude": "103.7636738"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603338",
+    "name": "Sek Keb Taman Permas Jaya 3",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603441",
+    "name": "Sek Keb Taman Universiti 1",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603446",
+    "name": "Sek Keb Taman Universiti 3",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603289",
+    "name": "Sek Keb Taman Universiti 4 (0004365)",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603976",
+    "name": "Sek Keb Tanjung Adang",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603979",
+    "name": "Sek Keb Tanjung Kupang",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603970",
+    "name": "Sek Keb Tiram Duku",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603629",
+    "name": "Sek Men Keb Tan Sri Osman",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877100298",
+    "name": "Sekolah Agama Dato Onn",
+    "latitude": "1.4978438",
+    "longitude": "103.7479942"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877099770",
+    "name": "Sekolah Agama Dato Onn",
+    "latitude": "1.4978438",
+    "longitude": "103.7479942"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603702",
+    "name": "Sekolah Agama Tuta",
+    "latitude": "1.5077276",
+    "longitude": "103.6520023"
+  },
+  {
+    "stop_id": "moovit:johorbahru:868558734",
+    "name": "Sekolah Kebangsaan Ij Convent",
+    "latitude": "1.4645693",
+    "longitude": "103.7543591"
+  },
+  {
+    "stop_id": "moovit:johorbahru:868558740",
+    "name": "Sekolah Kebangsaan Ij Convent",
+    "latitude": "1.4645693",
+    "longitude": "103.7543591"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603640",
+    "name": "Sekolah Kebangsaan Pengkalan Raja",
+    "latitude": "1.5178656",
+    "longitude": "103.4879986"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603325",
+    "name": "Selera Kampung Melayu",
+    "latitude": "1.4517284",
+    "longitude": "103.5850306"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603136",
+    "name": "Shell Bakawali",
+    "latitude": "1.5434996",
+    "longitude": "103.7918437"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603342",
+    "name": "Shell Jalan Pasir Pelangi",
+    "latitude": "1.4906102",
+    "longitude": "103.7859448"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603341",
+    "name": "Shell Jambatan Permas",
+    "latitude": "1.4923290",
+    "longitude": "103.8048705"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603503",
+    "name": "Shell Pandan",
+    "latitude": "1.5269028",
+    "longitude": "103.7754741"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603781",
+    "name": "Shell Perindu Taman Gembira",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:865475724",
+    "name": "Shell Taman Perling",
+    "latitude": "1.4790766",
+    "longitude": "103.6825168"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603381",
+    "name": "Shophouse @ Jln Laksamana",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603445",
+    "name": "Shophouse Jln Penyiaran 2",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458411",
+    "name": "Simpang Bayan 3/1",
+    "latitude": "1.4980214",
+    "longitude": "103.8538228"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603551",
+    "name": "Simpang Jalan Belibis",
+    "latitude": "1.4874303",
+    "longitude": "103.6866461"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877789149",
+    "name": "Simpang Jalan Firma 3/1",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:865392469",
+    "name": "Simpang Jalan Tenang 1",
+    "latitude": "1.5047514",
+    "longitude": "103.6504436"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458407",
+    "name": "SJK (C) Chee Tong",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603625",
+    "name": "SJK (C) Cheow Min",
+    "latitude": "1.4847411",
+    "longitude": "103.4162370"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458421",
+    "name": "SJK (C) Foon Yew 1",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877102300",
+    "name": "SJK (C) Foon Yew 3",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:865475729",
+    "name": "SJK (C) Pei Hwa / Masjid Taman Perling",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603703",
+    "name": "SJK (T) Taman Tun Aminah",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:829830031",
+    "name": "SJK C Nam Heng",
+    "latitude": "1.5041053",
+    "longitude": "103.8796571"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603196",
+    "name": "SK Kampung Pasir / Opp Giant Tampoi",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543609",
+    "name": "SK Kangkar Pulai 2",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:849427116",
+    "name": "SK Pengkalan Rinting",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:829830030",
+    "name": "SK Seri Alam 2",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458412",
+    "name": "SK Sri Kota Puteri",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604359",
+    "name": "SK Taman Cendana",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603554",
+    "name": "SK Taman Perling",
+    "latitude": "1.4939981",
+    "longitude": "103.6839525"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604037",
+    "name": "SK Taman Rinting 3",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603378",
+    "name": "Skudai Parade",
+    "latitude": "1.5414869",
+    "longitude": "103.6601866"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603907",
+    "name": "SMK Dato Penggawa Timur",
+    "latitude": "1.4930674",
+    "longitude": "103.8780837"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604023",
+    "name": "Sri Intan Apartment",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:877102210",
+    "name": "Stadium Larkin",
+    "latitude": "1.4964409",
+    "longitude": "103.7507681"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877657757",
+    "name": "Stadium Sultan Ibrahim",
+    "latitude": "1.4816407",
+    "longitude": "103.6200456"
+  },
+  {
+    "stop_id": "moovit:johorbahru:868683849",
+    "name": "Stulang Walk",
+    "latitude": "1.4732204",
+    "longitude": "103.7800239"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603501",
+    "name": "Surau Hajjah Fatimah",
+    "latitude": "1.5311268",
+    "longitude": "103.7660811"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603490",
+    "name": "Tadika Mutiara Taman Daya",
+    "latitude": "1.5579831",
+    "longitude": "103.7583287"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877102213",
+    "name": "Taman Dato' Onn",
+    "latitude": "1.4877309",
+    "longitude": "103.7515869"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877102212",
+    "name": "Taman Dato' Onn",
+    "latitude": "1.4877309",
+    "longitude": "103.7515869"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603495",
+    "name": "Taman Delima",
+    "latitude": "1.5351757",
+    "longitude": "103.7636940"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603295",
+    "name": "Taman Iskandar",
+    "latitude": "1.4895320",
+    "longitude": "103.7901413"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603379",
+    "name": "Taman Johor",
+    "latitude": "1.5139832",
+    "longitude": "103.6950527"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458402",
+    "name": "Taman Komuniti Balau",
+    "latitude": "1.4848674",
+    "longitude": "103.8670047"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603918",
+    "name": "Taman Kota Masai",
+    "latitude": "1.4813965",
+    "longitude": "103.9537803"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603964",
+    "name": "Taman Leisure",
+    "latitude": "3.3359197",
+    "longitude": "101.2720530"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865392475",
+    "name": "Taman Nusa Jaya Mas 2",
+    "latitude": "1.4910273",
+    "longitude": "103.6418638"
+  },
+  {
+    "stop_id": "moovit:johorbahru:865392474",
+    "name": "Taman Nusajaya Mas 1",
+    "latitude": "1.4932996",
+    "longitude": "103.6414897"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877657753",
+    "name": "Taman Permainan Taman Sri Orkid",
+    "latitude": "1.5108393",
+    "longitude": "103.6397356"
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543608",
+    "name": "Taman Pulai Indah",
+    "latitude": "1.5396816",
+    "longitude": "103.5805419"
+  },
+  {
+    "stop_id": "moovit:johorbahru:860608197",
+    "name": "Taman Pulai Mutiara",
+    "latitude": "1.5274809",
+    "longitude": "103.5873529"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603929",
+    "name": "Taman Ria Plentong",
+    "latitude": "1.5203619",
+    "longitude": "103.8246284"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603372",
+    "name": "Taman Saleng Jaya",
+    "latitude": "1.6276854",
+    "longitude": "103.6354324"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603935",
+    "name": "Taman Saujana",
+    "latitude": "1.6757809",
+    "longitude": "103.8521156"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603437",
+    "name": "Taman Senai Utama",
+    "latitude": "1.6108631",
+    "longitude": "103.6426662"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603511",
+    "name": "Taman Sentosa",
+    "latitude": "1.4935206",
+    "longitude": "103.7752891"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877789138",
+    "name": "Taman Seri Austin",
+    "latitude": "1.5791595",
+    "longitude": "103.7492428"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603779",
+    "name": "Taman Sri Amar",
+    "latitude": "1.5196688",
+    "longitude": "103.7619108"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603627",
+    "name": "Taman Sri Maju",
+    "latitude": "1.4915497",
+    "longitude": "103.4207029"
+  },
+  {
+    "stop_id": "moovit:johorbahru:37543613",
+    "name": "Taman Sri Pulai Perdana 2",
+    "latitude": "1.5628065",
+    "longitude": "103.6162593"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603765",
+    "name": "Taman Sri Saujana 2",
+    "latitude": "1.6633474",
+    "longitude": "103.8526708"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603172",
+    "name": "Taman Suria Muafakat",
+    "latitude": "1.4896205",
+    "longitude": "103.7263778"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603657",
+    "name": "Taman Utama",
+    "latitude": "1.5167256",
+    "longitude": "103.6689483"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603558",
+    "name": "Tampoi Indah",
+    "latitude": "1.5103506",
+    "longitude": "103.6830923"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603633",
+    "name": "Tenaga Nastional Substation",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603308",
+    "name": "Terminal Gelang Patah (0000302)",
+    "latitude": "1.4462819",
+    "longitude": "103.5895431"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603364",
+    "name": "Terminal Kulai (0000293)",
+    "latitude": "1.6625445",
+    "longitude": "103.5987608"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603269",
+    "name": "Terminal Taman U (0004199)",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603320",
+    "name": "The Mall, Mid Valley Southkey",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603137",
+    "name": "The Store Pandan",
+    "latitude": "1.5314161",
+    "longitude": "103.7819568"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34604020",
+    "name": "Today's Market Bdr Sri Alam",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603345",
+    "name": "Tune Hotel",
+    "latitude": "1.4839901",
+    "longitude": "103.7190070"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603128",
+    "name": "Ulu Tiram Terminal",
+    "latitude": "1.5978952",
+    "longitude": "103.8225261"
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603655",
+    "name": "Umno Cawangan Parit Pasir Bahagian Tanjong Pial",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "stop_id": "moovit:johorbahru:34603499",
+    "name": "Universal Cable",
+    "latitude": "1.4996571",
+    "longitude": "103.8299309"
+  },
+  {
+    "stop_id": "moovit:johorbahru:877458420",
+    "name": "Wisma Daiman",
+    "latitude": "1.4947005",
+    "longitude": "103.7667761"
+  },
+  {
+    "stop_id": "moovit:johorbahru:849427113",
+    "name": "Wisma Peladang",
+    "latitude": "1.4559582",
+    "longitude": "103.7654480"
+  },
+  {
+    "stop_id": "moovit:johorbahru:868558733",
+    "name": "Wisma Persekutuan",
+    "latitude": "1.4600331",
+    "longitude": "103.7588376"
+  },
+  {
+    "stop_id": "moovit:johorbahru:868558739",
+    "name": "Wisma Persekutuan",
+    "latitude": "1.4600331",
+    "longitude": "103.7588376"
+  }
+]

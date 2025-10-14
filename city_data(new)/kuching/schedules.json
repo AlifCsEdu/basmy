@@ -1,0 +1,1188 @@
+[
+  {
+    "route_code": "Q01",
+    "title": "SAUJANA PARKING - TAMAN MALIHAH",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL TAMAN MALIHAH",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6518",
+            "times": [
+              "05:30",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL TAMAN MALIHAH",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6518",
+            "times": [
+              "05:30",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "Q02",
+    "title": "SAUJANA PARKING - SMK MATANG JAYA",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "05:30",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "05:30",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "Q03",
+    "title": "SAUJANA PARKING - KING CENTRE",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "05:00",
+              "06:00",
+              "06:30",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:30",
+              "18:00",
+              "19:00",
+              "20:00",
+              "21:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "05:00",
+              "06:00",
+              "06:30",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:30",
+              "18:00",
+              "19:00",
+              "20:00",
+              "21:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "Q04",
+    "title": "OPEN AIR MARKET - BAKO",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - OPEN AIR MARKET",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6973",
+            "times": [
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL BAKO",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6613",
+            "times": [
+              "05:30",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - OPEN AIR MARKET",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6973",
+            "times": [
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL BAKO",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6613",
+            "times": [
+              "05:30",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "Q05",
+    "title": "SAUJANA PARKING - SMKA MATANG 2",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "06:00",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": "Inbound - HENTIAN SMKA MATANG",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6645",
+            "times": [
+              "05:30",
+              "06:00",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "06:00",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": "Inbound - HENTIAN SMKA MATANG",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6645",
+            "times": [
+              "05:30",
+              "06:00",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "Q06",
+    "title": "SAUJANA PARKING - KAMPUNG BENUK HOMESTAY",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": "Inbound - KAMPUNG BENUK",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6661",
+            "times": [
+              "05:30",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": "Inbound - KAMPUNG BENUK",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6661",
+            "times": [
+              "05:30",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "Q07",
+    "title": "SAUJANA PARKING - SJK CHUNG HUA BATU KAWA",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": "Inbound - SJK CHUNG HUA BATU KAWA",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6931",
+            "times": [
+              "05:30",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          },
+          {
+            "label": "Inbound - SJK CHUNG HUA BATU KAWA",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6931",
+            "times": [
+              "05:30",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "Q08",
+    "title": "SAUJANA PARKING - TERMINAL BAS BAU",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "06:00",
+              "06:30",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:30",
+              "18:00",
+              "19:00",
+              "20:00",
+              "21:00",
+              "22:00"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL BAS BAU",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6729",
+            "times": [
+              "06:00",
+              "06:30",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:30",
+              "18:00",
+              "19:00",
+              "20:00",
+              "21:00",
+              "22:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SAUJANA PARKING",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6521",
+            "times": [
+              "06:00",
+              "06:30",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:30",
+              "18:00",
+              "19:00",
+              "20:00",
+              "21:00",
+              "22:00"
+            ]
+          },
+          {
+            "label": "Inbound - TERMINAL BAS BAU",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6729",
+            "times": [
+              "06:00",
+              "06:30",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:30",
+              "18:00",
+              "19:00",
+              "20:00",
+              "21:00",
+              "22:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "Q09",
+    "title": "OPEN AIR MARKET - MUARA TEBAS",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - OPEN AIR MARKET",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6973",
+            "times": [
+              "06:15",
+              "06:45",
+              "07:15",
+              "07:45",
+              "08:15",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:45",
+              "18:15",
+              "18:45",
+              "19:15",
+              "19:45"
+            ]
+          },
+          {
+            "label": "Inbound - KAMPUNG MUARA TEBAS",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6795",
+            "times": [
+              "05:30",
+              "06:00",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - OPEN AIR MARKET",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6973",
+            "times": [
+              "06:15",
+              "06:45",
+              "07:15",
+              "07:45",
+              "08:15",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:45",
+              "18:15",
+              "18:45",
+              "19:15",
+              "19:45"
+            ]
+          },
+          {
+            "label": "Inbound - KAMPUNG MUARA TEBAS",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:6795",
+            "times": [
+              "05:30",
+              "06:00",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "17:30",
+              "18:00",
+              "18:30",
+              "19:00",
+              "19:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "Q10",
+    "title": "OPEN AIR MARKET - TERMINAL BAS SERIAN",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - OPEN AIR MARKET",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6973",
+            "times": [
+              "05:00",
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00",
+              "20:00"
+            ]
+          },
+          {
+            "label": "Inbound - STESEN BAS SERIAN",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:7032",
+            "times": [
+              "05:00",
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - OPEN AIR MARKET",
+            "direction": "outbound",
+            "stop_id": "gtfs:kuching:6973",
+            "times": [
+              "05:00",
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00",
+              "20:00"
+            ]
+          },
+          {
+            "label": "Inbound - STESEN BAS SERIAN",
+            "direction": "inbound",
+            "stop_id": "gtfs:kuching:7032",
+            "times": [
+              "05:00",
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  }
+]

@@ -1,0 +1,232 @@
+[
+  {
+    "route_code": "K10",
+    "title": "SHAHAB PERDANA - KUALA KEDAH",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SHAHAB PERDANA",
+            "direction": "outbound",
+            "stop_id": "7101",
+            "times": [
+              "06:30",
+              "07:30",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:30",
+              "18:30",
+              "19:30",
+              "20:30",
+              "21:30"
+            ]
+          },
+          {
+            "label": "Inbound - TAMAN SERI PUTRA",
+            "direction": "inbound",
+            "stop_id": "7100",
+            "times": [
+              "06:30",
+              "07:30",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:30",
+              "18:30",
+              "19:30",
+              "20:30",
+              "21:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SHAHAB PERDANA",
+            "direction": "outbound",
+            "stop_id": "7101",
+            "times": [
+              "06:30",
+              "07:30",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:30",
+              "18:30",
+              "19:30",
+              "20:30",
+              "21:30"
+            ]
+          },
+          {
+            "label": "Inbound - TAMAN SERI PUTRA",
+            "direction": "inbound",
+            "stop_id": "7100",
+            "times": [
+              "06:30",
+              "07:30",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:30",
+              "18:30",
+              "19:30",
+              "20:30",
+              "21:30"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  },
+  {
+    "route_code": "K30",
+    "title": "SHAHAB PERDANA - KUALA NERANG",
+    "variants": [
+      {
+        "variant_id": "WEEKDAY",
+        "service_id": "WEEKDAY",
+        "day_type": "weekday",
+        "day_line": "Mon Tue Wed Thu Fri",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SHAHAB PERDANA",
+            "direction": "outbound",
+            "stop_id": "7101",
+            "times": [
+              "06:15",
+              "07:45",
+              "08:45",
+              "09:45",
+              "10:45",
+              "11:45",
+              "12:45",
+              "13:45",
+              "14:45",
+              "15:45",
+              "16:45",
+              "17:45",
+              "18:45",
+              "20:00",
+              "21:00"
+            ]
+          },
+          {
+            "label": "Inbound - STESEN BAS KUALA NERANG",
+            "direction": "inbound",
+            "stop_id": "7103",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00",
+              "20:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      },
+      {
+        "variant_id": "WEEKEND",
+        "service_id": "WEEKEND",
+        "day_type": "weekend",
+        "day_line": "Sat Sun",
+        "columns": [
+          {
+            "label": "Outbound - TERMINAL SHAHAB PERDANA",
+            "direction": "outbound",
+            "stop_id": "7101",
+            "times": [
+              "06:15",
+              "07:45",
+              "08:45",
+              "09:45",
+              "10:45",
+              "11:45",
+              "12:45",
+              "13:45",
+              "14:45",
+              "15:45",
+              "16:45",
+              "17:45",
+              "18:45",
+              "20:00",
+              "21:00"
+            ]
+          },
+          {
+            "label": "Inbound - STESEN BAS KUALA NERANG",
+            "direction": "inbound",
+            "stop_id": "7103",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00",
+              "20:00"
+            ]
+          }
+        ],
+        "source": "gtfs"
+      }
+    ],
+    "source": "gtfs"
+  }
+]
