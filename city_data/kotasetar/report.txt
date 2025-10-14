@@ -1,0 +1,36 @@
+======================================================================
+KotaSetar Bus Data Extraction Report
+======================================================================
+
+Total Routes: 7
+Total Stops: 125
+Total Route-Stop Associations: 430
+
+----------------------------------------------------------------------
+Routes:
+----------------------------------------------------------------------
+
+K10    K10 SHAHAB PERDANA - KUALA KEDAH
+       90 stops (45 outbound, 45 inbound)
+
+K20    K20 SHAHAB PERDANA - JITRA
+       78 stops (39 outbound, 39 inbound)
+
+K30    K30 SHAHAB PERDANA - KUALA NERANG
+       64 stops (32 outbound, 32 inbound)
+
+K40    K40 SHAHAB PERDANA - PENDANG VIA SIMPANG EMPAT
+       54 stops (27 outbound, 27 inbound)
+
+K41    K41 SHAHAB PERDANA - PENDANG VIA KOTA SARANG SEMUT
+       50 stops (25 outbound, 25 inbound)
+
+K50    K50 SHAHAB PERDANA - SUNGAI PETANI
+       50 stops (25 outbound, 25 inbound)
+
+K100(O) K100 ALOR SETAR FEEDER(O)
+       44 stops (0 outbound, 44 inbound)
+
+======================================================================
+Extraction completed successfully!
+======================================================================

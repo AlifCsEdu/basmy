@@ -1,0 +1,129 @@
+{
+  "site": {
+    "name": "Bas.my",
+    "tagline": "Transit Pintar",
+    "description": "Mobiliti bandar berinspirasikan aplikasi transit global, dibina khusus untuk Kelantan"
+  },
+  "nav": {
+    "home": "Laman Utama",
+    "planner": "Perancang",
+    "cities": "Bandar",
+    "stops": "Hentian",
+    "routes": "Laluan",
+    "about": "Tentang"
+  },
+  "hero": {
+    "title": "Mobiliti bandar berinspirasikan aplikasi transit global, dibina khusus untuk Kelantan",
+    "subtitle": "Lihat cadangan perjalanan, masa ketibaan, dan sambungan antara bandar dengan antara muka yang direka seperti Moovit, Rapid Pulse, dan Google Transit. Satu platform untuk semua data pengangkutan awam tempatan.",
+    "cta": {
+      "plan": "Rancang perjalanan sekarang",
+      "cities": "Lihat liputan bandar",
+      "demo": "Demo interaktif"
+    },
+    "stats": {
+      "cities": {
+        "label": "Bandar dalam liputan",
+        "value": "5+",
+        "detail": "Kota Bharu hingga Kota Bharu Selatan"
+      },
+      "stops": {
+        "label": "Hentian bas berdaftar",
+        "value": "350+",
+        "detail": "Sentiasa dikemas kini oleh pihak PBT"
+      },
+      "routes": {
+        "label": "Laluan aktif dipantau",
+        "value": "120+",
+        "detail": "Data masa nyata dan jadual rasmi"
+      }
+    }
+  },
+  "planner": {
+    "title": "Rancang perjalanan bas anda",
+    "subtitle": "Pilih bandar, hentian asal, dan destinasi untuk melihat laluan terus atau pertukaran beserta anggaran masa perjalanan.",
+    "quickPlanner": "Perancang Pantas",
+    "step1": "1. Pilih Bandar",
+    "step2": "2. Hentian Asal",
+    "step3": "3. Hentian Destinasi",
+    "city": "Bandar",
+    "originStop": "Hentian Asal",
+    "destinationStop": "Hentian Destinasi",
+    "noStops": "Tiada hentian",
+    "searchRoutes": "Cari Laluan",
+    "planning": "Merancang...",
+    "fullPlanner": "Perancang Penuh",
+    "routeMap": "Peta Laluan",
+    "preview": "Pratonton",
+    "suggestedRoutes": "Cadangan Laluan",
+    "directRoutes": "Laluan Terus",
+    "transferRoutes": "Laluan Pertukaran",
+    "transferAt": "Tukar di",
+    "noRoutesFound": "Tiada laluan ditemui untuk kombinasi ini",
+    "min": "min",
+    "hourShort": "j",
+    "stopSingular": "hentian",
+    "stopPlural": "hentian",
+    "segmentSingular": "segmen",
+    "segmentPlural": "segmen",
+    "intermediateStopSingular": "hentian antara",
+    "intermediateStopPlural": "hentian antara",
+    "mapSetOrigin": "Tetapkan sebagai asal",
+    "mapSetDestination": "Tetapkan sebagai destinasi",
+    "mapViewStop": "Lihat halaman hentian",
+    "mapRoutesServingHere": "Laluan yang melayani hentian ini",
+    "mapNoRoutesAtStop": "Tiada laluan direkodkan untuk hentian ini.",
+    "mapCopyStopCode": "Salin kod hentian",
+    "mapCopied": "Disalin!",
+    "options": "pilihan",
+    "error": {
+      "selectAll": "Sila pilih bandar dan hentian asal/destinasi.",
+      "mustDiffer": "Hentian asal dan destinasi mesti berbeza."
+    }
+  },
+  "cities": {
+    "title": "Bandar",
+    "viewAll": "Lihat semua bandar",
+    "activeRoutes": "Laluan Aktif",
+    "routesFound": "laluan bas ditemui untuk bandar ini",
+    "topStops": "Hentian Utama",
+    "popularStops": "Hentian popular dan pertukaran utama untuk",
+    "viewAllStops": "Lihat semua hentian bandar",
+    "noRoutes": "Tiada laluan aktif direkodkan buat masa ini",
+    "noStops": "Tiada hentian aktif ditemui"
+  },
+  "routes": {
+    "title": "Laluan",
+    "viewAll": "Lihat semua laluan",
+    "routeList": "Senarai Laluan",
+    "search": "Cari kod laluan atau nama",
+    "sort": {
+      "label": "Susun",
+      "code": "Kod",
+      "name": "Nama",
+      "inbound": "Hentian masuk",
+      "outbound": "Hentian keluar"
+    },
+    "filter": "Tapis",
+    "directions": "Arah",
+    "schedules": "Jadual Waktu",
+    "noSchedules": "Data jadual akan ditambah kemudian. Sementara itu gunakan perancang.",
+    "noSchedulesRecorded": "Tiada jadual aktif direkodkan"
+  },
+  "stops": {
+    "title": "Hentian",
+    "servingRoutes": "Laluan yang Melayani",
+    "nearbyStops": "Hentian Berdekatan",
+    "departures": "Waktu Berlepas",
+    "noDepartures": "Tiada data waktu berlepas pada masa ini",
+    "notFound": "Hentian tidak dijumpai"
+  },
+  "common": {
+    "loading": "Memuatkan...",
+    "backTo": "Kembali ke",
+    "viewDetails": "Lihat butiran",
+    "inbound": "masuk",
+    "outbound": "keluar",
+    "stops": "hentian",
+    "stop": "hentian"
+  }
+}

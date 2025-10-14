@@ -1,0 +1,127 @@
+{
+  "site": {
+    "name": "Bas.my",
+    "tagline": "Smart Transit",
+    "description": "Urban mobility inspired by global transit apps, built specifically for Kelantan"
+  },
+  "nav": {
+    "home": "Home",
+    "planner": "Planner",
+    "cities": "Cities",
+    "stops": "Stops",
+    "routes": "Routes",
+    "about": "About"
+  },
+  "hero": {
+    "title": "Urban mobility inspired by global transit apps, built specifically for Kelantan",
+    "subtitle": "View journey suggestions, arrival times, and inter-city connections with an interface designed like Moovit, Rapid Pulse, and Google Transit. One platform for all local public transport data.",
+    "cta": {
+      "plan": "Plan journey now",
+      "cities": "View city coverage",
+      "demo": "Interactive demo"
+    },
+    "stats": {
+      "cities": {
+        "label": "Cities covered",
+        "value": "5+",
+        "detail": "Kota Bharu to Southern Kota Bharu"
+      },
+      "stops": {
+        "label": "Registered bus stops",
+        "value": "350+",
+        "detail": "Always updated by local authorities"
+      },
+      "routes": {
+        "label": "Active routes monitored",
+        "value": "120+",
+        "detail": "Real-time data and official schedules"
+      }
+    }
+  },
+  "planner": {
+    "title": "Plan your bus journey",
+    "subtitle": "Select city, origin stop and destination to view direct routes or transfers with estimated travel time.",
+    "quickPlanner": "Quick Planner",
+    "step1": "1. Select City",
+    "step2": "2. Origin Stop",
+    "step3": "3. Destination Stop",
+    "city": "City",
+    "originStop": "Origin Stop",
+    "destinationStop": "Destination Stop",
+    "noStops": "No stops",
+    "searchRoutes": "Search Routes",
+    "planning": "Planning...",
+    "fullPlanner": "Full Planner",
+    "routeMap": "Route Map",
+    "preview": "Preview",
+    "directRoutes": "Direct Routes",
+    "transferRoutes": "Routes with Transfers",
+    "transferAt": "Transfer at",
+    "noRoutesFound": "No routes found for this combination",
+    "min": "min",
+    "mapSetOrigin": "Set as origin",
+    "mapSetDestination": "Set as destination",
+    "mapViewStop": "View stop page",
+    "mapRoutesServingHere": "Routes serving this stop",
+    "mapNoRoutesAtStop": "No routes recorded for this stop yet.",
+    "mapCopyStopCode": "Copy stop code",
+    "mapCopied": "Copied!",
+    "options": "options",
+    "stopSingular": "stop",
+    "stopPlural": "stops",
+    "segmentSingular": "segment",
+    "segmentPlural": "segments",
+    "intermediateStopSingular": "intermediate stop",
+    "intermediateStopPlural": "intermediate stops",
+    "error": {
+      "selectAll": "Please select city and origin/destination stops.",
+      "mustDiffer": "Origin and destination stops must differ."
+    }
+  },
+  "cities": {
+    "title": "Cities",
+    "viewAll": "View all cities",
+    "activeRoutes": "Active Routes",
+    "routesFound": "bus routes found for this city",
+    "topStops": "Top Stops",
+    "popularStops": "Popular stops and major interchanges for",
+    "viewAllStops": "View all city stops",
+    "noRoutes": "No active routes recorded at this time",
+    "noStops": "No active stops found"
+  },
+  "routes": {
+    "title": "Routes",
+    "viewAll": "View all routes",
+    "routeList": "Route List",
+    "search": "Search route code or name",
+    "sort": {
+      "label": "Sort",
+      "code": "Code",
+      "name": "Name",
+      "inbound": "Inbound stops",
+      "outbound": "Outbound stops"
+    },
+    "filter": "Filter",
+    "directions": "Directions",
+    "schedules": "Schedules",
+    "noSchedules": "Schedule data will be added later. Use the planner in the meantime.",
+    "noSchedulesRecorded": "No active schedules recorded"
+  },
+  "stops": {
+    "title": "Stops",
+    "servingRoutes": "Serving Routes",
+    "nearbyStops": "Nearby Stops",
+    "departures": "Departures",
+    "noDepartures": "No departure data available at this time",
+    "notFound": "Stop not found"
+  },
+  "common": {
+    "loading": "Loading...",
+    "backTo": "Back to",
+    "viewDetails": "View details",
+    "inbound": "inbound",
+    "outbound": "outbound",
+    "stops": "stops",
+    "stop": "stop"
+  }
+}

@@ -1,0 +1,42 @@
+======================================================================
+Kuching Bus Data Extraction Report
+======================================================================
+
+Total Routes: 9
+Total Stops: 155
+Total Route-Stop Associations: 267
+
+----------------------------------------------------------------------
+Routes:
+----------------------------------------------------------------------
+
+Q01    Q01 SAUJANA PARKING - TAMAN MALIHAH
+       22 stops (10 outbound, 12 inbound)
+
+Q03    Q03 SAUJANA PARKING - KING CENTRE
+       41 stops (0 outbound, 41 inbound)
+
+Q10    Q10 OPEN AIR MARKET - TERMINAL BAS SERIAN
+       35 stops (18 outbound, 17 inbound)
+
+Q04    Q04 OPEN AIR MARKET - BAKO
+       28 stops (14 outbound, 14 inbound)
+
+Q05    Q05 SAUJANA PARKING - SMKA MATANG 2
+       19 stops (7 outbound, 12 inbound)
+
+Q06    Q06 SAUJANA PARKING - KAMPUNG BENUK HOMESTAY
+       29 stops (16 outbound, 13 inbound)
+
+Q07    Q07 SAUJANA PARKING - SJK CHUNG HUA BATU KAWA
+       32 stops (17 outbound, 15 inbound)
+
+Q08    Q08 SAUJANA PARKING - TERMINAL BAS BAU
+       30 stops (16 outbound, 14 inbound)
+
+Q09    Q09 OPEN AIR MARKET - MUARA TEBAS
+       31 stops (17 outbound, 14 inbound)
+
+======================================================================
+Extraction completed successfully!
+======================================================================

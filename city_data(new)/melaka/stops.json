@@ -1,0 +1,1234 @@
+[
+  {
+    "stop_id": "82000001",
+    "name": "Basmy Melaka",
+    "latitude": 2.2301451,
+    "longitude": 102.2453068,
+    "routes": [
+      "M100",
+      "M101",
+      "M10A",
+      "M10B",
+      "M11",
+      "M12",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M17",
+      "M20",
+      "M20X",
+      "M21",
+      "M21X",
+      "M23X",
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000002",
+    "name": "Dari Melaka Sentral",
+    "latitude": 2.2227595,
+    "longitude": 102.2498652,
+    "routes": [
+      "M100",
+      "M101"
+    ]
+  },
+  {
+    "stop_id": "82000003",
+    "name": "Kampung Bakar Batu Hospital Melaka",
+    "latitude": 2.2187528,
+    "longitude": 102.2616417,
+    "routes": [
+      "M100",
+      "M101"
+    ]
+  },
+  {
+    "stop_id": "82000004",
+    "name": "Lorong Hai Salleh",
+    "latitude": 2.1950034,
+    "longitude": 102.248439,
+    "routes": [
+      "M100",
+      "M101"
+    ]
+  },
+  {
+    "stop_id": "82000005",
+    "name": "Melaka Feeder",
+    "latitude": 2.2301451,
+    "longitude": 102.2453068,
+    "routes": [
+      "M100",
+      "M101"
+    ]
+  },
+  {
+    "stop_id": "82000006",
+    "name": "Taman Pasir Puteh",
+    "latitude": 2.2071192,
+    "longitude": 102.2306733,
+    "routes": [
+      "M100",
+      "M101"
+    ]
+  },
+  {
+    "stop_id": "82000007",
+    "name": "Terminal Melaka Sentral",
+    "latitude": 2.2227595,
+    "longitude": 102.2498652,
+    "routes": [
+      "M100",
+      "M101",
+      "M13",
+      "M14",
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000008",
+    "name": "AEON Ayer Keroh Melaka Sentral",
+    "latitude": 2.255986,
+    "longitude": 102.2915442,
+    "routes": [
+      "M10A",
+      "M10B"
+    ]
+  },
+  {
+    "stop_id": "82000009",
+    "name": "Balik ' Melara",
+    "latitude": 2.2301451,
+    "longitude": 102.2453068,
+    "routes": [
+      "M10A",
+      "M10B"
+    ]
+  },
+  {
+    "stop_id": "82000010",
+    "name": "Hospital Melaka MITC",
+    "latitude": 2.2187528,
+    "longitude": 102.2616417,
+    "routes": [
+      "M10A",
+      "M10B"
+    ]
+  },
+  {
+    "stop_id": "82000011",
+    "name": "Jumaat - Ahad",
+    "latitude": 2.2585655,
+    "longitude": 102.1527649,
+    "routes": [
+      "M10A"
+    ]
+  },
+  {
+    "stop_id": "82000012",
+    "name": "Kampung Batu Hampar D Kampung Batu Hampar Via Batu Berendam",
+    "latitude": 2.2518149,
+    "longitude": 102.2561237,
+    "routes": [
+      "M10A"
+    ]
+  },
+  {
+    "stop_id": "82000013",
+    "name": "Kampung Pengkalan Batu",
+    "latitude": 2.2335827,
+    "longitude": 102.2666994,
+    "routes": [
+      "M10A",
+      "M10B"
+    ]
+  },
+  {
+    "stop_id": "82000014",
+    "name": "Kompleks Mahkamah Melaka",
+    "latitude": 2.2357657,
+    "longitude": 102.285056,
+    "routes": [
+      "M10A",
+      "M10B"
+    ]
+  },
+  {
+    "stop_id": "82000015",
+    "name": "Kompleks Mahkamah Melaka D Kompleks Mahkamah Melaka Dari Terminal Mitc",
+    "latitude": 2.2886882,
+    "longitude": 102.2463133,
+    "routes": [
+      "M10A"
+    ]
+  },
+  {
+    "stop_id": "82000016",
+    "name": "Melaka Sentral",
+    "latitude": 2.2209804,
+    "longitude": 102.2500809,
+    "routes": [
+      "M10A",
+      "M10B",
+      "M11",
+      "M12",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M17",
+      "M20",
+      "M21",
+      "M22",
+      "M23",
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000017",
+    "name": "Mini Malaysia",
+    "latitude": 2.2822238,
+    "longitude": 102.3037012,
+    "routes": [
+      "M10A"
+    ]
+  },
+  {
+    "stop_id": "82000018",
+    "name": "Pantai Hospital Melaka Sentral UTEM",
+    "latitude": 2.2038397,
+    "longitude": 102.2531955,
+    "routes": [
+      "M10A"
+    ]
+  },
+  {
+    "stop_id": "82000019",
+    "name": "Regal Park",
+    "latitude": 2.249536,
+    "longitude": 102.2748704,
+    "routes": [
+      "M10A"
+    ]
+  },
+  {
+    "stop_id": "82000020",
+    "name": "Sirimmelaka Sirim Melaka Via Bukit Beruang",
+    "latitude": 2.2422599,
+    "longitude": 102.280195,
+    "routes": [
+      "M10A",
+      "M10B"
+    ]
+  },
+  {
+    "stop_id": "82000021",
+    "name": "Sjkc Bukit Beruang",
+    "latitude": 2.2330739,
+    "longitude": 102.2804058,
+    "routes": [
+      "M10A",
+      "M10B"
+    ]
+  },
+  {
+    "stop_id": "82000022",
+    "name": "Taman Faridah",
+    "latitude": 2.246449,
+    "longitude": 102.2765019,
+    "routes": [
+      "M10A",
+      "M10B"
+    ]
+  },
+  {
+    "stop_id": "82000023",
+    "name": "Taman Sentosa",
+    "latitude": 2.2324683,
+    "longitude": 102.2752542,
+    "routes": [
+      "M10A",
+      "M10B",
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000024",
+    "name": "Terminal Melaka Sentral () Terminal Melaka Sentral",
+    "latitude": 2.2227595,
+    "longitude": 102.2498652,
+    "routes": [
+      "M10A",
+      "M10B",
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000025",
+    "name": "Texas Instrument",
+    "latitude": 2.2330821,
+    "longitude": 102.2621902,
+    "routes": [
+      "M10A",
+      "M10B"
+    ]
+  },
+  {
+    "stop_id": "82000026",
+    "name": "kolej Manipal B International College Of Yayasan Melaka",
+    "latitude": 2.2284746,
+    "longitude": 102.2662284,
+    "routes": [
+      "M10A"
+    ]
+  },
+  {
+    "stop_id": "82000027",
+    "name": "AEON Bandaraya Melaka ) AEON Bandaraya Melaka",
+    "latitude": 2.2150542,
+    "longitude": 102.2460205,
+    "routes": [
+      "M11",
+      "M12",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000028",
+    "name": "Airport Batu Berendam",
+    "latitude": 2.2627866,
+    "longitude": 102.2535014,
+    "routes": [
+      "M11",
+      "M12"
+    ]
+  },
+  {
+    "stop_id": "82000029",
+    "name": "Dari Terminal Airport Batu",
+    "latitude": 2.3489732,
+    "longitude": 102.1099264,
+    "routes": [
+      "M11",
+      "M12"
+    ]
+  },
+  {
+    "stop_id": "82000030",
+    "name": "Kampung Bachang Barat",
+    "latitude": 2.3298641,
+    "longitude": 102.2493916,
+    "routes": [
+      "M11",
+      "M12"
+    ]
+  },
+  {
+    "stop_id": "82000031",
+    "name": "Lotus Melaka Angkasa Nuri",
+    "latitude": 2.2813722,
+    "longitude": 102.2162871,
+    "routes": [
+      "M11",
+      "M12"
+    ]
+  },
+  {
+    "stop_id": "82000032",
+    "name": "Medan Selera Tun Ali",
+    "latitude": 2.205141,
+    "longitude": 102.2484803,
+    "routes": [
+      "M11",
+      "M12",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000033",
+    "name": "Melaka Sentral Berendam",
+    "latitude": 2.2538665,
+    "longitude": 102.2545781,
+    "routes": [
+      "M11",
+      "M12"
+    ]
+  },
+  {
+    "stop_id": "82000034",
+    "name": "Plaza Hang Tuah",
+    "latitude": 2.2024508,
+    "longitude": 102.2479472,
+    "routes": [
+      "M11",
+      "M12",
+      "M15",
+      "M16"
+    ]
+  },
+  {
+    "stop_id": "82000035",
+    "name": "Taman Angkasa Puri",
+    "latitude": 2.2734401,
+    "longitude": 102.2473893,
+    "routes": [
+      "M11",
+      "M12"
+    ]
+  },
+  {
+    "stop_id": "82000036",
+    "name": "Taman Merdeka",
+    "latitude": 2.2671313,
+    "longitude": 102.2440907,
+    "routes": [
+      "M11",
+      "M12"
+    ]
+  },
+  {
+    "stop_id": "82000037",
+    "name": "Terminal Melaka Sentral O) Terminal Melaka Sentral",
+    "latitude": 2.2227595,
+    "longitude": 102.2498652,
+    "routes": [
+      "M11",
+      "M12"
+    ]
+  },
+  {
+    "stop_id": "82000038",
+    "name": "Kampung Lapang Bachang Dar Terminal Tanjung",
+    "latitude": 5.3792243,
+    "longitude": 103.1053787,
+    "routes": [
+      "M13",
+      "M14"
+    ]
+  },
+  {
+    "stop_id": "82000039",
+    "name": "Laluan Bas Terminal",
+    "latitude": 2.2140766,
+    "longitude": 102.2026658,
+    "routes": [
+      "M13",
+      "M14",
+      "M20",
+      "M21",
+      "M22",
+      "M23",
+      "M30",
+      "M31",
+      "M32",
+      "M33"
+    ]
+  },
+  {
+    "stop_id": "82000040",
+    "name": "Melaka Sentral Minyak Perdana",
+    "latitude": 2.2640452,
+    "longitude": 102.1972086,
+    "routes": [
+      "M13",
+      "M14"
+    ]
+  },
+  {
+    "stop_id": "82000041",
+    "name": "Perindustrian Malim Jaya",
+    "latitude": 2.2439209,
+    "longitude": 102.2328899,
+    "routes": [
+      "M13",
+      "M14"
+    ]
+  },
+  {
+    "stop_id": "82000042",
+    "name": "Taman Bertam Indah Or O) Means",
+    "latitude": 2.6931067,
+    "longitude": 101.7513716,
+    "routes": [
+      "M13",
+      "M14"
+    ]
+  },
+  {
+    "stop_id": "82000043",
+    "name": "Taman Bertam Malim",
+    "latitude": 2.2484806,
+    "longitude": 102.2233663,
+    "routes": [
+      "M13",
+      "M14"
+    ]
+  },
+  {
+    "stop_id": "82000044",
+    "name": "Taman Cheng Perdana",
+    "latitude": 2.2724681,
+    "longitude": 102.2113313,
+    "routes": [
+      "M13",
+      "M14"
+    ]
+  },
+  {
+    "stop_id": "82000045",
+    "name": "Tanjung Minyak",
+    "latitude": 2.2227609,
+    "longitude": 102.1619465,
+    "routes": [
+      "M13",
+      "M14"
+    ]
+  },
+  {
+    "stop_id": "82000046",
+    "name": "Balai Polis Batang Tiga",
+    "latitude": 2.2210992,
+    "longitude": 102.186645,
+    "routes": [
+      "M15",
+      "M16"
+    ]
+  },
+  {
+    "stop_id": "82000047",
+    "name": "By Sekolah Menengah Gajah Berang",
+    "latitude": 2.2066598,
+    "longitude": 102.2414491,
+    "routes": [
+      "M15",
+      "M16"
+    ]
+  },
+  {
+    "stop_id": "82000048",
+    "name": "Persatuan Low Melaka",
+    "latitude": 2.1920243,
+    "longitude": 102.2556132,
+    "routes": [
+      "M15",
+      "M16"
+    ]
+  },
+  {
+    "stop_id": "82000049",
+    "name": "Taman Melat Taman Melati",
+    "latitude": 2.2117712,
+    "longitude": 102.2129281,
+    "routes": [
+      "M15",
+      "M16"
+    ]
+  },
+  {
+    "stop_id": "82000050",
+    "name": "Y Melaka International School Melaka Sentral Luboh",
+    "latitude": 2.2022318,
+    "longitude": 102.2441806,
+    "routes": [
+      "M15",
+      "M16"
+    ]
+  },
+  {
+    "stop_id": "82000051",
+    "name": ") Plaza Hang Tuah",
+    "latitude": 2.2024508,
+    "longitude": 102.2479472,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000052",
+    "name": ". Lotus Melaka Tangga Batu",
+    "latitude": 2.2494841,
+    "longitude": 102.1554767,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000053",
+    "name": "6) Melaka International School",
+    "latitude": 2.2648862,
+    "longitude": 102.2511467,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000054",
+    "name": "JALAN Ong Kimwee .",
+    "latitude": 2.2051169,
+    "longitude": 102.2455229,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000055",
+    "name": "Kampung Hailam Pn",
+    "latitude": 2.217995,
+    "longitude": 102.1602231,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000056",
+    "name": "Lagenda Condo",
+    "latitude": 2.2150541,
+    "longitude": 102.2455301,
+    "routes": [
+      "M17",
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000057",
+    "name": "Lagunacondo Lagenda Condo",
+    "latitude": 2.4418804,
+    "longitude": 101.8588844,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000058",
+    "name": "Pergi M",
+    "latitude": 2.213351,
+    "longitude": 102.2300862,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000059",
+    "name": "Persatuan Low Melaka Dar Terminal Tangga",
+    "latitude": 2.1953339,
+    "longitude": 102.2467247,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000060",
+    "name": "SJK(T) Melaka (kubu) Melaka Sentral Batu",
+    "latitude": 2.2227595,
+    "longitude": 102.2498652,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000061",
+    "name": "Sekolah Tengkera1&2 Ey Sekolah Tengkera Bas Amis",
+    "latitude": 2.2051393,
+    "longitude": 102.2281463,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000062",
+    "name": "Suk (c) Yok Bin",
+    "latitude": 2.1927783,
+    "longitude": 102.2504388,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000063",
+    "name": "Taman Melati",
+    "latitude": 2.2117712,
+    "longitude": 102.2129281,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000064",
+    "name": "Taman Panjang Impian",
+    "latitude": 2.2930431,
+    "longitude": 102.1774719,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000065",
+    "name": "Taman Pantai Puter Taman Pantai Puteri",
+    "latitude": 2.2275678,
+    "longitude": 102.1507057,
+    "routes": [
+      "M17"
+    ]
+  },
+  {
+    "stop_id": "82000066",
+    "name": "AEON Ayer Keroh",
+    "latitude": 2.2341339,
+    "longitude": 102.2825536,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000067",
+    "name": "Ayer Keroh Heights Melaka Sentral Bas Tampin",
+    "latitude": 2.2330739,
+    "longitude": 102.2804058,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000068",
+    "name": "Galeri Lebah Melaka",
+    "latitude": 2.2839579,
+    "longitude": 102.207251,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000069",
+    "name": "Hospital Melaka Alor Gajah",
+    "latitude": 2.3969616,
+    "longitude": 102.2006516,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000070",
+    "name": "International College Of Yayasan Melaka",
+    "latitude": 2.2284746,
+    "longitude": 102.2662284,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000071",
+    "name": "Kampung Batu Hampar Durian Tunggal",
+    "latitude": 2.3310023,
+    "longitude": 102.295057,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000072",
+    "name": "Mamee Ayer Keroh Dari Terminal",
+    "latitude": 2.2680465,
+    "longitude": 102.285791,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000073",
+    "name": "Mydin Ayer Keroh",
+    "latitude": 2.2708117,
+    "longitude": 102.2926641,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000074",
+    "name": "Pantai Hospital Melaka",
+    "latitude": 2.2377445,
+    "longitude": 102.2867247,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000075",
+    "name": "Pintu Gerbang",
+    "latitude": 2.2085314,
+    "longitude": 102.2741678,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000076",
+    "name": "Poliklinik Durian Tunggal",
+    "latitude": 2.3117752,
+    "longitude": 102.2821438,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000077",
+    "name": "Sekolah Belimbing Dalam",
+    "latitude": 2.32067,
+    "longitude": 102.260132,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000078",
+    "name": "Sm Arab Al Asyraf Rez",
+    "latitude": 2.4368833,
+    "longitude": 102.2414261,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000079",
+    "name": "Taman Mahsuri",
+    "latitude": 2.2330739,
+    "longitude": 102.2804058,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000080",
+    "name": "Terminal Melaka Sentral Tampin Via",
+    "latitude": 2.2223391,
+    "longitude": 102.2490718,
+    "routes": [
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "stop_id": "82000081",
+    "name": "Dari Terminal Pengkalan",
+    "latitude": 2.3812086,
+    "longitude": 102.2178587,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000082",
+    "name": "Kampung Batang Tiga",
+    "latitude": 2.2210992,
+    "longitude": 102.186645,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000083",
+    "name": "Klinik Kesihatan Bachang",
+    "latitude": 2.274516,
+    "longitude": 102.2150242,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000084",
+    "name": "Perhentian JALAN Datuk Poh Ah Tiam",
+    "latitude": 2.2201576,
+    "longitude": 102.2326587,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000085",
+    "name": "SJK(C) Bachang Fy SJK(C) Bachang Pengkalan Balak",
+    "latitude": 2.2203244,
+    "longitude": 102.232187,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000086",
+    "name": "Sekolah Jenis Kebangsaanekte Fy SJK(C) Ek Te",
+    "latitude": 2.2223559,
+    "longitude": 102.1741285,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000087",
+    "name": "Sekolah Kampung Gelam F) Sekolah Kampung Gelam",
+    "latitude": 2.2022318,
+    "longitude": 102.2441806,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000088",
+    "name": "Sekolah Tunas Bakti",
+    "latitude": 2.2227433,
+    "longitude": 102.1762997,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000089",
+    "name": "Smjk Tinggi Cinamelaka Y Smjk Tinggi Cina Melaka Masjid Tanah",
+    "latitude": 2.2202382,
+    "longitude": 102.2363382,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000090",
+    "name": "Taman Bidaraindah Taman Bidara Indah",
+    "latitude": 2.2621281,
+    "longitude": 102.2072154,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000091",
+    "name": "Taman Kenanga",
+    "latitude": 2.2104366,
+    "longitude": 102.232634,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000092",
+    "name": "Taman Masjid Tanah",
+    "latitude": 2.3282528,
+    "longitude": 102.1325629,
+    "routes": [
+      "M22"
+    ]
+  },
+  {
+    "stop_id": "82000093",
+    "name": "Taman Melati. Taman Melati",
+    "latitude": 2.2117712,
+    "longitude": 102.2129281,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000094",
+    "name": "ocean Palm Fy Sekolah Tunas Bakti",
+    "latitude": 2.2227433,
+    "longitude": 102.1762997,
+    "routes": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000095",
+    "name": "Taman Masjid Tanah",
+    "latitude": 2.3271172,
+    "longitude": 102.1315728,
+    "routes": [
+      "M23"
+    ]
+  },
+  {
+    "stop_id": "82000096",
+    "name": "Coconut Shake Batu Berendam",
+    "latitude": 2.2517666,
+    "longitude": 102.2538349,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000097",
+    "name": "Hospital Melaka Via Tebong",
+    "latitude": 2.2187528,
+    "longitude": 102.2616417,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000098",
+    "name": "Kampung Tebong",
+    "latitude": 2.1861369,
+    "longitude": 102.2677838,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000099",
+    "name": "Kiara Apartment Taman Mutiara Kiaraapartment Taman Mutiara",
+    "latitude": 2.2297855,
+    "longitude": 102.2248882,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000100",
+    "name": "Klinik Kesihatan Machap Baru ) Klinik Kesihatan Machap Baru",
+    "latitude": 2.3763208,
+    "longitude": 102.3377134,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000101",
+    "name": "Medan Selera Batu Berendam ) Medan Selera Batu Berendam Dari Mer Rrasentral Batang Melaka",
+    "latitude": 2.2542431,
+    "longitude": 102.2550235,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000102",
+    "name": "Pekan Durian Tunggal",
+    "latitude": 2.3120442,
+    "longitude": 102.2823189,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000103",
+    "name": "Sekolah Batu Berendam J Be Sekolah Batu Berendam",
+    "latitude": 2.2507491,
+    "longitude": 102.2542092,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000104",
+    "name": "Taman Gangsa",
+    "latitude": 2.281498,
+    "longitude": 102.2625957,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000105",
+    "name": "Taman Mutiara Melaka",
+    "latitude": 2.234113,
+    "longitude": 102.2600485,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000106",
+    "name": "Taman Rekreasi Datuk Wira Poh Ah Tiam",
+    "latitude": 2.2212622,
+    "longitude": 102.2330373,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000107",
+    "name": "Taman Seri Daya Viatebong",
+    "latitude": 2.2304074,
+    "longitude": 102.2191992,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000108",
+    "name": "Tamanara",
+    "latitude": 2.2301451,
+    "longitude": 102.2453068,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000109",
+    "name": "Terminal Melaka Sentral () Terminal Melaka Sentral Stants Bua",
+    "latitude": 2.2227595,
+    "longitude": 102.2498652,
+    "routes": [
+      "M30",
+      "M31"
+    ]
+  },
+  {
+    "stop_id": "82000110",
+    "name": "Bas My Melaka",
+    "latitude": 2.4660396,
+    "longitude": 102.2312769,
+    "routes": [
+      "M32"
+    ]
+  },
+  {
+    "stop_id": "82000111",
+    "name": "Bukit Katong",
+    "latitude": 2.1984469,
+    "longitude": 102.257274,
+    "routes": [
+      "M32",
+      "M33"
+    ]
+  },
+  {
+    "stop_id": "82000112",
+    "name": "Darl Jasin Sentral Asahan",
+    "latitude": 2.4025056,
+    "longitude": 102.5438728,
+    "routes": [
+      "M32",
+      "M33"
+    ]
+  },
+  {
+    "stop_id": "82000113",
+    "name": "Jasin Sentral",
+    "latitude": 2.2227595,
+    "longitude": 102.2498652,
+    "routes": [
+      "M32",
+      "M33"
+    ]
+  },
+  {
+    "stop_id": "82000114",
+    "name": "Kampung Rim",
+    "latitude": 2.4443865,
+    "longitude": 102.242049,
+    "routes": [
+      "M32",
+      "M33"
+    ]
+  },
+  {
+    "stop_id": "82000115",
+    "name": "Masjid At Taqwa Kampung Rim",
+    "latitude": 2.7215109,
+    "longitude": 101.9926136,
+    "routes": [
+      "M32",
+      "M33"
+    ]
+  },
+  {
+    "stop_id": "82000116",
+    "name": "SJK(C) Simpang Bekoh",
+    "latitude": 2.3589874,
+    "longitude": 102.511681,
+    "routes": [
+      "M32",
+      "M33"
+    ]
+  },
+  {
+    "stop_id": "82000117",
+    "name": "Taman Jarim Jaya",
+    "latitude": 2.2637103,
+    "longitude": 102.1867127,
+    "routes": [
+      "M32",
+      "M33"
+    ]
+  },
+  {
+    "stop_id": "82000118",
+    "name": "Terminal Jasin Sentral",
+    "latitude": 2.8023938,
+    "longitude": 101.7986469,
+    "routes": [
+      "M32",
+      "M33"
+    ]
+  },
+  {
+    "stop_id": "82000119",
+    "name": "kampung Betis",
+    "latitude": 2.2488366,
+    "longitude": 102.283303,
+    "routes": [
+      "M32",
+      "M33"
+    ]
+  },
+  {
+    "stop_id": "82000120",
+    "name": "Bas My Melaka",
+    "latitude": 2.466162,
+    "longitude": 102.2307951,
+    "routes": [
+      "M33"
+    ]
+  }
+]

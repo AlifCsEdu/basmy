@@ -1,0 +1,36 @@
+======================================================================
+Kangar Bus Data Extraction Report
+======================================================================
+
+Total Routes: 7
+Total Stops: 111
+Total Route-Stop Associations: 270
+
+----------------------------------------------------------------------
+Routes:
+----------------------------------------------------------------------
+
+R102   R102 KANGAR - KILANG GULA
+       38 stops (19 outbound, 19 inbound)
+
+R14    R14 KANGAR - ALOR SETAR VIA JITRA
+       40 stops (20 outbound, 20 inbound)
+
+R13    R13 KANGAR - ALOR SETAR VIA KUALA SANGLANG
+       24 stops (12 outbound, 12 inbound)
+
+R12    R12 KANGAR - KUALA PERLIS
+       74 stops (37 outbound, 37 inbound)
+
+R11    R11 KANGAR - PADANG BESAR
+       28 stops (14 outbound, 14 inbound)
+
+R10    R10 KANGAR - CHANGLUN
+       44 stops (22 outbound, 22 inbound)
+
+R104   R104 TERMINAL BUKIT LAGI - FELDA CHUPING
+       22 stops (11 outbound, 11 inbound)
+
+======================================================================
+Extraction completed successfully!
+======================================================================

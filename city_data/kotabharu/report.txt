@@ -1,0 +1,63 @@
+======================================================================
+KotaBharu Bus Data Extraction Report
+======================================================================
+
+Total Routes: 16
+Total Stops: 146
+Total Route-Stop Associations: 640
+
+----------------------------------------------------------------------
+Routes:
+----------------------------------------------------------------------
+
+D10    D10 KOTA BHARU - PENGKALAN CHEPA
+       66 stops (34 outbound, 32 inbound)
+
+D11    D11 KOTA BHARU - SABAK VIA KEMUMIN
+       46 stops (24 outbound, 22 inbound)
+
+D12    D12 KOTA BHARU - SABAK VIA LAPANGAN TERBANG
+       60 stops (31 outbound, 29 inbound)
+
+D13    D13 KOTA BHARU - PANTAI CAHAYA BULAN
+       42 stops (19 outbound, 23 inbound)
+
+D20    D20 KOTA BHARU - PENGKALAN KUBOR VIA CHABANG EMPAT
+       33 stops (15 outbound, 18 inbound)
+
+D21    D21 KOTA BHARU - PENGKALAN KUBOR VIA TUMPAT
+       33 stops (15 outbound, 18 inbound)
+
+D30    D30 KOTA BHARU - PASIR MAS VIA SALOR
+       37 stops (17 outbound, 20 inbound)
+
+D31    D31 KOTA BHARU - MERANTI
+       37 stops (17 outbound, 20 inbound)
+
+D32    D32 KOTA BHARU - RANTAU PANJANG
+       37 stops (17 outbound, 20 inbound)
+
+D40    D40 KOTA BHARU - JELI VIA TANAH MERAH
+       37 stops (17 outbound, 20 inbound)
+
+D50    D50 KOTA BHARU - BACHOK VIA BUKIT MARAK
+       34 stops (18 outbound, 16 inbound)
+
+D51    D51 KOTA BHARU - JERTEH VIA PASIR PUTEH
+       39 stops (18 outbound, 21 inbound)
+
+D52    D52 KOTA BHARU - KAMPUNG RAJA VIA TOK BALI
+       34 stops (18 outbound, 16 inbound)
+
+D60    D60 KOTA BHARU - KUALA KRAI VIA MACHANG
+       35 stops (16 outbound, 19 inbound)
+
+D61    D61 KOTA BHARU - UITM MACHANG
+       35 stops (16 outbound, 19 inbound)
+
+D62    D62 KOTA BHARU - GUA MUSANG
+       35 stops (16 outbound, 19 inbound)
+
+======================================================================
+Extraction completed successfully!
+======================================================================

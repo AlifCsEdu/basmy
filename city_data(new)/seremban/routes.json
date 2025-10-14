@@ -1,0 +1,5512 @@
+[
+  {
+    "route_id": "SEREMBAN_N50",
+    "route_code": "N50",
+    "name": "TERMINAL 1 - NILAI SENTRAL VIA MANTIN",
+    "stops": [
+      {
+        "stop_id": "83000001",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "Balai Polis Pajam",
+        "latitude": 2.7836479,
+        "longitude": 101.9930267
+      },
+      {
+        "stop_id": "83000002",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "Bandar Teknologi University Legenda, Mantin",
+        "latitude": 3.7529344,
+        "longitude": 102.5654053
+      },
+      {
+        "stop_id": "83000003",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "Batu 15 Kampung Gebok, Mantin",
+        "latitude": 2.826951,
+        "longitude": 101.8801654
+      },
+      {
+        "stop_id": "83000004",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "Batu 8 Mantin",
+        "latitude": 2.825719,
+        "longitude": 101.893793
+      },
+      {
+        "stop_id": "83000005",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "Desa Pinggiran Bayu, Mantin",
+        "latitude": 2.8338183,
+        "longitude": 101.8796745
+      },
+      {
+        "stop_id": "83000006",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "Dewan Kampung Baru Pajam, Pajam",
+        "latitude": 2.7828634,
+        "longitude": 101.9931223
+      },
+      {
+        "stop_id": "83000007",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "Exit To N34 Broga, N31 Lenggeng",
+        "latitude": 2.9354702,
+        "longitude": 101.9110991
+      },
+      {
+        "stop_id": "83000008",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "Flat Blok 7 Taman Semarak, Nilai",
+        "latitude": 2.8222236,
+        "longitude": 101.8146467
+      },
+      {
+        "stop_id": "83000009",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "KTM Batang Benar",
+        "latitude": 2.8304531,
+        "longitude": 101.8269981
+      },
+      {
+        "stop_id": "83000010",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "Kampung Baru Nilai, Nilai",
+        "latitude": 2.8082953,
+        "longitude": 101.8020499
+      },
+      {
+        "stop_id": "83000011",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "Kampung Belihoi, Seremban",
+        "latitude": 2.7702615,
+        "longitude": 101.9053589
+      },
+      {
+        "stop_id": "83000012",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "Kampung Gebok Batu 12, Mantin",
+        "latitude": 2.826951,
+        "longitude": 101.8801654
+      },
+      {
+        "stop_id": "83000013",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "Kampung Sungai Mahang, Nilai",
+        "latitude": 2.8387929,
+        "longitude": 101.828628
+      },
+      {
+        "stop_id": "83000014",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "Masjid Batang Benar",
+        "latitude": 2.844332,
+        "longitude": 101.8268492
+      },
+      {
+        "stop_id": "83000015",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "Masjid Nurul Iman Kampung Gebok, Mantin",
+        "latitude": 2.8356316,
+        "longitude": 101.8629941
+      },
+      {
+        "stop_id": "83000016",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "Negeri Sembilan Wong' Clan Association",
+        "latitude": 2.7177509,
+        "longitude": 101.9490007
+      },
+      {
+        "stop_id": "83000017",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "Nilai Square",
+        "latitude": 2.8227788,
+        "longitude": 101.7926327
+      },
+      {
+        "stop_id": "83000018",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "Nscmh Medical Centre",
+        "latitude": 2.7377769,
+        "longitude": 101.9311136
+      },
+      {
+        "stop_id": "83000019",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "Pasar Awam Sementara Nilai",
+        "latitude": 2.8070696,
+        "longitude": 101.7786085
+      },
+      {
+        "stop_id": "83000020",
+        "sequence": 20,
+        "direction": "outbound",
+        "stop_name": "Pekan Mantin",
+        "latitude": 2.825719,
+        "longitude": 101.893793
+      },
+      {
+        "stop_id": "83000021",
+        "sequence": 21,
+        "direction": "outbound",
+        "stop_name": "Pusat Perniagaan Taman Semarak, Nilai",
+        "latitude": 2.8188476,
+        "longitude": 101.8126476
+      },
+      {
+        "stop_id": "83000022",
+        "sequence": 22,
+        "direction": "outbound",
+        "stop_name": "Rumah Pangsa Lobak",
+        "latitude": 2.728569,
+        "longitude": 101.9308642
+      },
+      {
+        "stop_id": "83000023",
+        "sequence": 23,
+        "direction": "outbound",
+        "stop_name": "Rumah Pangsa Tun Dr Ismail",
+        "latitude": 2.7350057,
+        "longitude": 101.9326368
+      },
+      {
+        "stop_id": "83000024",
+        "sequence": 24,
+        "direction": "outbound",
+        "stop_name": "Sekolah Jenis Kebangsaan (Cina) Chi Chi, Mantin",
+        "latitude": 5.4339635,
+        "longitude": 100.3020645
+      },
+      {
+        "stop_id": "83000025",
+        "sequence": 25,
+        "direction": "outbound",
+        "stop_name": "Sekolah Jenis Kebangsaan (Tamil) Lobak",
+        "latitude": 2.8796514,
+        "longitude": 101.4937758
+      },
+      {
+        "stop_id": "83000026",
+        "sequence": 26,
+        "direction": "outbound",
+        "stop_name": "Sekolah Jenis Kebangsaan (Tamil) Tun Sambanthan",
+        "latitude": 5.7166302,
+        "longitude": 100.5593279
+      },
+      {
+        "stop_id": "83000027",
+        "sequence": 27,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Mantin",
+        "latitude": 2.8213719,
+        "longitude": 101.8976832
+      },
+      {
+        "stop_id": "83000028",
+        "sequence": 28,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Taman Semarak",
+        "latitude": 2.8222236,
+        "longitude": 101.8146467
+      },
+      {
+        "stop_id": "83000029",
+        "sequence": 29,
+        "direction": "outbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Taman Semarak",
+        "latitude": 2.8222236,
+        "longitude": 101.8146467
+      },
+      {
+        "stop_id": "83000030",
+        "sequence": 30,
+        "direction": "outbound",
+        "stop_name": "Shell Taman Semarak, Nilai",
+        "latitude": 2.8188476,
+        "longitude": 101.8126476
+      },
+      {
+        "stop_id": "83000031",
+        "sequence": 31,
+        "direction": "outbound",
+        "stop_name": "Simpang Batang Benar",
+        "latitude": 2.8303784,
+        "longitude": 101.8268848
+      },
+      {
+        "stop_id": "83000032",
+        "sequence": 32,
+        "direction": "outbound",
+        "stop_name": "Taman Anggerik Pajam, Mantin",
+        "latitude": 2.8406453,
+        "longitude": 101.8530596
+      },
+      {
+        "stop_id": "83000033",
+        "sequence": 33,
+        "direction": "outbound",
+        "stop_name": "Taman Asoka, Seremban",
+        "latitude": 2.8151412,
+        "longitude": 101.907406
+      },
+      {
+        "stop_id": "83000034",
+        "sequence": 34,
+        "direction": "outbound",
+        "stop_name": "Taman Ast, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000035",
+        "sequence": 35,
+        "direction": "outbound",
+        "stop_name": "Taman Bukit Desa, Seremban",
+        "latitude": 2.7188588,
+        "longitude": 101.9405032
+      },
+      {
+        "stop_id": "83000036",
+        "sequence": 36,
+        "direction": "outbound",
+        "stop_name": "Taman Bukit Mika, Seremban",
+        "latitude": 2.7457826,
+        "longitude": 101.9163792
+      },
+      {
+        "stop_id": "83000037",
+        "sequence": 37,
+        "direction": "outbound",
+        "stop_name": "Taman Bunga Raya, Mantin",
+        "latitude": 2.8188288,
+        "longitude": 101.9037336
+      },
+      {
+        "stop_id": "83000038",
+        "sequence": 38,
+        "direction": "outbound",
+        "stop_name": "Taman Gading Jaya, Mantin",
+        "latitude": 2.8245568,
+        "longitude": 101.8910967
+      },
+      {
+        "stop_id": "83000039",
+        "sequence": 39,
+        "direction": "outbound",
+        "stop_name": "Taman Koop, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000040",
+        "sequence": 40,
+        "direction": "outbound",
+        "stop_name": "Taman Mulia, Pajam",
+        "latitude": 2.8415914,
+        "longitude": 101.8446938
+      },
+      {
+        "stop_id": "83000041",
+        "sequence": 41,
+        "direction": "outbound",
+        "stop_name": "Taman Suria, Seremban",
+        "latitude": 2.8369691,
+        "longitude": 101.8679719
+      },
+      {
+        "stop_id": "83000042",
+        "sequence": 42,
+        "direction": "outbound",
+        "stop_name": "Taman Tong Seng, Mantin",
+        "latitude": 2.8283007,
+        "longitude": 101.8878326
+      },
+      {
+        "stop_id": "83000043",
+        "sequence": 43,
+        "direction": "outbound",
+        "stop_name": "Tapak Semaian Mantin",
+        "latitude": 2.7204692,
+        "longitude": 101.9894151
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 44,
+        "direction": "outbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000045",
+        "sequence": 45,
+        "direction": "outbound",
+        "stop_name": "Terminal Nilai Sentral",
+        "latitude": 2.802047,
+        "longitude": 101.7986179
+      },
+      {
+        "stop_id": "83000045",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "Terminal Nilai Sentral",
+        "latitude": 2.802047,
+        "longitude": 101.7986179
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000043",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "Tapak Semaian Mantin",
+        "latitude": 2.7204692,
+        "longitude": 101.9894151
+      },
+      {
+        "stop_id": "83000042",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "Taman Tong Seng, Mantin",
+        "latitude": 2.8283007,
+        "longitude": 101.8878326
+      },
+      {
+        "stop_id": "83000041",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "Taman Suria, Seremban",
+        "latitude": 2.8369691,
+        "longitude": 101.8679719
+      },
+      {
+        "stop_id": "83000040",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "Taman Mulia, Pajam",
+        "latitude": 2.8415914,
+        "longitude": 101.8446938
+      },
+      {
+        "stop_id": "83000039",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "Taman Koop, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000038",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "Taman Gading Jaya, Mantin",
+        "latitude": 2.8245568,
+        "longitude": 101.8910967
+      },
+      {
+        "stop_id": "83000037",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "Taman Bunga Raya, Mantin",
+        "latitude": 2.8188288,
+        "longitude": 101.9037336
+      },
+      {
+        "stop_id": "83000036",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "Taman Bukit Mika, Seremban",
+        "latitude": 2.7457826,
+        "longitude": 101.9163792
+      },
+      {
+        "stop_id": "83000035",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "Taman Bukit Desa, Seremban",
+        "latitude": 2.7188588,
+        "longitude": 101.9405032
+      },
+      {
+        "stop_id": "83000034",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "Taman Ast, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000033",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "Taman Asoka, Seremban",
+        "latitude": 2.8151412,
+        "longitude": 101.907406
+      },
+      {
+        "stop_id": "83000032",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "Taman Anggerik Pajam, Mantin",
+        "latitude": 2.8406453,
+        "longitude": 101.8530596
+      },
+      {
+        "stop_id": "83000031",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "Simpang Batang Benar",
+        "latitude": 2.8303784,
+        "longitude": 101.8268848
+      },
+      {
+        "stop_id": "83000030",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "Shell Taman Semarak, Nilai",
+        "latitude": 2.8188476,
+        "longitude": 101.8126476
+      },
+      {
+        "stop_id": "83000029",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Taman Semarak",
+        "latitude": 2.8222236,
+        "longitude": 101.8146467
+      },
+      {
+        "stop_id": "83000028",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Taman Semarak",
+        "latitude": 2.8222236,
+        "longitude": 101.8146467
+      },
+      {
+        "stop_id": "83000027",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Mantin",
+        "latitude": 2.8213719,
+        "longitude": 101.8976832
+      },
+      {
+        "stop_id": "83000026",
+        "sequence": 20,
+        "direction": "inbound",
+        "stop_name": "Sekolah Jenis Kebangsaan (Tamil) Tun Sambanthan",
+        "latitude": 5.7166302,
+        "longitude": 100.5593279
+      },
+      {
+        "stop_id": "83000025",
+        "sequence": 21,
+        "direction": "inbound",
+        "stop_name": "Sekolah Jenis Kebangsaan (Tamil) Lobak",
+        "latitude": 2.8796514,
+        "longitude": 101.4937758
+      },
+      {
+        "stop_id": "83000024",
+        "sequence": 22,
+        "direction": "inbound",
+        "stop_name": "Sekolah Jenis Kebangsaan (Cina) Chi Chi, Mantin",
+        "latitude": 5.4339635,
+        "longitude": 100.3020645
+      },
+      {
+        "stop_id": "83000023",
+        "sequence": 23,
+        "direction": "inbound",
+        "stop_name": "Rumah Pangsa Tun Dr Ismail",
+        "latitude": 2.7350057,
+        "longitude": 101.9326368
+      },
+      {
+        "stop_id": "83000022",
+        "sequence": 24,
+        "direction": "inbound",
+        "stop_name": "Rumah Pangsa Lobak",
+        "latitude": 2.728569,
+        "longitude": 101.9308642
+      },
+      {
+        "stop_id": "83000021",
+        "sequence": 25,
+        "direction": "inbound",
+        "stop_name": "Pusat Perniagaan Taman Semarak, Nilai",
+        "latitude": 2.8188476,
+        "longitude": 101.8126476
+      },
+      {
+        "stop_id": "83000020",
+        "sequence": 26,
+        "direction": "inbound",
+        "stop_name": "Pekan Mantin",
+        "latitude": 2.825719,
+        "longitude": 101.893793
+      },
+      {
+        "stop_id": "83000019",
+        "sequence": 27,
+        "direction": "inbound",
+        "stop_name": "Pasar Awam Sementara Nilai",
+        "latitude": 2.8070696,
+        "longitude": 101.7786085
+      },
+      {
+        "stop_id": "83000018",
+        "sequence": 28,
+        "direction": "inbound",
+        "stop_name": "Nscmh Medical Centre",
+        "latitude": 2.7377769,
+        "longitude": 101.9311136
+      },
+      {
+        "stop_id": "83000017",
+        "sequence": 29,
+        "direction": "inbound",
+        "stop_name": "Nilai Square",
+        "latitude": 2.8227788,
+        "longitude": 101.7926327
+      },
+      {
+        "stop_id": "83000016",
+        "sequence": 30,
+        "direction": "inbound",
+        "stop_name": "Negeri Sembilan Wong' Clan Association",
+        "latitude": 2.7177509,
+        "longitude": 101.9490007
+      },
+      {
+        "stop_id": "83000015",
+        "sequence": 31,
+        "direction": "inbound",
+        "stop_name": "Masjid Nurul Iman Kampung Gebok, Mantin",
+        "latitude": 2.8356316,
+        "longitude": 101.8629941
+      },
+      {
+        "stop_id": "83000014",
+        "sequence": 32,
+        "direction": "inbound",
+        "stop_name": "Masjid Batang Benar",
+        "latitude": 2.844332,
+        "longitude": 101.8268492
+      },
+      {
+        "stop_id": "83000013",
+        "sequence": 33,
+        "direction": "inbound",
+        "stop_name": "Kampung Sungai Mahang, Nilai",
+        "latitude": 2.8387929,
+        "longitude": 101.828628
+      },
+      {
+        "stop_id": "83000012",
+        "sequence": 34,
+        "direction": "inbound",
+        "stop_name": "Kampung Gebok Batu 12, Mantin",
+        "latitude": 2.826951,
+        "longitude": 101.8801654
+      },
+      {
+        "stop_id": "83000011",
+        "sequence": 35,
+        "direction": "inbound",
+        "stop_name": "Kampung Belihoi, Seremban",
+        "latitude": 2.7702615,
+        "longitude": 101.9053589
+      },
+      {
+        "stop_id": "83000010",
+        "sequence": 36,
+        "direction": "inbound",
+        "stop_name": "Kampung Baru Nilai, Nilai",
+        "latitude": 2.8082953,
+        "longitude": 101.8020499
+      },
+      {
+        "stop_id": "83000009",
+        "sequence": 37,
+        "direction": "inbound",
+        "stop_name": "KTM Batang Benar",
+        "latitude": 2.8304531,
+        "longitude": 101.8269981
+      },
+      {
+        "stop_id": "83000008",
+        "sequence": 38,
+        "direction": "inbound",
+        "stop_name": "Flat Blok 7 Taman Semarak, Nilai",
+        "latitude": 2.8222236,
+        "longitude": 101.8146467
+      },
+      {
+        "stop_id": "83000007",
+        "sequence": 39,
+        "direction": "inbound",
+        "stop_name": "Exit To N34 Broga, N31 Lenggeng",
+        "latitude": 2.9354702,
+        "longitude": 101.9110991
+      },
+      {
+        "stop_id": "83000006",
+        "sequence": 40,
+        "direction": "inbound",
+        "stop_name": "Dewan Kampung Baru Pajam, Pajam",
+        "latitude": 2.7828634,
+        "longitude": 101.9931223
+      },
+      {
+        "stop_id": "83000005",
+        "sequence": 41,
+        "direction": "inbound",
+        "stop_name": "Desa Pinggiran Bayu, Mantin",
+        "latitude": 2.8338183,
+        "longitude": 101.8796745
+      },
+      {
+        "stop_id": "83000004",
+        "sequence": 42,
+        "direction": "inbound",
+        "stop_name": "Batu 8 Mantin",
+        "latitude": 2.825719,
+        "longitude": 101.893793
+      },
+      {
+        "stop_id": "83000003",
+        "sequence": 43,
+        "direction": "inbound",
+        "stop_name": "Batu 15 Kampung Gebok, Mantin",
+        "latitude": 2.826951,
+        "longitude": 101.8801654
+      },
+      {
+        "stop_id": "83000002",
+        "sequence": 44,
+        "direction": "inbound",
+        "stop_name": "Bandar Teknologi University Legenda, Mantin",
+        "latitude": 3.7529344,
+        "longitude": 102.5654053
+      },
+      {
+        "stop_id": "83000001",
+        "sequence": 45,
+        "direction": "inbound",
+        "stop_name": "Balai Polis Pajam",
+        "latitude": 2.7836479,
+        "longitude": 101.9930267
+      }
+    ]
+  },
+  {
+    "route_id": "SEREMBAN_N505",
+    "route_code": "N505",
+    "name": "LOOP - TERMINAL 1 - BUKIT MUTIARA",
+    "stops": [
+      {
+        "stop_id": "83000046",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "Gabungan Persatuan Hakka Negeri Sembilan",
+        "latitude": 2.7263962,
+        "longitude": 101.936498
+      },
+      {
+        "stop_id": "83000047",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "Jalan Bukit Mutiara 1, Taman Bukit Mutiara",
+        "latitude": 2.7619739,
+        "longitude": 101.9272997
+      },
+      {
+        "stop_id": "83000048",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "Jalan Desa Temiang 13, Taman Desa Temiang",
+        "latitude": 2.7629392,
+        "longitude": 101.9313279
+      },
+      {
+        "stop_id": "83000049",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "Madrasah Al-Sakinah, Taman Bukit Mutiara",
+        "latitude": 2.4159865,
+        "longitude": 102.2453904
+      },
+      {
+        "stop_id": "83000050",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "Padang Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000051",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "Padang Taman Desa Temiang, Seremban",
+        "latitude": 3.100585,
+        "longitude": 101.6966428
+      },
+      {
+        "stop_id": "83000052",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "Pejabat POS Laju Seremban Utara",
+        "latitude": 2.729426,
+        "longitude": 101.9376084
+      },
+      {
+        "stop_id": "83000053",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Temiang",
+        "latitude": 2.7240196,
+        "longitude": 101.9347331
+      },
+      {
+        "stop_id": "83000054",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "Sekolah Menengah Jenis Kebangsaan Chan Wa",
+        "latitude": 3.5319562,
+        "longitude": 101.8992099
+      },
+      {
+        "stop_id": "83000055",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "Sri Maha Nageswari Amman Temple",
+        "latitude": 2.9817554,
+        "longitude": 101.6426725
+      },
+      {
+        "stop_id": "83000056",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "Taman Bukit Mutiara, Seremban",
+        "latitude": 2.7620488,
+        "longitude": 101.9285143
+      },
+      {
+        "stop_id": "83000057",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "Taman Bukit Zamrud, Seremban",
+        "latitude": 2.7188588,
+        "longitude": 101.9405032
+      },
+      {
+        "stop_id": "83000058",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "Taman Desa Temiang, Seremban",
+        "latitude": 2.7606683,
+        "longitude": 101.9345752
+      },
+      {
+        "stop_id": "83000059",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "Taman King Wong, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000060",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "Taman Nona Manis, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000061",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "Taman Perpaduan Ulu Temiang, Seremban",
+        "latitude": 2.7606683,
+        "longitude": 101.9345752
+      },
+      {
+        "stop_id": "83000062",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "Taman Temiang, Seremban",
+        "latitude": 2.7222595,
+        "longitude": 101.9336091
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000063",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "The Store, Seremban",
+        "latitude": 2.7268355,
+        "longitude": 101.9363622
+      },
+      {
+        "stop_id": "83000063",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "The Store, Seremban",
+        "latitude": 2.7268355,
+        "longitude": 101.9363622
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000062",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "Taman Temiang, Seremban",
+        "latitude": 2.7222595,
+        "longitude": 101.9336091
+      },
+      {
+        "stop_id": "83000061",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "Taman Perpaduan Ulu Temiang, Seremban",
+        "latitude": 2.7606683,
+        "longitude": 101.9345752
+      },
+      {
+        "stop_id": "83000060",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "Taman Nona Manis, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000059",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "Taman King Wong, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000058",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "Taman Desa Temiang, Seremban",
+        "latitude": 2.7606683,
+        "longitude": 101.9345752
+      },
+      {
+        "stop_id": "83000057",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "Taman Bukit Zamrud, Seremban",
+        "latitude": 2.7188588,
+        "longitude": 101.9405032
+      },
+      {
+        "stop_id": "83000056",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "Taman Bukit Mutiara, Seremban",
+        "latitude": 2.7620488,
+        "longitude": 101.9285143
+      },
+      {
+        "stop_id": "83000055",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "Sri Maha Nageswari Amman Temple",
+        "latitude": 2.9817554,
+        "longitude": 101.6426725
+      },
+      {
+        "stop_id": "83000054",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "Sekolah Menengah Jenis Kebangsaan Chan Wa",
+        "latitude": 3.5319562,
+        "longitude": 101.8992099
+      },
+      {
+        "stop_id": "83000053",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Temiang",
+        "latitude": 2.7240196,
+        "longitude": 101.9347331
+      },
+      {
+        "stop_id": "83000052",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "Pejabat POS Laju Seremban Utara",
+        "latitude": 2.729426,
+        "longitude": 101.9376084
+      },
+      {
+        "stop_id": "83000051",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "Padang Taman Desa Temiang, Seremban",
+        "latitude": 3.100585,
+        "longitude": 101.6966428
+      },
+      {
+        "stop_id": "83000050",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "Padang Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000049",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "Madrasah Al-Sakinah, Taman Bukit Mutiara",
+        "latitude": 2.4159865,
+        "longitude": 102.2453904
+      },
+      {
+        "stop_id": "83000048",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "Jalan Desa Temiang 13, Taman Desa Temiang",
+        "latitude": 2.7629392,
+        "longitude": 101.9313279
+      },
+      {
+        "stop_id": "83000047",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "Jalan Bukit Mutiara 1, Taman Bukit Mutiara",
+        "latitude": 2.7619739,
+        "longitude": 101.9272997
+      },
+      {
+        "stop_id": "83000046",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "Gabungan Persatuan Hakka Negeri Sembilan",
+        "latitude": 2.7263962,
+        "longitude": 101.936498
+      }
+    ]
+  },
+  {
+    "route_id": "SEREMBAN_N508",
+    "route_code": "N508",
+    "name": "LOOP - TERMINAL 1 - DESA RHU",
+    "stops": [
+      {
+        "stop_id": "83000064",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "Balai Raya Taman Desa Rhu",
+        "latitude": 2.748855,
+        "longitude": 101.9601314
+      },
+      {
+        "stop_id": "83000065",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "Bandar Seremban",
+        "latitude": 2.6769898,
+        "longitude": 101.8345171
+      },
+      {
+        "stop_id": "83000066",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "Centrepoint Seremban",
+        "latitude": 2.723099,
+        "longitude": 101.9400601
+      },
+      {
+        "stop_id": "83000067",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "Desa Sikamat, Seremban",
+        "latitude": 2.7424125,
+        "longitude": 101.9696148
+      },
+      {
+        "stop_id": "83000068",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000069",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "Institute Pendidikan Guru Kampus Raja Melewar",
+        "latitude": 2.7311422,
+        "longitude": 101.7993828
+      },
+      {
+        "stop_id": "83000070",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "KTM Seremban",
+        "latitude": 2.718407,
+        "longitude": 101.9410696
+      },
+      {
+        "stop_id": "83000071",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "Kompleks Al-Sa'Adah",
+        "latitude": 6.0942356,
+        "longitude": 100.3797595
+      },
+      {
+        "stop_id": "83000050",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "Padang Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000072",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "Pejabat Mara Negeri Seremban",
+        "latitude": 2.7156688,
+        "longitude": 101.9537218
+      },
+      {
+        "stop_id": "83000073",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "Pusat Pemulihan Dalam Komuniti Nur Iman",
+        "latitude": 2.4954928,
+        "longitude": 102.1819436
+      },
+      {
+        "stop_id": "83000074",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "Rumah Keluarga Anggota Tentera, Seremban",
+        "latitude": 3.0463377,
+        "longitude": 101.6635713
+      },
+      {
+        "stop_id": "83000075",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Sikamat",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      },
+      {
+        "stop_id": "83000076",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Sri Kelana",
+        "latitude": 2.7240066,
+        "longitude": 101.9544531
+      },
+      {
+        "stop_id": "83000077",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Dato Haji Mohd Redza",
+        "latitude": 2.5263523,
+        "longitude": 102.3983831
+      },
+      {
+        "stop_id": "83000078",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "Shell Jalan Za'Aba",
+        "latitude": 2.7168573,
+        "longitude": 101.9459729
+      },
+      {
+        "stop_id": "83000079",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "Tadika Sri Inai, Taman Desa Rhu",
+        "latitude": 2.748855,
+        "longitude": 101.9601314
+      },
+      {
+        "stop_id": "83000080",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "Taman College Heights, Seremban",
+        "latitude": 2.7140007,
+        "longitude": 101.9742787
+      },
+      {
+        "stop_id": "83000081",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "Taman Coral Heights, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000082",
+        "sequence": 20,
+        "direction": "outbound",
+        "stop_name": "Taman Desa Beringin, Seremban",
+        "latitude": 2.7433338,
+        "longitude": 101.9557226
+      },
+      {
+        "stop_id": "83000083",
+        "sequence": 21,
+        "direction": "outbound",
+        "stop_name": "Taman Desa Kiara, Seremban",
+        "latitude": 2.7139316,
+        "longitude": 101.913974
+      },
+      {
+        "stop_id": "83000084",
+        "sequence": 22,
+        "direction": "outbound",
+        "stop_name": "Taman Megaway, Seremban",
+        "latitude": 2.7424694,
+        "longitude": 101.9595798
+      },
+      {
+        "stop_id": "83000085",
+        "sequence": 23,
+        "direction": "outbound",
+        "stop_name": "Taman Pelangi, Seremban",
+        "latitude": 2.8641847,
+        "longitude": 101.865669
+      },
+      {
+        "stop_id": "83000086",
+        "sequence": 24,
+        "direction": "outbound",
+        "stop_name": "Taman Rashida Indah, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000087",
+        "sequence": 25,
+        "direction": "outbound",
+        "stop_name": "Taman Selasih, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000088",
+        "sequence": 26,
+        "direction": "outbound",
+        "stop_name": "Taman Sikamat Utama, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000089",
+        "sequence": 27,
+        "direction": "outbound",
+        "stop_name": "Taman Suliana, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 28,
+        "direction": "outbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000089",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "Taman Suliana, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000088",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "Taman Sikamat Utama, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000087",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "Taman Selasih, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000086",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "Taman Rashida Indah, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000085",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "Taman Pelangi, Seremban",
+        "latitude": 2.8641847,
+        "longitude": 101.865669
+      },
+      {
+        "stop_id": "83000084",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "Taman Megaway, Seremban",
+        "latitude": 2.7424694,
+        "longitude": 101.9595798
+      },
+      {
+        "stop_id": "83000083",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "Taman Desa Kiara, Seremban",
+        "latitude": 2.7139316,
+        "longitude": 101.913974
+      },
+      {
+        "stop_id": "83000082",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "Taman Desa Beringin, Seremban",
+        "latitude": 2.7433338,
+        "longitude": 101.9557226
+      },
+      {
+        "stop_id": "83000081",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "Taman Coral Heights, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000080",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "Taman College Heights, Seremban",
+        "latitude": 2.7140007,
+        "longitude": 101.9742787
+      },
+      {
+        "stop_id": "83000079",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "Tadika Sri Inai, Taman Desa Rhu",
+        "latitude": 2.748855,
+        "longitude": 101.9601314
+      },
+      {
+        "stop_id": "83000078",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "Shell Jalan Za'Aba",
+        "latitude": 2.7168573,
+        "longitude": 101.9459729
+      },
+      {
+        "stop_id": "83000077",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Dato Haji Mohd Redza",
+        "latitude": 2.5263523,
+        "longitude": 102.3983831
+      },
+      {
+        "stop_id": "83000076",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Sri Kelana",
+        "latitude": 2.7240066,
+        "longitude": 101.9544531
+      },
+      {
+        "stop_id": "83000075",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Sikamat",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      },
+      {
+        "stop_id": "83000074",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "Rumah Keluarga Anggota Tentera, Seremban",
+        "latitude": 3.0463377,
+        "longitude": 101.6635713
+      },
+      {
+        "stop_id": "83000073",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "Pusat Pemulihan Dalam Komuniti Nur Iman",
+        "latitude": 2.4954928,
+        "longitude": 102.1819436
+      },
+      {
+        "stop_id": "83000072",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "Pejabat Mara Negeri Seremban",
+        "latitude": 2.7156688,
+        "longitude": 101.9537218
+      },
+      {
+        "stop_id": "83000050",
+        "sequence": 20,
+        "direction": "inbound",
+        "stop_name": "Padang Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000071",
+        "sequence": 21,
+        "direction": "inbound",
+        "stop_name": "Kompleks Al-Sa'Adah",
+        "latitude": 6.0942356,
+        "longitude": 100.3797595
+      },
+      {
+        "stop_id": "83000070",
+        "sequence": 22,
+        "direction": "inbound",
+        "stop_name": "KTM Seremban",
+        "latitude": 2.718407,
+        "longitude": 101.9410696
+      },
+      {
+        "stop_id": "83000069",
+        "sequence": 23,
+        "direction": "inbound",
+        "stop_name": "Institute Pendidikan Guru Kampus Raja Melewar",
+        "latitude": 2.7311422,
+        "longitude": 101.7993828
+      },
+      {
+        "stop_id": "83000068",
+        "sequence": 24,
+        "direction": "inbound",
+        "stop_name": "Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000067",
+        "sequence": 25,
+        "direction": "inbound",
+        "stop_name": "Desa Sikamat, Seremban",
+        "latitude": 2.7424125,
+        "longitude": 101.9696148
+      },
+      {
+        "stop_id": "83000066",
+        "sequence": 26,
+        "direction": "inbound",
+        "stop_name": "Centrepoint Seremban",
+        "latitude": 2.723099,
+        "longitude": 101.9400601
+      },
+      {
+        "stop_id": "83000065",
+        "sequence": 27,
+        "direction": "inbound",
+        "stop_name": "Bandar Seremban",
+        "latitude": 2.6769898,
+        "longitude": 101.8345171
+      },
+      {
+        "stop_id": "83000064",
+        "sequence": 28,
+        "direction": "inbound",
+        "stop_name": "Balai Raya Taman Desa Rhu",
+        "latitude": 2.748855,
+        "longitude": 101.9601314
+      }
+    ]
+  },
+  {
+    "route_id": "SEREMBAN_N513",
+    "route_code": "N513",
+    "name": "LOOP - NILAI SENTRAL - USIM",
+    "stops": [
+      {
+        "stop_id": "83000090",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "Anggerik Court Apartments",
+        "latitude": 2.8374039,
+        "longitude": 101.7861943
+      },
+      {
+        "stop_id": "83000091",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "Dataran Nilai (Barat)",
+        "latitude": 2.8194761,
+        "longitude": 101.7910854
+      },
+      {
+        "stop_id": "83000092",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "Dataran Nilai (Timur)",
+        "latitude": 2.8194761,
+        "longitude": 101.7910854
+      },
+      {
+        "stop_id": "83000093",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "Desa Anggerik (Selatan)",
+        "latitude": 3.0805762,
+        "longitude": 101.70294
+      },
+      {
+        "stop_id": "83000094",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "Desa Anggerik (Utara)",
+        "latitude": 2.834817,
+        "longitude": 101.7840422
+      },
+      {
+        "stop_id": "83000095",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "Desa Jati",
+        "latitude": 2.8352198,
+        "longitude": 101.7884658
+      },
+      {
+        "stop_id": "83000096",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "Desa Kasia",
+        "latitude": 2.8202575,
+        "longitude": 101.7729552
+      },
+      {
+        "stop_id": "83000097",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "Giant Hypermarket Nilai",
+        "latitude": 2.8122456,
+        "longitude": 101.7916865
+      },
+      {
+        "stop_id": "83000010",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "Kampung Baru Nilai, Nilai",
+        "latitude": 2.8082953,
+        "longitude": 101.8020499
+      },
+      {
+        "stop_id": "83000098",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "Kampung Sri Nilai, Nilai",
+        "latitude": 2.8029227,
+        "longitude": 101.8001051
+      },
+      {
+        "stop_id": "83000099",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "Kolej Kediaman 1 Universiti Sains Islam Malaysia (Usim)",
+        "latitude": 2.827444,
+        "longitude": 101.7841381
+      },
+      {
+        "stop_id": "83000100",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "Kolej Kediaman Acacia Avenue",
+        "latitude": 2.8487237,
+        "longitude": 101.78057
+      },
+      {
+        "stop_id": "83000101",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "Kompleks Sukan Dreamtel",
+        "latitude": 2.8120534,
+        "longitude": 101.7757565
+      },
+      {
+        "stop_id": "83000102",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "Majlis Perbandaran Nilai (Mpn)",
+        "latitude": 5.84034,
+        "longitude": 118.1162683
+      },
+      {
+        "stop_id": "83000103",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "Mesamall",
+        "latitude": 2.8241593,
+        "longitude": 101.7783651
+      },
+      {
+        "stop_id": "83000104",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "Nilai Home Centre",
+        "latitude": 2.8502847,
+        "longitude": 101.7859965
+      },
+      {
+        "stop_id": "83000105",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "Nilai International School",
+        "latitude": 2.8138466,
+        "longitude": 101.7732706
+      },
+      {
+        "stop_id": "83000106",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "Nilai Medical Centre",
+        "latitude": 3.0101193,
+        "longitude": 101.4316994
+      },
+      {
+        "stop_id": "83000107",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "Petronas, Bandar Baru Nilai",
+        "latitude": 2.8112787,
+        "longitude": 101.7787452
+      },
+      {
+        "stop_id": "83000108",
+        "sequence": 20,
+        "direction": "outbound",
+        "stop_name": "Pintu Utama, Universiti Sains Islam Malaysia (Usim)",
+        "latitude": 2.8456674,
+        "longitude": 101.7801058
+      },
+      {
+        "stop_id": "83000109",
+        "sequence": 21,
+        "direction": "outbound",
+        "stop_name": "Pusat Komersial Universiti Sains Islam Malaysia (Usim)",
+        "latitude": 2.8456674,
+        "longitude": 101.7801058
+      },
+      {
+        "stop_id": "83000110",
+        "sequence": 22,
+        "direction": "outbound",
+        "stop_name": "Stadium Tertutup Nilai",
+        "latitude": 2.8413592,
+        "longitude": 101.78784
+      },
+      {
+        "stop_id": "83000111",
+        "sequence": 23,
+        "direction": "outbound",
+        "stop_name": "Sutera Indah Apartment",
+        "latitude": 5.4298048,
+        "longitude": 100.5287326
+      },
+      {
+        "stop_id": "83000112",
+        "sequence": 24,
+        "direction": "outbound",
+        "stop_name": "Taman Desa Indah, Nilai",
+        "latitude": 2.8029227,
+        "longitude": 101.8001051
+      },
+      {
+        "stop_id": "83000113",
+        "sequence": 25,
+        "direction": "outbound",
+        "stop_name": "Taman Desa Jasmin, Nilai",
+        "latitude": 2.8052446,
+        "longitude": 101.7870957
+      },
+      {
+        "stop_id": "83000045",
+        "sequence": 26,
+        "direction": "outbound",
+        "stop_name": "Terminal Nilai Sentral",
+        "latitude": 2.802047,
+        "longitude": 101.7986179
+      },
+      {
+        "stop_id": "83000114",
+        "sequence": 27,
+        "direction": "outbound",
+        "stop_name": "Tesco Putra Nilai",
+        "latitude": 2.814331,
+        "longitude": 101.7772904
+      },
+      {
+        "stop_id": "83000115",
+        "sequence": 28,
+        "direction": "outbound",
+        "stop_name": "Velodrom Nasional",
+        "latitude": 2.8427038,
+        "longitude": 101.7864907
+      },
+      {
+        "stop_id": "83000116",
+        "sequence": 29,
+        "direction": "outbound",
+        "stop_name": "Wisma Bbn",
+        "latitude": 2.8075259,
+        "longitude": 101.7925267
+      },
+      {
+        "stop_id": "83000116",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "Wisma Bbn",
+        "latitude": 2.8075259,
+        "longitude": 101.7925267
+      },
+      {
+        "stop_id": "83000115",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "Velodrom Nasional",
+        "latitude": 2.8427038,
+        "longitude": 101.7864907
+      },
+      {
+        "stop_id": "83000114",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "Tesco Putra Nilai",
+        "latitude": 2.814331,
+        "longitude": 101.7772904
+      },
+      {
+        "stop_id": "83000045",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "Terminal Nilai Sentral",
+        "latitude": 2.802047,
+        "longitude": 101.7986179
+      },
+      {
+        "stop_id": "83000113",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "Taman Desa Jasmin, Nilai",
+        "latitude": 2.8052446,
+        "longitude": 101.7870957
+      },
+      {
+        "stop_id": "83000112",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "Taman Desa Indah, Nilai",
+        "latitude": 2.8029227,
+        "longitude": 101.8001051
+      },
+      {
+        "stop_id": "83000111",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "Sutera Indah Apartment",
+        "latitude": 5.4298048,
+        "longitude": 100.5287326
+      },
+      {
+        "stop_id": "83000110",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "Stadium Tertutup Nilai",
+        "latitude": 2.8413592,
+        "longitude": 101.78784
+      },
+      {
+        "stop_id": "83000109",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "Pusat Komersial Universiti Sains Islam Malaysia (Usim)",
+        "latitude": 2.8456674,
+        "longitude": 101.7801058
+      },
+      {
+        "stop_id": "83000108",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "Pintu Utama, Universiti Sains Islam Malaysia (Usim)",
+        "latitude": 2.8456674,
+        "longitude": 101.7801058
+      },
+      {
+        "stop_id": "83000107",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "Petronas, Bandar Baru Nilai",
+        "latitude": 2.8112787,
+        "longitude": 101.7787452
+      },
+      {
+        "stop_id": "83000106",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "Nilai Medical Centre",
+        "latitude": 3.0101193,
+        "longitude": 101.4316994
+      },
+      {
+        "stop_id": "83000105",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "Nilai International School",
+        "latitude": 2.8138466,
+        "longitude": 101.7732706
+      },
+      {
+        "stop_id": "83000104",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "Nilai Home Centre",
+        "latitude": 2.8502847,
+        "longitude": 101.7859965
+      },
+      {
+        "stop_id": "83000103",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "Mesamall",
+        "latitude": 2.8241593,
+        "longitude": 101.7783651
+      },
+      {
+        "stop_id": "83000102",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "Majlis Perbandaran Nilai (Mpn)",
+        "latitude": 5.84034,
+        "longitude": 118.1162683
+      },
+      {
+        "stop_id": "83000101",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "Kompleks Sukan Dreamtel",
+        "latitude": 2.8120534,
+        "longitude": 101.7757565
+      },
+      {
+        "stop_id": "83000100",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "Kolej Kediaman Acacia Avenue",
+        "latitude": 2.8487237,
+        "longitude": 101.78057
+      },
+      {
+        "stop_id": "83000099",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "Kolej Kediaman 1 Universiti Sains Islam Malaysia (Usim)",
+        "latitude": 2.827444,
+        "longitude": 101.7841381
+      },
+      {
+        "stop_id": "83000098",
+        "sequence": 20,
+        "direction": "inbound",
+        "stop_name": "Kampung Sri Nilai, Nilai",
+        "latitude": 2.8029227,
+        "longitude": 101.8001051
+      },
+      {
+        "stop_id": "83000010",
+        "sequence": 21,
+        "direction": "inbound",
+        "stop_name": "Kampung Baru Nilai, Nilai",
+        "latitude": 2.8082953,
+        "longitude": 101.8020499
+      },
+      {
+        "stop_id": "83000097",
+        "sequence": 22,
+        "direction": "inbound",
+        "stop_name": "Giant Hypermarket Nilai",
+        "latitude": 2.8122456,
+        "longitude": 101.7916865
+      },
+      {
+        "stop_id": "83000096",
+        "sequence": 23,
+        "direction": "inbound",
+        "stop_name": "Desa Kasia",
+        "latitude": 2.8202575,
+        "longitude": 101.7729552
+      },
+      {
+        "stop_id": "83000095",
+        "sequence": 24,
+        "direction": "inbound",
+        "stop_name": "Desa Jati",
+        "latitude": 2.8352198,
+        "longitude": 101.7884658
+      },
+      {
+        "stop_id": "83000094",
+        "sequence": 25,
+        "direction": "inbound",
+        "stop_name": "Desa Anggerik (Utara)",
+        "latitude": 2.834817,
+        "longitude": 101.7840422
+      },
+      {
+        "stop_id": "83000093",
+        "sequence": 26,
+        "direction": "inbound",
+        "stop_name": "Desa Anggerik (Selatan)",
+        "latitude": 3.0805762,
+        "longitude": 101.70294
+      },
+      {
+        "stop_id": "83000092",
+        "sequence": 27,
+        "direction": "inbound",
+        "stop_name": "Dataran Nilai (Timur)",
+        "latitude": 2.8194761,
+        "longitude": 101.7910854
+      },
+      {
+        "stop_id": "83000091",
+        "sequence": 28,
+        "direction": "inbound",
+        "stop_name": "Dataran Nilai (Barat)",
+        "latitude": 2.8194761,
+        "longitude": 101.7910854
+      },
+      {
+        "stop_id": "83000090",
+        "sequence": 29,
+        "direction": "inbound",
+        "stop_name": "Anggerik Court Apartments",
+        "latitude": 2.8374039,
+        "longitude": 101.7861943
+      }
+    ]
+  },
+  {
+    "route_id": "SEREMBAN_N52",
+    "route_code": "N52",
+    "name": "TERMINAL 1 - NILAI SENTRAL VIA LABU",
+    "stops": [
+      {
+        "stop_id": "83000117",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "Dewan Orang Ramai Dato Shahardin, Batu 8 Labu",
+        "latitude": 2.7441733,
+        "longitude": 101.9715733
+      },
+      {
+        "stop_id": "83000118",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "Dreamrex",
+        "latitude": 2.723099,
+        "longitude": 101.9400601
+      },
+      {
+        "stop_id": "83000119",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "Jalan Labu",
+        "latitude": 2.7886756,
+        "longitude": 101.79817
+      },
+      {
+        "stop_id": "83000120",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "Kampung Batu 9, Labu",
+        "latitude": 2.7448247,
+        "longitude": 101.8451026
+      },
+      {
+        "stop_id": "83000121",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "Kampung Bukit Buak, Nilai",
+        "latitude": 2.8029227,
+        "longitude": 101.8001051
+      },
+      {
+        "stop_id": "83000122",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "Kampung Jawa Batu 8, Labu",
+        "latitude": 2.7541052,
+        "longitude": 101.8266056
+      },
+      {
+        "stop_id": "83000123",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "Kampung Kilang Padi, Labu",
+        "latitude": 2.7582759,
+        "longitude": 101.8198773
+      },
+      {
+        "stop_id": "83000124",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "Kampung Kondok (Selatan) , Nilai",
+        "latitude": 2.8029227,
+        "longitude": 101.8001051
+      },
+      {
+        "stop_id": "83000125",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "Kampung Labu Hilir, Labu",
+        "latitude": 2.7816031,
+        "longitude": 101.8075657
+      },
+      {
+        "stop_id": "83000126",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "Kampung Pulau, Labu",
+        "latitude": 2.76513,
+        "longitude": 101.8105825
+      },
+      {
+        "stop_id": "83000127",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "Kampung Seber, Labu",
+        "latitude": 2.7541052,
+        "longitude": 101.8266056
+      },
+      {
+        "stop_id": "83000128",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "Km Plaza",
+        "latitude": 2.7229998,
+        "longitude": 101.9375278
+      },
+      {
+        "stop_id": "83000129",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "New Labu Estate, Labu",
+        "latitude": 2.7730171,
+        "longitude": 101.809547
+      },
+      {
+        "stop_id": "83000130",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Dato' Shah Bandar Abu Bakar",
+        "latitude": 2.7831385,
+        "longitude": 101.8002258
+      },
+      {
+        "stop_id": "83000131",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "Taman Labu Indah, Labu",
+        "latitude": 2.7529522,
+        "longitude": 101.8230978
+      },
+      {
+        "stop_id": "83000132",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "Taman Sri Pinang, Seremban",
+        "latitude": 2.725246,
+        "longitude": 101.8929532
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000133",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "Terminal 2 Seremban",
+        "latitude": 2.7254484,
+        "longitude": 101.9321835
+      },
+      {
+        "stop_id": "83000045",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "Terminal Nilai Sentral",
+        "latitude": 2.802047,
+        "longitude": 101.7986179
+      },
+      {
+        "stop_id": "83000045",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "Terminal Nilai Sentral",
+        "latitude": 2.802047,
+        "longitude": 101.7986179
+      },
+      {
+        "stop_id": "83000133",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "Terminal 2 Seremban",
+        "latitude": 2.7254484,
+        "longitude": 101.9321835
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000132",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "Taman Sri Pinang, Seremban",
+        "latitude": 2.725246,
+        "longitude": 101.8929532
+      },
+      {
+        "stop_id": "83000131",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "Taman Labu Indah, Labu",
+        "latitude": 2.7529522,
+        "longitude": 101.8230978
+      },
+      {
+        "stop_id": "83000130",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Dato' Shah Bandar Abu Bakar",
+        "latitude": 2.7831385,
+        "longitude": 101.8002258
+      },
+      {
+        "stop_id": "83000129",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "New Labu Estate, Labu",
+        "latitude": 2.7730171,
+        "longitude": 101.809547
+      },
+      {
+        "stop_id": "83000128",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "Km Plaza",
+        "latitude": 2.7229998,
+        "longitude": 101.9375278
+      },
+      {
+        "stop_id": "83000127",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "Kampung Seber, Labu",
+        "latitude": 2.7541052,
+        "longitude": 101.8266056
+      },
+      {
+        "stop_id": "83000126",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "Kampung Pulau, Labu",
+        "latitude": 2.76513,
+        "longitude": 101.8105825
+      },
+      {
+        "stop_id": "83000125",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "Kampung Labu Hilir, Labu",
+        "latitude": 2.7816031,
+        "longitude": 101.8075657
+      },
+      {
+        "stop_id": "83000124",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "Kampung Kondok (Selatan) , Nilai",
+        "latitude": 2.8029227,
+        "longitude": 101.8001051
+      },
+      {
+        "stop_id": "83000123",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "Kampung Kilang Padi, Labu",
+        "latitude": 2.7582759,
+        "longitude": 101.8198773
+      },
+      {
+        "stop_id": "83000122",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "Kampung Jawa Batu 8, Labu",
+        "latitude": 2.7541052,
+        "longitude": 101.8266056
+      },
+      {
+        "stop_id": "83000121",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "Kampung Bukit Buak, Nilai",
+        "latitude": 2.8029227,
+        "longitude": 101.8001051
+      },
+      {
+        "stop_id": "83000120",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "Kampung Batu 9, Labu",
+        "latitude": 2.7448247,
+        "longitude": 101.8451026
+      },
+      {
+        "stop_id": "83000119",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "Jalan Labu",
+        "latitude": 2.7886756,
+        "longitude": 101.79817
+      },
+      {
+        "stop_id": "83000118",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "Dreamrex",
+        "latitude": 2.723099,
+        "longitude": 101.9400601
+      },
+      {
+        "stop_id": "83000117",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "Dewan Orang Ramai Dato Shahardin, Batu 8 Labu",
+        "latitude": 2.7441733,
+        "longitude": 101.9715733
+      }
+    ]
+  },
+  {
+    "route_id": "SEREMBAN_N54",
+    "route_code": "N54",
+    "name": "TERMINAL 1 - BALAI BOMBA SEREMBAN 2",
+    "stops": [
+      {
+        "stop_id": "83000134",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "Aeon Mall Seremban 2",
+        "latitude": 2.7018238,
+        "longitude": 101.9118853
+      },
+      {
+        "stop_id": "83000135",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "Balai Bomba Dan Penyelamat Seremban 2",
+        "latitude": 2.8276763,
+        "longitude": 101.8825195
+      },
+      {
+        "stop_id": "83000136",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "Central Park Apartment",
+        "latitude": 2.6994917,
+        "longitude": 101.8194214
+      },
+      {
+        "stop_id": "83000137",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "Central Park, Seremban 2",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000068",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000138",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "Garden Avenue (Tengah) , Seremban 2",
+        "latitude": 2.6797457,
+        "longitude": 101.8989314
+      },
+      {
+        "stop_id": "83000139",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "Garden Homes Fasa E, Seremban 2",
+        "latitude": 2.681893,
+        "longitude": 101.9084777
+      },
+      {
+        "stop_id": "83000140",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "Garden Homes Fasa F (Selatan) , Seremban 2",
+        "latitude": 2.681893,
+        "longitude": 101.9084777
+      },
+      {
+        "stop_id": "83000141",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "Garden Homes Fasa F (Utara) , Seremban 2",
+        "latitude": 2.681893,
+        "longitude": 101.9084777
+      },
+      {
+        "stop_id": "83000142",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "Hospital Tuanku Ja'Afar, Seremban",
+        "latitude": 2.7091896,
+        "longitude": 101.9439604
+      },
+      {
+        "stop_id": "83000143",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "Ibu Pejabat Polis Daerah (Ipd) Seremban",
+        "latitude": 2.2886882,
+        "longitude": 102.2463133
+      },
+      {
+        "stop_id": "83000144",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "Kalista Apartment, Garden Avenue",
+        "latitude": 2.6797457,
+        "longitude": 101.8989314
+      },
+      {
+        "stop_id": "83000145",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "Kampung Baru Rasah, Seremban",
+        "latitude": 2.6999125,
+        "longitude": 101.9313851
+      },
+      {
+        "stop_id": "83000146",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "Kediaman Kakitangan Klinik Kesihatan Seremban 2",
+        "latitude": 2.6844233,
+        "longitude": 101.9161369
+      },
+      {
+        "stop_id": "83000147",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "Kemayan Square",
+        "latitude": 2.6907782,
+        "longitude": 101.883214
+      },
+      {
+        "stop_id": "83000148",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "Lake View Square, Seremban 2",
+        "latitude": 2.6933967,
+        "longitude": 101.9162591
+      },
+      {
+        "stop_id": "83000149",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "Mawar Medical Centre",
+        "latitude": 2.7057877,
+        "longitude": 101.9411266
+      },
+      {
+        "stop_id": "83000150",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "Medan Perdagangan Oakland",
+        "latitude": 4.6279739,
+        "longitude": 101.1170141
+      },
+      {
+        "stop_id": "83000151",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "Mydin Hypermarket Seremban 2",
+        "latitude": 2.6955865,
+        "longitude": 101.9037021
+      },
+      {
+        "stop_id": "83000152",
+        "sequence": 20,
+        "direction": "outbound",
+        "stop_name": "Oakland Commercial Center",
+        "latitude": 3.1074354,
+        "longitude": 101.6929951
+      },
+      {
+        "stop_id": "83000050",
+        "sequence": 21,
+        "direction": "outbound",
+        "stop_name": "Padang Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000153",
+        "sequence": 22,
+        "direction": "outbound",
+        "stop_name": "Pusat Dagangan Dataran Centrio, Seremban 2",
+        "latitude": 2.693147,
+        "longitude": 101.9042109
+      },
+      {
+        "stop_id": "83000154",
+        "sequence": 23,
+        "direction": "outbound",
+        "stop_name": "Pusat Perniagaan Karib",
+        "latitude": 2.7274595,
+        "longitude": 101.9781319
+      },
+      {
+        "stop_id": "83000155",
+        "sequence": 24,
+        "direction": "outbound",
+        "stop_name": "Pusat Perniagaan Park Avenue, Seremban 2",
+        "latitude": 2.7270633,
+        "longitude": 101.9780518
+      },
+      {
+        "stop_id": "83000156",
+        "sequence": 25,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Wawasan Seremban 2",
+        "latitude": 2.6796166,
+        "longitude": 101.9038012
+      },
+      {
+        "stop_id": "83000157",
+        "sequence": 26,
+        "direction": "outbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Bukit Kepayang",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      },
+      {
+        "stop_id": "83000158",
+        "sequence": 27,
+        "direction": "outbound",
+        "stop_name": "Taman Permai Fasa 1, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000159",
+        "sequence": 28,
+        "direction": "outbound",
+        "stop_name": "Taman Permai Ii, Seremban",
+        "latitude": 2.7143782,
+        "longitude": 101.9255056
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 29,
+        "direction": "outbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000160",
+        "sequence": 30,
+        "direction": "outbound",
+        "stop_name": "Wisma Persatuan Hoi Loke Malaysia",
+        "latitude": 3.1331584,
+        "longitude": 101.7010417
+      },
+      {
+        "stop_id": "83000161",
+        "sequence": 31,
+        "direction": "outbound",
+        "stop_name": "Zenith International School",
+        "latitude": 2.6934226,
+        "longitude": 101.9134588
+      },
+      {
+        "stop_id": "83000161",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "Zenith International School",
+        "latitude": 2.6934226,
+        "longitude": 101.9134588
+      },
+      {
+        "stop_id": "83000160",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "Wisma Persatuan Hoi Loke Malaysia",
+        "latitude": 3.1331584,
+        "longitude": 101.7010417
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000159",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "Taman Permai Ii, Seremban",
+        "latitude": 2.7143782,
+        "longitude": 101.9255056
+      },
+      {
+        "stop_id": "83000158",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "Taman Permai Fasa 1, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000157",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Bukit Kepayang",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      },
+      {
+        "stop_id": "83000156",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Wawasan Seremban 2",
+        "latitude": 2.6796166,
+        "longitude": 101.9038012
+      },
+      {
+        "stop_id": "83000155",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "Pusat Perniagaan Park Avenue, Seremban 2",
+        "latitude": 2.7270633,
+        "longitude": 101.9780518
+      },
+      {
+        "stop_id": "83000154",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "Pusat Perniagaan Karib",
+        "latitude": 2.7274595,
+        "longitude": 101.9781319
+      },
+      {
+        "stop_id": "83000153",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "Pusat Dagangan Dataran Centrio, Seremban 2",
+        "latitude": 2.693147,
+        "longitude": 101.9042109
+      },
+      {
+        "stop_id": "83000050",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "Padang Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000152",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "Oakland Commercial Center",
+        "latitude": 3.1074354,
+        "longitude": 101.6929951
+      },
+      {
+        "stop_id": "83000151",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "Mydin Hypermarket Seremban 2",
+        "latitude": 2.6955865,
+        "longitude": 101.9037021
+      },
+      {
+        "stop_id": "83000150",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "Medan Perdagangan Oakland",
+        "latitude": 4.6279739,
+        "longitude": 101.1170141
+      },
+      {
+        "stop_id": "83000149",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "Mawar Medical Centre",
+        "latitude": 2.7057877,
+        "longitude": 101.9411266
+      },
+      {
+        "stop_id": "83000148",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "Lake View Square, Seremban 2",
+        "latitude": 2.6933967,
+        "longitude": 101.9162591
+      },
+      {
+        "stop_id": "83000147",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "Kemayan Square",
+        "latitude": 2.6907782,
+        "longitude": 101.883214
+      },
+      {
+        "stop_id": "83000146",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "Kediaman Kakitangan Klinik Kesihatan Seremban 2",
+        "latitude": 2.6844233,
+        "longitude": 101.9161369
+      },
+      {
+        "stop_id": "83000145",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "Kampung Baru Rasah, Seremban",
+        "latitude": 2.6999125,
+        "longitude": 101.9313851
+      },
+      {
+        "stop_id": "83000144",
+        "sequence": 20,
+        "direction": "inbound",
+        "stop_name": "Kalista Apartment, Garden Avenue",
+        "latitude": 2.6797457,
+        "longitude": 101.8989314
+      },
+      {
+        "stop_id": "83000143",
+        "sequence": 21,
+        "direction": "inbound",
+        "stop_name": "Ibu Pejabat Polis Daerah (Ipd) Seremban",
+        "latitude": 2.2886882,
+        "longitude": 102.2463133
+      },
+      {
+        "stop_id": "83000142",
+        "sequence": 22,
+        "direction": "inbound",
+        "stop_name": "Hospital Tuanku Ja'Afar, Seremban",
+        "latitude": 2.7091896,
+        "longitude": 101.9439604
+      },
+      {
+        "stop_id": "83000141",
+        "sequence": 23,
+        "direction": "inbound",
+        "stop_name": "Garden Homes Fasa F (Utara) , Seremban 2",
+        "latitude": 2.681893,
+        "longitude": 101.9084777
+      },
+      {
+        "stop_id": "83000140",
+        "sequence": 24,
+        "direction": "inbound",
+        "stop_name": "Garden Homes Fasa F (Selatan) , Seremban 2",
+        "latitude": 2.681893,
+        "longitude": 101.9084777
+      },
+      {
+        "stop_id": "83000139",
+        "sequence": 25,
+        "direction": "inbound",
+        "stop_name": "Garden Homes Fasa E, Seremban 2",
+        "latitude": 2.681893,
+        "longitude": 101.9084777
+      },
+      {
+        "stop_id": "83000138",
+        "sequence": 26,
+        "direction": "inbound",
+        "stop_name": "Garden Avenue (Tengah) , Seremban 2",
+        "latitude": 2.6797457,
+        "longitude": 101.8989314
+      },
+      {
+        "stop_id": "83000068",
+        "sequence": 27,
+        "direction": "inbound",
+        "stop_name": "Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000137",
+        "sequence": 28,
+        "direction": "inbound",
+        "stop_name": "Central Park, Seremban 2",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000136",
+        "sequence": 29,
+        "direction": "inbound",
+        "stop_name": "Central Park Apartment",
+        "latitude": 2.6994917,
+        "longitude": 101.8194214
+      },
+      {
+        "stop_id": "83000135",
+        "sequence": 30,
+        "direction": "inbound",
+        "stop_name": "Balai Bomba Dan Penyelamat Seremban 2",
+        "latitude": 2.8276763,
+        "longitude": 101.8825195
+      },
+      {
+        "stop_id": "83000134",
+        "sequence": 31,
+        "direction": "inbound",
+        "stop_name": "Aeon Mall Seremban 2",
+        "latitude": 2.7018238,
+        "longitude": 101.9118853
+      }
+    ]
+  },
+  {
+    "route_id": "SEREMBAN_N56",
+    "route_code": "N56",
+    "name": "TERMINAL 1 - POLITEKNIK NILAI",
+    "stops": [
+      {
+        "stop_id": "83000162",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "Bahagian Koperasi Wanita Sendayan",
+        "latitude": 2.75326,
+        "longitude": 101.8225806
+      },
+      {
+        "stop_id": "83000163",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "Garden Avenue (Selatan) , Seremban 2",
+        "latitude": 2.6797457,
+        "longitude": 101.8989314
+      },
+      {
+        "stop_id": "83000141",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "Garden Homes Fasa F (Utara) , Seremban 2",
+        "latitude": 2.681893,
+        "longitude": 101.9084777
+      },
+      {
+        "stop_id": "83000164",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "Institut Aminuddin Baki",
+        "latitude": 2.725707,
+        "longitude": 101.7945444
+      },
+      {
+        "stop_id": "83000165",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "Kampung Felda Lbj (Selatan) , Labu",
+        "latitude": 2.752305,
+        "longitude": 101.8588518
+      },
+      {
+        "stop_id": "83000166",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "Kampung Felda Sendayan, Sendayan",
+        "latitude": 2.6734149,
+        "longitude": 101.8458484
+      },
+      {
+        "stop_id": "83000167",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "Kampung Jimah Baru, Sendayan",
+        "latitude": 2.6734149,
+        "longitude": 101.8458484
+      },
+      {
+        "stop_id": "83000168",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "Kampung Jimah Lama, Sendayan",
+        "latitude": 2.6734149,
+        "longitude": 101.8458484
+      },
+      {
+        "stop_id": "83000169",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "Kampung Sendayan",
+        "latitude": 2.6734149,
+        "longitude": 101.8458484
+      },
+      {
+        "stop_id": "83000128",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "Km Plaza",
+        "latitude": 2.7229998,
+        "longitude": 101.9375278
+      },
+      {
+        "stop_id": "83000170",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "Nusari Bayu 1, Bandar Sri Sendayan",
+        "latitude": 2.6579537,
+        "longitude": 101.888821
+      },
+      {
+        "stop_id": "83000171",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "Nusari Bayu 2, Bandar Sri Sendayan",
+        "latitude": 2.6579537,
+        "longitude": 101.888821
+      },
+      {
+        "stop_id": "83000172",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "Nusari Bayu 2b, Bandar Sri Sendayan",
+        "latitude": 2.6645407,
+        "longitude": 101.8790373
+      },
+      {
+        "stop_id": "83000173",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "Nusari Bayu 3, Bandar Sri Sendayan",
+        "latitude": 2.6710817,
+        "longitude": 101.8759866
+      },
+      {
+        "stop_id": "83000174",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "Pejabat Kementerian Perdagangan Dalam Negeri Dan Hal Ehwal Pengguna (Kpdnhep) Negeri Sembilan",
+        "latitude": 2.920649,
+        "longitude": 101.686945
+      },
+      {
+        "stop_id": "83000175",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "Pencawang TNB Lbj",
+        "latitude": 2.7167535,
+        "longitude": 101.887997
+      },
+      {
+        "stop_id": "83000176",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "Politeknik Nilai",
+        "latitude": 2.7199552,
+        "longitude": 101.795986
+      },
+      {
+        "stop_id": "83000177",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "Pondok Polis Sendayan",
+        "latitude": 2.7437319,
+        "longitude": 101.9391627
+      },
+      {
+        "stop_id": "83000155",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "Pusat Perniagaan Park Avenue, Seremban 2",
+        "latitude": 2.7270633,
+        "longitude": 101.9780518
+      },
+      {
+        "stop_id": "83000178",
+        "sequence": 20,
+        "direction": "outbound",
+        "stop_name": "SMK Sendayan",
+        "latitude": 2.6705562,
+        "longitude": 101.8465227
+      },
+      {
+        "stop_id": "83000179",
+        "sequence": 21,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Jimah Baru, Sendayan",
+        "latitude": 2.8640349,
+        "longitude": 101.9417776
+      },
+      {
+        "stop_id": "83000156",
+        "sequence": 22,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Wawasan Seremban 2",
+        "latitude": 2.6796166,
+        "longitude": 101.9038012
+      },
+      {
+        "stop_id": "83000180",
+        "sequence": 23,
+        "direction": "outbound",
+        "stop_name": "Surau At-Taqwa",
+        "latitude": 3.1027262,
+        "longitude": 101.6136366
+      },
+      {
+        "stop_id": "83000181",
+        "sequence": 24,
+        "direction": "outbound",
+        "stop_name": "Taman Eka Matahari",
+        "latitude": 2.6959655,
+        "longitude": 101.999547
+      },
+      {
+        "stop_id": "83000182",
+        "sequence": 25,
+        "direction": "outbound",
+        "stop_name": "Taman Eka Matahari, Labu",
+        "latitude": 2.7541052,
+        "longitude": 101.8266056
+      },
+      {
+        "stop_id": "83000183",
+        "sequence": 26,
+        "direction": "outbound",
+        "stop_name": "Taman Gadong Indah, Labu",
+        "latitude": 2.7541052,
+        "longitude": 101.8266056
+      },
+      {
+        "stop_id": "83000184",
+        "sequence": 27,
+        "direction": "outbound",
+        "stop_name": "Taman Gadong Jaya, Labu",
+        "latitude": 3.0340621,
+        "longitude": 101.4249469
+      },
+      {
+        "stop_id": "83000185",
+        "sequence": 28,
+        "direction": "outbound",
+        "stop_name": "Taman Sendayan Indah, Sendayan",
+        "latitude": 2.6547086,
+        "longitude": 101.8791958
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 29,
+        "direction": "outbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000133",
+        "sequence": 30,
+        "direction": "outbound",
+        "stop_name": "Terminal 2 Seremban",
+        "latitude": 2.7254484,
+        "longitude": 101.9321835
+      },
+      {
+        "stop_id": "83000186",
+        "sequence": 31,
+        "direction": "outbound",
+        "stop_name": "Tiara Sendayan, Sendayan",
+        "latitude": 2.6950323,
+        "longitude": 101.8205211
+      },
+      {
+        "stop_id": "83000187",
+        "sequence": 32,
+        "direction": "outbound",
+        "stop_name": "Uptown Avenue",
+        "latitude": 2.6952434,
+        "longitude": 101.9100428
+      },
+      {
+        "stop_id": "83000187",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "Uptown Avenue",
+        "latitude": 2.6952434,
+        "longitude": 101.9100428
+      },
+      {
+        "stop_id": "83000186",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "Tiara Sendayan, Sendayan",
+        "latitude": 2.6950323,
+        "longitude": 101.8205211
+      },
+      {
+        "stop_id": "83000133",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "Terminal 2 Seremban",
+        "latitude": 2.7254484,
+        "longitude": 101.9321835
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000185",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "Taman Sendayan Indah, Sendayan",
+        "latitude": 2.6547086,
+        "longitude": 101.8791958
+      },
+      {
+        "stop_id": "83000184",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "Taman Gadong Jaya, Labu",
+        "latitude": 3.0340621,
+        "longitude": 101.4249469
+      },
+      {
+        "stop_id": "83000183",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "Taman Gadong Indah, Labu",
+        "latitude": 2.7541052,
+        "longitude": 101.8266056
+      },
+      {
+        "stop_id": "83000182",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "Taman Eka Matahari, Labu",
+        "latitude": 2.7541052,
+        "longitude": 101.8266056
+      },
+      {
+        "stop_id": "83000181",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "Taman Eka Matahari",
+        "latitude": 2.6959655,
+        "longitude": 101.999547
+      },
+      {
+        "stop_id": "83000180",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "Surau At-Taqwa",
+        "latitude": 3.1027262,
+        "longitude": 101.6136366
+      },
+      {
+        "stop_id": "83000156",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Wawasan Seremban 2",
+        "latitude": 2.6796166,
+        "longitude": 101.9038012
+      },
+      {
+        "stop_id": "83000179",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Jimah Baru, Sendayan",
+        "latitude": 2.8640349,
+        "longitude": 101.9417776
+      },
+      {
+        "stop_id": "83000178",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "SMK Sendayan",
+        "latitude": 2.6705562,
+        "longitude": 101.8465227
+      },
+      {
+        "stop_id": "83000155",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "Pusat Perniagaan Park Avenue, Seremban 2",
+        "latitude": 2.7270633,
+        "longitude": 101.9780518
+      },
+      {
+        "stop_id": "83000177",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "Pondok Polis Sendayan",
+        "latitude": 2.7437319,
+        "longitude": 101.9391627
+      },
+      {
+        "stop_id": "83000176",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "Politeknik Nilai",
+        "latitude": 2.7199552,
+        "longitude": 101.795986
+      },
+      {
+        "stop_id": "83000175",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "Pencawang TNB Lbj",
+        "latitude": 2.7167535,
+        "longitude": 101.887997
+      },
+      {
+        "stop_id": "83000174",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "Pejabat Kementerian Perdagangan Dalam Negeri Dan Hal Ehwal Pengguna (Kpdnhep) Negeri Sembilan",
+        "latitude": 2.920649,
+        "longitude": 101.686945
+      },
+      {
+        "stop_id": "83000173",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "Nusari Bayu 3, Bandar Sri Sendayan",
+        "latitude": 2.6710817,
+        "longitude": 101.8759866
+      },
+      {
+        "stop_id": "83000172",
+        "sequence": 20,
+        "direction": "inbound",
+        "stop_name": "Nusari Bayu 2b, Bandar Sri Sendayan",
+        "latitude": 2.6645407,
+        "longitude": 101.8790373
+      },
+      {
+        "stop_id": "83000171",
+        "sequence": 21,
+        "direction": "inbound",
+        "stop_name": "Nusari Bayu 2, Bandar Sri Sendayan",
+        "latitude": 2.6579537,
+        "longitude": 101.888821
+      },
+      {
+        "stop_id": "83000170",
+        "sequence": 22,
+        "direction": "inbound",
+        "stop_name": "Nusari Bayu 1, Bandar Sri Sendayan",
+        "latitude": 2.6579537,
+        "longitude": 101.888821
+      },
+      {
+        "stop_id": "83000128",
+        "sequence": 23,
+        "direction": "inbound",
+        "stop_name": "Km Plaza",
+        "latitude": 2.7229998,
+        "longitude": 101.9375278
+      },
+      {
+        "stop_id": "83000169",
+        "sequence": 24,
+        "direction": "inbound",
+        "stop_name": "Kampung Sendayan",
+        "latitude": 2.6734149,
+        "longitude": 101.8458484
+      },
+      {
+        "stop_id": "83000168",
+        "sequence": 25,
+        "direction": "inbound",
+        "stop_name": "Kampung Jimah Lama, Sendayan",
+        "latitude": 2.6734149,
+        "longitude": 101.8458484
+      },
+      {
+        "stop_id": "83000167",
+        "sequence": 26,
+        "direction": "inbound",
+        "stop_name": "Kampung Jimah Baru, Sendayan",
+        "latitude": 2.6734149,
+        "longitude": 101.8458484
+      },
+      {
+        "stop_id": "83000166",
+        "sequence": 27,
+        "direction": "inbound",
+        "stop_name": "Kampung Felda Sendayan, Sendayan",
+        "latitude": 2.6734149,
+        "longitude": 101.8458484
+      },
+      {
+        "stop_id": "83000165",
+        "sequence": 28,
+        "direction": "inbound",
+        "stop_name": "Kampung Felda Lbj (Selatan) , Labu",
+        "latitude": 2.752305,
+        "longitude": 101.8588518
+      },
+      {
+        "stop_id": "83000164",
+        "sequence": 29,
+        "direction": "inbound",
+        "stop_name": "Institut Aminuddin Baki",
+        "latitude": 2.725707,
+        "longitude": 101.7945444
+      },
+      {
+        "stop_id": "83000141",
+        "sequence": 30,
+        "direction": "inbound",
+        "stop_name": "Garden Homes Fasa F (Utara) , Seremban 2",
+        "latitude": 2.681893,
+        "longitude": 101.9084777
+      },
+      {
+        "stop_id": "83000163",
+        "sequence": 31,
+        "direction": "inbound",
+        "stop_name": "Garden Avenue (Selatan) , Seremban 2",
+        "latitude": 2.6797457,
+        "longitude": 101.8989314
+      },
+      {
+        "stop_id": "83000162",
+        "sequence": 32,
+        "direction": "inbound",
+        "stop_name": "Bahagian Koperasi Wanita Sendayan",
+        "latitude": 2.75326,
+        "longitude": 101.8225806
+      }
+    ]
+  },
+  {
+    "route_id": "SEREMBAN_N57",
+    "route_code": "N57",
+    "name": "NILAI SENTRAL - KLIA 2",
+    "stops": [
+      {
+        "stop_id": "83000188",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "Bayu Residence",
+        "latitude": 5.4278671,
+        "longitude": 100.3901192
+      },
+      {
+        "stop_id": "83000189",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "Desa Cempaka (Barat)",
+        "latitude": 2.7953278,
+        "longitude": 101.758668
+      },
+      {
+        "stop_id": "83000190",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "Desa Cempaka (Tengah)",
+        "latitude": 2.7953278,
+        "longitude": 101.758668
+      },
+      {
+        "stop_id": "83000191",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "Desa Cempaka (Timur)",
+        "latitude": 2.7953278,
+        "longitude": 101.758668
+      },
+      {
+        "stop_id": "83000192",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "Desa Jasmin (Barat)",
+        "latitude": 2.8062645,
+        "longitude": 101.7914347
+      },
+      {
+        "stop_id": "83000193",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "Desa Jasmin (Timur)",
+        "latitude": 2.8062645,
+        "longitude": 101.7914347
+      },
+      {
+        "stop_id": "83000194",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "Institut Kemahiran Tinggi Belia Negara Sepang (Iktbn) Sepang (Sp98)",
+        "latitude": 2.8077647,
+        "longitude": 101.7183941
+      },
+      {
+        "stop_id": "83000195",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "Inti International University",
+        "latitude": 2.8114894,
+        "longitude": 101.7587713
+      },
+      {
+        "stop_id": "83000196",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "Jalan Cempaka 4",
+        "latitude": 2.8011085,
+        "longitude": 101.7620232
+      },
+      {
+        "stop_id": "83000197",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "KLIA Terminal 1, Level 1 Gate 2",
+        "latitude": 2.8062664,
+        "longitude": 101.7535582
+      },
+      {
+        "stop_id": "83000198",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "KLIA Terminal 2 Transportation Hub, Level 1 (Sp358)",
+        "latitude": 2.8062664,
+        "longitude": 101.7535582
+      },
+      {
+        "stop_id": "83000010",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "Kampung Baru Nilai, Nilai",
+        "latitude": 2.8082953,
+        "longitude": 101.8020499
+      },
+      {
+        "stop_id": "83000098",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "Kampung Sri Nilai, Nilai",
+        "latitude": 2.8029227,
+        "longitude": 101.8001051
+      },
+      {
+        "stop_id": "83000199",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "Kompleks Kerajaan Daerah Sepang",
+        "latitude": 2.8064637,
+        "longitude": 101.746739
+      },
+      {
+        "stop_id": "83000200",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "Medan Selera Salak Tinggi",
+        "latitude": 2.8245513,
+        "longitude": 101.7067486
+      },
+      {
+        "stop_id": "83000201",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "Melati Square",
+        "latitude": 2.8122094,
+        "longitude": 101.7623455
+      },
+      {
+        "stop_id": "83000202",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "Pasar Awam Bandar Baru Nilai",
+        "latitude": 2.8153992,
+        "longitude": 101.7856037
+      },
+      {
+        "stop_id": "83000203",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "Pencawang Masuk Utama (Pmu) Salak Tinggi",
+        "latitude": 3.3889234,
+        "longitude": 101.8508211
+      },
+      {
+        "stop_id": "83000204",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "Pentas Kebudayaan Bandar Baru Salak Tinggi",
+        "latitude": 2.8111933,
+        "longitude": 101.7378489
+      },
+      {
+        "stop_id": "83000205",
+        "sequence": 20,
+        "direction": "outbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Seri Sepang (Timur) (Sp154)",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      },
+      {
+        "stop_id": "83000206",
+        "sequence": 21,
+        "direction": "outbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Sri Sepang (Utara)",
+        "latitude": 3.1024199,
+        "longitude": 101.6282613
+      },
+      {
+        "stop_id": "83000207",
+        "sequence": 22,
+        "direction": "outbound",
+        "stop_name": "Simpang Kota Warisan",
+        "latitude": 6.1072732,
+        "longitude": 100.3613403
+      },
+      {
+        "stop_id": "83000208",
+        "sequence": 23,
+        "direction": "outbound",
+        "stop_name": "Starz Valley",
+        "latitude": 2.810953,
+        "longitude": 101.7573015
+      },
+      {
+        "stop_id": "83000209",
+        "sequence": 24,
+        "direction": "outbound",
+        "stop_name": "Taman Awam Nilai",
+        "latitude": 2.8070696,
+        "longitude": 101.7786085
+      },
+      {
+        "stop_id": "83000113",
+        "sequence": 25,
+        "direction": "outbound",
+        "stop_name": "Taman Desa Jasmin, Nilai",
+        "latitude": 2.8052446,
+        "longitude": 101.7870957
+      },
+      {
+        "stop_id": "83000045",
+        "sequence": 26,
+        "direction": "outbound",
+        "stop_name": "Terminal Nilai Sentral",
+        "latitude": 2.802047,
+        "longitude": 101.7986179
+      },
+      {
+        "stop_id": "83000210",
+        "sequence": 27,
+        "direction": "outbound",
+        "stop_name": "Wrp Asia Pacific (Sp235)",
+        "latitude": 2.8057265,
+        "longitude": 101.7308629
+      },
+      {
+        "stop_id": "83000210",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "Wrp Asia Pacific (Sp235)",
+        "latitude": 2.8057265,
+        "longitude": 101.7308629
+      },
+      {
+        "stop_id": "83000045",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "Terminal Nilai Sentral",
+        "latitude": 2.802047,
+        "longitude": 101.7986179
+      },
+      {
+        "stop_id": "83000113",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "Taman Desa Jasmin, Nilai",
+        "latitude": 2.8052446,
+        "longitude": 101.7870957
+      },
+      {
+        "stop_id": "83000209",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "Taman Awam Nilai",
+        "latitude": 2.8070696,
+        "longitude": 101.7786085
+      },
+      {
+        "stop_id": "83000208",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "Starz Valley",
+        "latitude": 2.810953,
+        "longitude": 101.7573015
+      },
+      {
+        "stop_id": "83000207",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "Simpang Kota Warisan",
+        "latitude": 6.1072732,
+        "longitude": 100.3613403
+      },
+      {
+        "stop_id": "83000206",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Sri Sepang (Utara)",
+        "latitude": 3.1024199,
+        "longitude": 101.6282613
+      },
+      {
+        "stop_id": "83000205",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Seri Sepang (Timur) (Sp154)",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      },
+      {
+        "stop_id": "83000204",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "Pentas Kebudayaan Bandar Baru Salak Tinggi",
+        "latitude": 2.8111933,
+        "longitude": 101.7378489
+      },
+      {
+        "stop_id": "83000203",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "Pencawang Masuk Utama (Pmu) Salak Tinggi",
+        "latitude": 3.3889234,
+        "longitude": 101.8508211
+      },
+      {
+        "stop_id": "83000202",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "Pasar Awam Bandar Baru Nilai",
+        "latitude": 2.8153992,
+        "longitude": 101.7856037
+      },
+      {
+        "stop_id": "83000201",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "Melati Square",
+        "latitude": 2.8122094,
+        "longitude": 101.7623455
+      },
+      {
+        "stop_id": "83000200",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "Medan Selera Salak Tinggi",
+        "latitude": 2.8245513,
+        "longitude": 101.7067486
+      },
+      {
+        "stop_id": "83000199",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "Kompleks Kerajaan Daerah Sepang",
+        "latitude": 2.8064637,
+        "longitude": 101.746739
+      },
+      {
+        "stop_id": "83000098",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "Kampung Sri Nilai, Nilai",
+        "latitude": 2.8029227,
+        "longitude": 101.8001051
+      },
+      {
+        "stop_id": "83000010",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "Kampung Baru Nilai, Nilai",
+        "latitude": 2.8082953,
+        "longitude": 101.8020499
+      },
+      {
+        "stop_id": "83000198",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "KLIA Terminal 2 Transportation Hub, Level 1 (Sp358)",
+        "latitude": 2.8062664,
+        "longitude": 101.7535582
+      },
+      {
+        "stop_id": "83000197",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "KLIA Terminal 1, Level 1 Gate 2",
+        "latitude": 2.8062664,
+        "longitude": 101.7535582
+      },
+      {
+        "stop_id": "83000196",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "Jalan Cempaka 4",
+        "latitude": 2.8011085,
+        "longitude": 101.7620232
+      },
+      {
+        "stop_id": "83000195",
+        "sequence": 20,
+        "direction": "inbound",
+        "stop_name": "Inti International University",
+        "latitude": 2.8114894,
+        "longitude": 101.7587713
+      },
+      {
+        "stop_id": "83000194",
+        "sequence": 21,
+        "direction": "inbound",
+        "stop_name": "Institut Kemahiran Tinggi Belia Negara Sepang (Iktbn) Sepang (Sp98)",
+        "latitude": 2.8077647,
+        "longitude": 101.7183941
+      },
+      {
+        "stop_id": "83000193",
+        "sequence": 22,
+        "direction": "inbound",
+        "stop_name": "Desa Jasmin (Timur)",
+        "latitude": 2.8062645,
+        "longitude": 101.7914347
+      },
+      {
+        "stop_id": "83000192",
+        "sequence": 23,
+        "direction": "inbound",
+        "stop_name": "Desa Jasmin (Barat)",
+        "latitude": 2.8062645,
+        "longitude": 101.7914347
+      },
+      {
+        "stop_id": "83000191",
+        "sequence": 24,
+        "direction": "inbound",
+        "stop_name": "Desa Cempaka (Timur)",
+        "latitude": 2.7953278,
+        "longitude": 101.758668
+      },
+      {
+        "stop_id": "83000190",
+        "sequence": 25,
+        "direction": "inbound",
+        "stop_name": "Desa Cempaka (Tengah)",
+        "latitude": 2.7953278,
+        "longitude": 101.758668
+      },
+      {
+        "stop_id": "83000189",
+        "sequence": 26,
+        "direction": "inbound",
+        "stop_name": "Desa Cempaka (Barat)",
+        "latitude": 2.7953278,
+        "longitude": 101.758668
+      },
+      {
+        "stop_id": "83000188",
+        "sequence": 27,
+        "direction": "inbound",
+        "stop_name": "Bayu Residence",
+        "latitude": 5.4278671,
+        "longitude": 100.3901192
+      }
+    ]
+  },
+  {
+    "route_id": "SEREMBAN_N60A",
+    "route_code": "N60A",
+    "name": "TERMINAL 1 - TAMPIN VIA SENAWANG",
+    "stops": [
+      {
+        "stop_id": "83000211",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "Asrama Sekolah Rendah Kebangsaan Tengku Besar, Tampin",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      },
+      {
+        "stop_id": "83000212",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "Balai Polis Daerah Rembau",
+        "latitude": 2.6010303,
+        "longitude": 102.0680281
+      },
+      {
+        "stop_id": "83000213",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "Balai Raya Kampung Lada, Rembau",
+        "latitude": 2.5548093,
+        "longitude": 102.1269065
+      },
+      {
+        "stop_id": "83000068",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000214",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "Institut Kemahiran Tinggi Belia Negara (Iktbn) Chembong",
+        "latitude": 2.8077647,
+        "longitude": 101.7183941
+      },
+      {
+        "stop_id": "83000215",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "Kampung Baru Rahang, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000216",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "Kampung Cherana Putih, Kota",
+        "latitude": 2.4773608,
+        "longitude": 102.1778699
+      },
+      {
+        "stop_id": "83000217",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "Kampung Kota, Kota",
+        "latitude": 2.7496941,
+        "longitude": 101.7864317
+      },
+      {
+        "stop_id": "83000218",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "Kampung Lada, Kota",
+        "latitude": 2.5337274,
+        "longitude": 102.1455347
+      },
+      {
+        "stop_id": "83000219",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "Kampung Senam, Rembau",
+        "latitude": 2.4937675,
+        "longitude": 102.1870967
+      },
+      {
+        "stop_id": "83000220",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "Kampung Seri Gedong, Kota",
+        "latitude": 6.1544262,
+        "longitude": 102.2309924
+      },
+      {
+        "stop_id": "83000221",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "Kampung Ulu Chuai, Rembau",
+        "latitude": 2.6098841,
+        "longitude": 102.106365
+      },
+      {
+        "stop_id": "83000222",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "Kawasan Industri Ringan Sri Senawang",
+        "latitude": 2.6631381,
+        "longitude": 101.8343927
+      },
+      {
+        "stop_id": "83000223",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "Kawasan Perindustrian Chembong, Pedas",
+        "latitude": 2.6081435,
+        "longitude": 102.0718556
+      },
+      {
+        "stop_id": "83000224",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "Kawasan Perindustrian Sungai Gadut, Senawang",
+        "latitude": 2.6558564,
+        "longitude": 101.9994015
+      },
+      {
+        "stop_id": "83000225",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "Kediaman Kakitangan JKR Pedas",
+        "latitude": 3.2023922,
+        "longitude": 101.5564849
+      },
+      {
+        "stop_id": "83000226",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "Kem Pusat Latihan Khidmat Negara (Pkln) Pari Aqua Village",
+        "latitude": 2.734861,
+        "longitude": 101.82464
+      },
+      {
+        "stop_id": "83000227",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "Klinik Desa Kampung Bongek",
+        "latitude": 2.5228876,
+        "longitude": 102.173087
+      },
+      {
+        "stop_id": "83000228",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "Ladang Ayer Belalang, Pedas",
+        "latitude": 2.6086117,
+        "longitude": 102.0673949
+      },
+      {
+        "stop_id": "83000229",
+        "sequence": 20,
+        "direction": "outbound",
+        "stop_name": "Ladang Perhentian Tinggi, Pedas",
+        "latitude": 2.7464613,
+        "longitude": 101.8379478
+      },
+      {
+        "stop_id": "83000230",
+        "sequence": 21,
+        "direction": "outbound",
+        "stop_name": "Masjid Besar Kampung Bongek, Rembau",
+        "latitude": 2.555993,
+        "longitude": 102.1330148
+      },
+      {
+        "stop_id": "83000231",
+        "sequence": 22,
+        "direction": "outbound",
+        "stop_name": "Masjid Kariah Batu 17 Chembong",
+        "latitude": 2.5951062,
+        "longitude": 102.0752788
+      },
+      {
+        "stop_id": "83000232",
+        "sequence": 23,
+        "direction": "outbound",
+        "stop_name": "Masjid Kariah Kampung Chengkau Ulu, Kota",
+        "latitude": 2.7381578,
+        "longitude": 102.1066468
+      },
+      {
+        "stop_id": "83000233",
+        "sequence": 24,
+        "direction": "outbound",
+        "stop_name": "Medan Selera Batu 4 Jalan Tampin",
+        "latitude": 2.67931,
+        "longitude": 101.9786035
+      },
+      {
+        "stop_id": "83000050",
+        "sequence": 25,
+        "direction": "outbound",
+        "stop_name": "Padang Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000234",
+        "sequence": 26,
+        "direction": "outbound",
+        "stop_name": "Pasar Awam Kota",
+        "latitude": 2.5187861,
+        "longitude": 102.1573644
+      },
+      {
+        "stop_id": "83000235",
+        "sequence": 27,
+        "direction": "outbound",
+        "stop_name": "Pegawai Perkhidmatan Veterinar Daerah Tampin",
+        "latitude": 2.7442936,
+        "longitude": 102.1583572
+      },
+      {
+        "stop_id": "83000236",
+        "sequence": 28,
+        "direction": "outbound",
+        "stop_name": "Pekan Chengkau, Rembau",
+        "latitude": 2.562931,
+        "longitude": 102.1235201
+      },
+      {
+        "stop_id": "83000237",
+        "sequence": 29,
+        "direction": "outbound",
+        "stop_name": "Rumah Rakyat Seri Kandong, Kota",
+        "latitude": 2.6585384,
+        "longitude": 101.9110908
+      },
+      {
+        "stop_id": "83000238",
+        "sequence": 30,
+        "direction": "outbound",
+        "stop_name": "Sekolah Jenis Kebangsaan (Tamil) Ladang Chembong",
+        "latitude": 2.6086117,
+        "longitude": 102.0673949
+      },
+      {
+        "stop_id": "83000239",
+        "sequence": 31,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Chengkau, Rembau",
+        "latitude": 2.5231825,
+        "longitude": 102.1566478
+      },
+      {
+        "stop_id": "83000240",
+        "sequence": 32,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Dr. Sulaiman, Tampin",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      },
+      {
+        "stop_id": "83000241",
+        "sequence": 33,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Kampung Batu, Rembau",
+        "latitude": 2.5959044,
+        "longitude": 102.077023
+      },
+      {
+        "stop_id": "83000242",
+        "sequence": 34,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Tengku Zainun, Tampin",
+        "latitude": 2.4742701,
+        "longitude": 102.2270351
+      },
+      {
+        "stop_id": "83000243",
+        "sequence": 35,
+        "direction": "outbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Dato' Sedia Raja",
+        "latitude": 2.5959044,
+        "longitude": 102.077023
+      },
+      {
+        "stop_id": "83000244",
+        "sequence": 36,
+        "direction": "outbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Dato' Undang Haji Adnan",
+        "latitude": 2.5231825,
+        "longitude": 102.1566478
+      },
+      {
+        "stop_id": "83000078",
+        "sequence": 37,
+        "direction": "outbound",
+        "stop_name": "Shell Jalan Za'Aba",
+        "latitude": 2.7168573,
+        "longitude": 101.9459729
+      },
+      {
+        "stop_id": "83000245",
+        "sequence": 38,
+        "direction": "outbound",
+        "stop_name": "Taboh Naning Jaya, Kota",
+        "latitude": 2.4801417,
+        "longitude": 102.1871583
+      },
+      {
+        "stop_id": "83000246",
+        "sequence": 39,
+        "direction": "outbound",
+        "stop_name": "Taman Bukit Emas, Seremban",
+        "latitude": 2.6881986,
+        "longitude": 101.9716527
+      },
+      {
+        "stop_id": "83000247",
+        "sequence": 40,
+        "direction": "outbound",
+        "stop_name": "Taman Chembong Utama, Pedas",
+        "latitude": 2.7244714,
+        "longitude": 101.993964
+      },
+      {
+        "stop_id": "83000248",
+        "sequence": 41,
+        "direction": "outbound",
+        "stop_name": "Taman Choong Long, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000249",
+        "sequence": 42,
+        "direction": "outbound",
+        "stop_name": "Taman Dato Lela Maharaja, Rembau",
+        "latitude": 2.5912957,
+        "longitude": 102.0989113
+      },
+      {
+        "stop_id": "83000250",
+        "sequence": 43,
+        "direction": "outbound",
+        "stop_name": "Taman Gadong, Kota",
+        "latitude": 3.0340621,
+        "longitude": 101.4249469
+      },
+      {
+        "stop_id": "83000251",
+        "sequence": 44,
+        "direction": "outbound",
+        "stop_name": "Taman Rekreasi Rembau, Rembau",
+        "latitude": 2.5904538,
+        "longitude": 102.0982526
+      },
+      {
+        "stop_id": "83000252",
+        "sequence": 45,
+        "direction": "outbound",
+        "stop_name": "Taman Salam Nadiah, Kota",
+        "latitude": 3.0889934,
+        "longitude": 101.6967303
+      },
+      {
+        "stop_id": "83000253",
+        "sequence": 46,
+        "direction": "outbound",
+        "stop_name": "Taman Seri Kandong, Kota",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000254",
+        "sequence": 47,
+        "direction": "outbound",
+        "stop_name": "Taman Seri Kota, Kota",
+        "latitude": 6.0937605,
+        "longitude": 100.3445608
+      },
+      {
+        "stop_id": "83000255",
+        "sequence": 48,
+        "direction": "outbound",
+        "stop_name": "Taman Tasik Tampin",
+        "latitude": 2.4785457,
+        "longitude": 102.2140324
+      },
+      {
+        "stop_id": "83000256",
+        "sequence": 49,
+        "direction": "outbound",
+        "stop_name": "Taman Tengku Ampuan Najihah, Senawang",
+        "latitude": 3.0210891,
+        "longitude": 101.4394637
+      },
+      {
+        "stop_id": "83000257",
+        "sequence": 50,
+        "direction": "outbound",
+        "stop_name": "Taman Woon, Tampin",
+        "latitude": 2.4773515,
+        "longitude": 102.2185559
+      },
+      {
+        "stop_id": "83000258",
+        "sequence": 51,
+        "direction": "outbound",
+        "stop_name": "Tanah Perkuburan Islam Chengkau, Rembau",
+        "latitude": 2.7159159,
+        "longitude": 102.0177187
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 52,
+        "direction": "outbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000259",
+        "sequence": 53,
+        "direction": "outbound",
+        "stop_name": "Terminal Bas Tampin",
+        "latitude": 2.4665236,
+        "longitude": 102.2302564
+      },
+      {
+        "stop_id": "83000260",
+        "sequence": 54,
+        "direction": "outbound",
+        "stop_name": "Wet World Resort Air Panas Pedas",
+        "latitude": 2.549401,
+        "longitude": 102.078997
+      },
+      {
+        "stop_id": "83000260",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "Wet World Resort Air Panas Pedas",
+        "latitude": 2.549401,
+        "longitude": 102.078997
+      },
+      {
+        "stop_id": "83000259",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "Terminal Bas Tampin",
+        "latitude": 2.4665236,
+        "longitude": 102.2302564
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000258",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "Tanah Perkuburan Islam Chengkau, Rembau",
+        "latitude": 2.7159159,
+        "longitude": 102.0177187
+      },
+      {
+        "stop_id": "83000257",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "Taman Woon, Tampin",
+        "latitude": 2.4773515,
+        "longitude": 102.2185559
+      },
+      {
+        "stop_id": "83000256",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "Taman Tengku Ampuan Najihah, Senawang",
+        "latitude": 3.0210891,
+        "longitude": 101.4394637
+      },
+      {
+        "stop_id": "83000255",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "Taman Tasik Tampin",
+        "latitude": 2.4785457,
+        "longitude": 102.2140324
+      },
+      {
+        "stop_id": "83000254",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "Taman Seri Kota, Kota",
+        "latitude": 6.0937605,
+        "longitude": 100.3445608
+      },
+      {
+        "stop_id": "83000253",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "Taman Seri Kandong, Kota",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000252",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "Taman Salam Nadiah, Kota",
+        "latitude": 3.0889934,
+        "longitude": 101.6967303
+      },
+      {
+        "stop_id": "83000251",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "Taman Rekreasi Rembau, Rembau",
+        "latitude": 2.5904538,
+        "longitude": 102.0982526
+      },
+      {
+        "stop_id": "83000250",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "Taman Gadong, Kota",
+        "latitude": 3.0340621,
+        "longitude": 101.4249469
+      },
+      {
+        "stop_id": "83000249",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "Taman Dato Lela Maharaja, Rembau",
+        "latitude": 2.5912957,
+        "longitude": 102.0989113
+      },
+      {
+        "stop_id": "83000248",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "Taman Choong Long, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000247",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "Taman Chembong Utama, Pedas",
+        "latitude": 2.7244714,
+        "longitude": 101.993964
+      },
+      {
+        "stop_id": "83000246",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "Taman Bukit Emas, Seremban",
+        "latitude": 2.6881986,
+        "longitude": 101.9716527
+      },
+      {
+        "stop_id": "83000245",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "Taboh Naning Jaya, Kota",
+        "latitude": 2.4801417,
+        "longitude": 102.1871583
+      },
+      {
+        "stop_id": "83000078",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "Shell Jalan Za'Aba",
+        "latitude": 2.7168573,
+        "longitude": 101.9459729
+      },
+      {
+        "stop_id": "83000244",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Dato' Undang Haji Adnan",
+        "latitude": 2.5231825,
+        "longitude": 102.1566478
+      },
+      {
+        "stop_id": "83000243",
+        "sequence": 20,
+        "direction": "inbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Dato' Sedia Raja",
+        "latitude": 2.5959044,
+        "longitude": 102.077023
+      },
+      {
+        "stop_id": "83000242",
+        "sequence": 21,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Tengku Zainun, Tampin",
+        "latitude": 2.4742701,
+        "longitude": 102.2270351
+      },
+      {
+        "stop_id": "83000241",
+        "sequence": 22,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Kampung Batu, Rembau",
+        "latitude": 2.5959044,
+        "longitude": 102.077023
+      },
+      {
+        "stop_id": "83000240",
+        "sequence": 23,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Dr. Sulaiman, Tampin",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      },
+      {
+        "stop_id": "83000239",
+        "sequence": 24,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Chengkau, Rembau",
+        "latitude": 2.5231825,
+        "longitude": 102.1566478
+      },
+      {
+        "stop_id": "83000238",
+        "sequence": 25,
+        "direction": "inbound",
+        "stop_name": "Sekolah Jenis Kebangsaan (Tamil) Ladang Chembong",
+        "latitude": 2.6086117,
+        "longitude": 102.0673949
+      },
+      {
+        "stop_id": "83000237",
+        "sequence": 26,
+        "direction": "inbound",
+        "stop_name": "Rumah Rakyat Seri Kandong, Kota",
+        "latitude": 2.6585384,
+        "longitude": 101.9110908
+      },
+      {
+        "stop_id": "83000236",
+        "sequence": 27,
+        "direction": "inbound",
+        "stop_name": "Pekan Chengkau, Rembau",
+        "latitude": 2.562931,
+        "longitude": 102.1235201
+      },
+      {
+        "stop_id": "83000235",
+        "sequence": 28,
+        "direction": "inbound",
+        "stop_name": "Pegawai Perkhidmatan Veterinar Daerah Tampin",
+        "latitude": 2.7442936,
+        "longitude": 102.1583572
+      },
+      {
+        "stop_id": "83000234",
+        "sequence": 29,
+        "direction": "inbound",
+        "stop_name": "Pasar Awam Kota",
+        "latitude": 2.5187861,
+        "longitude": 102.1573644
+      },
+      {
+        "stop_id": "83000050",
+        "sequence": 30,
+        "direction": "inbound",
+        "stop_name": "Padang Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000233",
+        "sequence": 31,
+        "direction": "inbound",
+        "stop_name": "Medan Selera Batu 4 Jalan Tampin",
+        "latitude": 2.67931,
+        "longitude": 101.9786035
+      },
+      {
+        "stop_id": "83000232",
+        "sequence": 32,
+        "direction": "inbound",
+        "stop_name": "Masjid Kariah Kampung Chengkau Ulu, Kota",
+        "latitude": 2.7381578,
+        "longitude": 102.1066468
+      },
+      {
+        "stop_id": "83000231",
+        "sequence": 33,
+        "direction": "inbound",
+        "stop_name": "Masjid Kariah Batu 17 Chembong",
+        "latitude": 2.5951062,
+        "longitude": 102.0752788
+      },
+      {
+        "stop_id": "83000230",
+        "sequence": 34,
+        "direction": "inbound",
+        "stop_name": "Masjid Besar Kampung Bongek, Rembau",
+        "latitude": 2.555993,
+        "longitude": 102.1330148
+      },
+      {
+        "stop_id": "83000229",
+        "sequence": 35,
+        "direction": "inbound",
+        "stop_name": "Ladang Perhentian Tinggi, Pedas",
+        "latitude": 2.7464613,
+        "longitude": 101.8379478
+      },
+      {
+        "stop_id": "83000228",
+        "sequence": 36,
+        "direction": "inbound",
+        "stop_name": "Ladang Ayer Belalang, Pedas",
+        "latitude": 2.6086117,
+        "longitude": 102.0673949
+      },
+      {
+        "stop_id": "83000227",
+        "sequence": 37,
+        "direction": "inbound",
+        "stop_name": "Klinik Desa Kampung Bongek",
+        "latitude": 2.5228876,
+        "longitude": 102.173087
+      },
+      {
+        "stop_id": "83000226",
+        "sequence": 38,
+        "direction": "inbound",
+        "stop_name": "Kem Pusat Latihan Khidmat Negara (Pkln) Pari Aqua Village",
+        "latitude": 2.734861,
+        "longitude": 101.82464
+      },
+      {
+        "stop_id": "83000225",
+        "sequence": 39,
+        "direction": "inbound",
+        "stop_name": "Kediaman Kakitangan JKR Pedas",
+        "latitude": 3.2023922,
+        "longitude": 101.5564849
+      },
+      {
+        "stop_id": "83000224",
+        "sequence": 40,
+        "direction": "inbound",
+        "stop_name": "Kawasan Perindustrian Sungai Gadut, Senawang",
+        "latitude": 2.6558564,
+        "longitude": 101.9994015
+      },
+      {
+        "stop_id": "83000223",
+        "sequence": 41,
+        "direction": "inbound",
+        "stop_name": "Kawasan Perindustrian Chembong, Pedas",
+        "latitude": 2.6081435,
+        "longitude": 102.0718556
+      },
+      {
+        "stop_id": "83000222",
+        "sequence": 42,
+        "direction": "inbound",
+        "stop_name": "Kawasan Industri Ringan Sri Senawang",
+        "latitude": 2.6631381,
+        "longitude": 101.8343927
+      },
+      {
+        "stop_id": "83000221",
+        "sequence": 43,
+        "direction": "inbound",
+        "stop_name": "Kampung Ulu Chuai, Rembau",
+        "latitude": 2.6098841,
+        "longitude": 102.106365
+      },
+      {
+        "stop_id": "83000220",
+        "sequence": 44,
+        "direction": "inbound",
+        "stop_name": "Kampung Seri Gedong, Kota",
+        "latitude": 6.1544262,
+        "longitude": 102.2309924
+      },
+      {
+        "stop_id": "83000219",
+        "sequence": 45,
+        "direction": "inbound",
+        "stop_name": "Kampung Senam, Rembau",
+        "latitude": 2.4937675,
+        "longitude": 102.1870967
+      },
+      {
+        "stop_id": "83000218",
+        "sequence": 46,
+        "direction": "inbound",
+        "stop_name": "Kampung Lada, Kota",
+        "latitude": 2.5337274,
+        "longitude": 102.1455347
+      },
+      {
+        "stop_id": "83000217",
+        "sequence": 47,
+        "direction": "inbound",
+        "stop_name": "Kampung Kota, Kota",
+        "latitude": 2.7496941,
+        "longitude": 101.7864317
+      },
+      {
+        "stop_id": "83000216",
+        "sequence": 48,
+        "direction": "inbound",
+        "stop_name": "Kampung Cherana Putih, Kota",
+        "latitude": 2.4773608,
+        "longitude": 102.1778699
+      },
+      {
+        "stop_id": "83000215",
+        "sequence": 49,
+        "direction": "inbound",
+        "stop_name": "Kampung Baru Rahang, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000214",
+        "sequence": 50,
+        "direction": "inbound",
+        "stop_name": "Institut Kemahiran Tinggi Belia Negara (Iktbn) Chembong",
+        "latitude": 2.8077647,
+        "longitude": 101.7183941
+      },
+      {
+        "stop_id": "83000068",
+        "sequence": 51,
+        "direction": "inbound",
+        "stop_name": "Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000213",
+        "sequence": 52,
+        "direction": "inbound",
+        "stop_name": "Balai Raya Kampung Lada, Rembau",
+        "latitude": 2.5548093,
+        "longitude": 102.1269065
+      },
+      {
+        "stop_id": "83000212",
+        "sequence": 53,
+        "direction": "inbound",
+        "stop_name": "Balai Polis Daerah Rembau",
+        "latitude": 2.6010303,
+        "longitude": 102.0680281
+      },
+      {
+        "stop_id": "83000211",
+        "sequence": 54,
+        "direction": "inbound",
+        "stop_name": "Asrama Sekolah Rendah Kebangsaan Tengku Besar, Tampin",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      }
+    ]
+  },
+  {
+    "route_id": "SEREMBAN_N60B",
+    "route_code": "N60B",
+    "name": "TERMINAL 1 - TAMPIN VIA SEREMBAN JAYA",
+    "stops": [
+      {
+        "stop_id": "83000211",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "Asrama Sekolah Rendah Kebangsaan Tengku Besar, Tampin",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      },
+      {
+        "stop_id": "83000212",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "Balai Polis Daerah Rembau",
+        "latitude": 2.6010303,
+        "longitude": 102.0680281
+      },
+      {
+        "stop_id": "83000213",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "Balai Raya Kampung Lada, Rembau",
+        "latitude": 2.5548093,
+        "longitude": 102.1269065
+      },
+      {
+        "stop_id": "83000068",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000214",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "Institut Kemahiran Tinggi Belia Negara (Iktbn) Chembong",
+        "latitude": 2.8077647,
+        "longitude": 101.7183941
+      },
+      {
+        "stop_id": "83000261",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "KTM Sungai Gadut",
+        "latitude": 2.6605794,
+        "longitude": 101.9962271
+      },
+      {
+        "stop_id": "83000215",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "Kampung Baru Rahang, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000216",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "Kampung Cherana Putih, Kota",
+        "latitude": 2.4773608,
+        "longitude": 102.1778699
+      },
+      {
+        "stop_id": "83000217",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "Kampung Kota, Kota",
+        "latitude": 2.7496941,
+        "longitude": 101.7864317
+      },
+      {
+        "stop_id": "83000218",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "Kampung Lada, Kota",
+        "latitude": 2.5337274,
+        "longitude": 102.1455347
+      },
+      {
+        "stop_id": "83000219",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "Kampung Senam, Rembau",
+        "latitude": 2.4937675,
+        "longitude": 102.1870967
+      },
+      {
+        "stop_id": "83000220",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "Kampung Seri Gedong, Kota",
+        "latitude": 6.1544262,
+        "longitude": 102.2309924
+      },
+      {
+        "stop_id": "83000221",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "Kampung Ulu Chuai, Rembau",
+        "latitude": 2.6098841,
+        "longitude": 102.106365
+      },
+      {
+        "stop_id": "83000223",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "Kawasan Perindustrian Chembong, Pedas",
+        "latitude": 2.6081435,
+        "longitude": 102.0718556
+      },
+      {
+        "stop_id": "83000224",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "Kawasan Perindustrian Sungai Gadut, Senawang",
+        "latitude": 2.6558564,
+        "longitude": 101.9994015
+      },
+      {
+        "stop_id": "83000225",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "Kediaman Kakitangan JKR Pedas",
+        "latitude": 3.2023922,
+        "longitude": 101.5564849
+      },
+      {
+        "stop_id": "83000226",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "Kem Pusat Latihan Khidmat Negara (Pkln) Pari Aqua Village",
+        "latitude": 2.734861,
+        "longitude": 101.82464
+      },
+      {
+        "stop_id": "83000227",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "Klinik Desa Kampung Bongek",
+        "latitude": 2.5228876,
+        "longitude": 102.173087
+      },
+      {
+        "stop_id": "83000262",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "Kompleks Pasar Awam Seremban Jaya",
+        "latitude": 2.6954349,
+        "longitude": 101.9207572
+      },
+      {
+        "stop_id": "83000228",
+        "sequence": 20,
+        "direction": "outbound",
+        "stop_name": "Ladang Ayer Belalang, Pedas",
+        "latitude": 2.6086117,
+        "longitude": 102.0673949
+      },
+      {
+        "stop_id": "83000229",
+        "sequence": 21,
+        "direction": "outbound",
+        "stop_name": "Ladang Perhentian Tinggi, Pedas",
+        "latitude": 2.7464613,
+        "longitude": 101.8379478
+      },
+      {
+        "stop_id": "83000230",
+        "sequence": 22,
+        "direction": "outbound",
+        "stop_name": "Masjid Besar Kampung Bongek, Rembau",
+        "latitude": 2.555993,
+        "longitude": 102.1330148
+      },
+      {
+        "stop_id": "83000231",
+        "sequence": 23,
+        "direction": "outbound",
+        "stop_name": "Masjid Kariah Batu 17 Chembong",
+        "latitude": 2.5951062,
+        "longitude": 102.0752788
+      },
+      {
+        "stop_id": "83000232",
+        "sequence": 24,
+        "direction": "outbound",
+        "stop_name": "Masjid Kariah Kampung Chengkau Ulu, Kota",
+        "latitude": 2.7381578,
+        "longitude": 102.1066468
+      },
+      {
+        "stop_id": "83000050",
+        "sequence": 25,
+        "direction": "outbound",
+        "stop_name": "Padang Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000234",
+        "sequence": 26,
+        "direction": "outbound",
+        "stop_name": "Pasar Awam Kota",
+        "latitude": 2.5187861,
+        "longitude": 102.1573644
+      },
+      {
+        "stop_id": "83000235",
+        "sequence": 27,
+        "direction": "outbound",
+        "stop_name": "Pegawai Perkhidmatan Veterinar Daerah Tampin",
+        "latitude": 2.7442936,
+        "longitude": 102.1583572
+      },
+      {
+        "stop_id": "83000236",
+        "sequence": 28,
+        "direction": "outbound",
+        "stop_name": "Pekan Chengkau, Rembau",
+        "latitude": 2.562931,
+        "longitude": 102.1235201
+      },
+      {
+        "stop_id": "83000237",
+        "sequence": 29,
+        "direction": "outbound",
+        "stop_name": "Rumah Rakyat Seri Kandong, Kota",
+        "latitude": 2.6585384,
+        "longitude": 101.9110908
+      },
+      {
+        "stop_id": "83000238",
+        "sequence": 30,
+        "direction": "outbound",
+        "stop_name": "Sekolah Jenis Kebangsaan (Tamil) Ladang Chembong",
+        "latitude": 2.6086117,
+        "longitude": 102.0673949
+      },
+      {
+        "stop_id": "83000239",
+        "sequence": 31,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Chengkau, Rembau",
+        "latitude": 2.5231825,
+        "longitude": 102.1566478
+      },
+      {
+        "stop_id": "83000240",
+        "sequence": 32,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Dr. Sulaiman, Tampin",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      },
+      {
+        "stop_id": "83000241",
+        "sequence": 33,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Kampung Batu, Rembau",
+        "latitude": 2.5959044,
+        "longitude": 102.077023
+      },
+      {
+        "stop_id": "83000242",
+        "sequence": 34,
+        "direction": "outbound",
+        "stop_name": "Sekolah Kebangsaan Tengku Zainun, Tampin",
+        "latitude": 2.4742701,
+        "longitude": 102.2270351
+      },
+      {
+        "stop_id": "83000243",
+        "sequence": 35,
+        "direction": "outbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Dato' Sedia Raja",
+        "latitude": 2.5959044,
+        "longitude": 102.077023
+      },
+      {
+        "stop_id": "83000244",
+        "sequence": 36,
+        "direction": "outbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Dato' Undang Haji Adnan",
+        "latitude": 2.5231825,
+        "longitude": 102.1566478
+      },
+      {
+        "stop_id": "83000263",
+        "sequence": 37,
+        "direction": "outbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Seremban Jaya",
+        "latitude": 2.8286311,
+        "longitude": 101.8958452
+      },
+      {
+        "stop_id": "83000078",
+        "sequence": 38,
+        "direction": "outbound",
+        "stop_name": "Shell Jalan Za'Aba",
+        "latitude": 2.7168573,
+        "longitude": 101.9459729
+      },
+      {
+        "stop_id": "83000245",
+        "sequence": 39,
+        "direction": "outbound",
+        "stop_name": "Taboh Naning Jaya, Kota",
+        "latitude": 2.4801417,
+        "longitude": 102.1871583
+      },
+      {
+        "stop_id": "83000246",
+        "sequence": 40,
+        "direction": "outbound",
+        "stop_name": "Taman Bukit Emas, Seremban",
+        "latitude": 2.6881986,
+        "longitude": 101.9716527
+      },
+      {
+        "stop_id": "83000247",
+        "sequence": 41,
+        "direction": "outbound",
+        "stop_name": "Taman Chembong Utama, Pedas",
+        "latitude": 2.7244714,
+        "longitude": 101.993964
+      },
+      {
+        "stop_id": "83000248",
+        "sequence": 42,
+        "direction": "outbound",
+        "stop_name": "Taman Choong Long, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000249",
+        "sequence": 43,
+        "direction": "outbound",
+        "stop_name": "Taman Dato Lela Maharaja, Rembau",
+        "latitude": 2.5912957,
+        "longitude": 102.0989113
+      },
+      {
+        "stop_id": "83000250",
+        "sequence": 44,
+        "direction": "outbound",
+        "stop_name": "Taman Gadong, Kota",
+        "latitude": 3.0340621,
+        "longitude": 101.4249469
+      },
+      {
+        "stop_id": "83000251",
+        "sequence": 45,
+        "direction": "outbound",
+        "stop_name": "Taman Rekreasi Rembau, Rembau",
+        "latitude": 2.5904538,
+        "longitude": 102.0982526
+      },
+      {
+        "stop_id": "83000252",
+        "sequence": 46,
+        "direction": "outbound",
+        "stop_name": "Taman Salam Nadiah, Kota",
+        "latitude": 3.0889934,
+        "longitude": 101.6967303
+      },
+      {
+        "stop_id": "83000264",
+        "sequence": 47,
+        "direction": "outbound",
+        "stop_name": "Taman Seremban Jaya Fasa 8, Seremban",
+        "latitude": 2.7146312,
+        "longitude": 101.9148042
+      },
+      {
+        "stop_id": "83000253",
+        "sequence": 48,
+        "direction": "outbound",
+        "stop_name": "Taman Seri Kandong, Kota",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000254",
+        "sequence": 49,
+        "direction": "outbound",
+        "stop_name": "Taman Seri Kota, Kota",
+        "latitude": 6.0937605,
+        "longitude": 100.3445608
+      },
+      {
+        "stop_id": "83000255",
+        "sequence": 50,
+        "direction": "outbound",
+        "stop_name": "Taman Tasik Tampin",
+        "latitude": 2.4785457,
+        "longitude": 102.2140324
+      },
+      {
+        "stop_id": "83000257",
+        "sequence": 51,
+        "direction": "outbound",
+        "stop_name": "Taman Woon, Tampin",
+        "latitude": 2.4773515,
+        "longitude": 102.2185559
+      },
+      {
+        "stop_id": "83000258",
+        "sequence": 52,
+        "direction": "outbound",
+        "stop_name": "Tanah Perkuburan Islam Chengkau, Rembau",
+        "latitude": 2.7159159,
+        "longitude": 102.0177187
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 53,
+        "direction": "outbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000259",
+        "sequence": 54,
+        "direction": "outbound",
+        "stop_name": "Terminal Bas Tampin",
+        "latitude": 2.4665236,
+        "longitude": 102.2302564
+      },
+      {
+        "stop_id": "83000265",
+        "sequence": 55,
+        "direction": "outbound",
+        "stop_name": "Tesco Extra Seremban Jaya",
+        "latitude": 2.7188588,
+        "longitude": 101.9405032
+      },
+      {
+        "stop_id": "83000260",
+        "sequence": 56,
+        "direction": "outbound",
+        "stop_name": "Wet World Resort Air Panas Pedas",
+        "latitude": 2.549401,
+        "longitude": 102.078997
+      },
+      {
+        "stop_id": "83000260",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "Wet World Resort Air Panas Pedas",
+        "latitude": 2.549401,
+        "longitude": 102.078997
+      },
+      {
+        "stop_id": "83000265",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "Tesco Extra Seremban Jaya",
+        "latitude": 2.7188588,
+        "longitude": 101.9405032
+      },
+      {
+        "stop_id": "83000259",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "Terminal Bas Tampin",
+        "latitude": 2.4665236,
+        "longitude": 102.2302564
+      },
+      {
+        "stop_id": "83000044",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "Terminal 1 Seremban",
+        "latitude": 2.7218405,
+        "longitude": 101.9368986
+      },
+      {
+        "stop_id": "83000258",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "Tanah Perkuburan Islam Chengkau, Rembau",
+        "latitude": 2.7159159,
+        "longitude": 102.0177187
+      },
+      {
+        "stop_id": "83000257",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "Taman Woon, Tampin",
+        "latitude": 2.4773515,
+        "longitude": 102.2185559
+      },
+      {
+        "stop_id": "83000255",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "Taman Tasik Tampin",
+        "latitude": 2.4785457,
+        "longitude": 102.2140324
+      },
+      {
+        "stop_id": "83000254",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "Taman Seri Kota, Kota",
+        "latitude": 6.0937605,
+        "longitude": 100.3445608
+      },
+      {
+        "stop_id": "83000253",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "Taman Seri Kandong, Kota",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000264",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "Taman Seremban Jaya Fasa 8, Seremban",
+        "latitude": 2.7146312,
+        "longitude": 101.9148042
+      },
+      {
+        "stop_id": "83000252",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "Taman Salam Nadiah, Kota",
+        "latitude": 3.0889934,
+        "longitude": 101.6967303
+      },
+      {
+        "stop_id": "83000251",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "Taman Rekreasi Rembau, Rembau",
+        "latitude": 2.5904538,
+        "longitude": 102.0982526
+      },
+      {
+        "stop_id": "83000250",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "Taman Gadong, Kota",
+        "latitude": 3.0340621,
+        "longitude": 101.4249469
+      },
+      {
+        "stop_id": "83000249",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "Taman Dato Lela Maharaja, Rembau",
+        "latitude": 2.5912957,
+        "longitude": 102.0989113
+      },
+      {
+        "stop_id": "83000248",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "Taman Choong Long, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000247",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "Taman Chembong Utama, Pedas",
+        "latitude": 2.7244714,
+        "longitude": 101.993964
+      },
+      {
+        "stop_id": "83000246",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "Taman Bukit Emas, Seremban",
+        "latitude": 2.6881986,
+        "longitude": 101.9716527
+      },
+      {
+        "stop_id": "83000245",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "Taboh Naning Jaya, Kota",
+        "latitude": 2.4801417,
+        "longitude": 102.1871583
+      },
+      {
+        "stop_id": "83000078",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "Shell Jalan Za'Aba",
+        "latitude": 2.7168573,
+        "longitude": 101.9459729
+      },
+      {
+        "stop_id": "83000263",
+        "sequence": 20,
+        "direction": "inbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Seremban Jaya",
+        "latitude": 2.8286311,
+        "longitude": 101.8958452
+      },
+      {
+        "stop_id": "83000244",
+        "sequence": 21,
+        "direction": "inbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Dato' Undang Haji Adnan",
+        "latitude": 2.5231825,
+        "longitude": 102.1566478
+      },
+      {
+        "stop_id": "83000243",
+        "sequence": 22,
+        "direction": "inbound",
+        "stop_name": "Sekolah Menengah Kebangsaan Dato' Sedia Raja",
+        "latitude": 2.5959044,
+        "longitude": 102.077023
+      },
+      {
+        "stop_id": "83000242",
+        "sequence": 23,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Tengku Zainun, Tampin",
+        "latitude": 2.4742701,
+        "longitude": 102.2270351
+      },
+      {
+        "stop_id": "83000241",
+        "sequence": 24,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Kampung Batu, Rembau",
+        "latitude": 2.5959044,
+        "longitude": 102.077023
+      },
+      {
+        "stop_id": "83000240",
+        "sequence": 25,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Dr. Sulaiman, Tampin",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      },
+      {
+        "stop_id": "83000239",
+        "sequence": 26,
+        "direction": "inbound",
+        "stop_name": "Sekolah Kebangsaan Chengkau, Rembau",
+        "latitude": 2.5231825,
+        "longitude": 102.1566478
+      },
+      {
+        "stop_id": "83000238",
+        "sequence": 27,
+        "direction": "inbound",
+        "stop_name": "Sekolah Jenis Kebangsaan (Tamil) Ladang Chembong",
+        "latitude": 2.6086117,
+        "longitude": 102.0673949
+      },
+      {
+        "stop_id": "83000237",
+        "sequence": 28,
+        "direction": "inbound",
+        "stop_name": "Rumah Rakyat Seri Kandong, Kota",
+        "latitude": 2.6585384,
+        "longitude": 101.9110908
+      },
+      {
+        "stop_id": "83000236",
+        "sequence": 29,
+        "direction": "inbound",
+        "stop_name": "Pekan Chengkau, Rembau",
+        "latitude": 2.562931,
+        "longitude": 102.1235201
+      },
+      {
+        "stop_id": "83000235",
+        "sequence": 30,
+        "direction": "inbound",
+        "stop_name": "Pegawai Perkhidmatan Veterinar Daerah Tampin",
+        "latitude": 2.7442936,
+        "longitude": 102.1583572
+      },
+      {
+        "stop_id": "83000234",
+        "sequence": 31,
+        "direction": "inbound",
+        "stop_name": "Pasar Awam Kota",
+        "latitude": 2.5187861,
+        "longitude": 102.1573644
+      },
+      {
+        "stop_id": "83000050",
+        "sequence": 32,
+        "direction": "inbound",
+        "stop_name": "Padang Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000232",
+        "sequence": 33,
+        "direction": "inbound",
+        "stop_name": "Masjid Kariah Kampung Chengkau Ulu, Kota",
+        "latitude": 2.7381578,
+        "longitude": 102.1066468
+      },
+      {
+        "stop_id": "83000231",
+        "sequence": 34,
+        "direction": "inbound",
+        "stop_name": "Masjid Kariah Batu 17 Chembong",
+        "latitude": 2.5951062,
+        "longitude": 102.0752788
+      },
+      {
+        "stop_id": "83000230",
+        "sequence": 35,
+        "direction": "inbound",
+        "stop_name": "Masjid Besar Kampung Bongek, Rembau",
+        "latitude": 2.555993,
+        "longitude": 102.1330148
+      },
+      {
+        "stop_id": "83000229",
+        "sequence": 36,
+        "direction": "inbound",
+        "stop_name": "Ladang Perhentian Tinggi, Pedas",
+        "latitude": 2.7464613,
+        "longitude": 101.8379478
+      },
+      {
+        "stop_id": "83000228",
+        "sequence": 37,
+        "direction": "inbound",
+        "stop_name": "Ladang Ayer Belalang, Pedas",
+        "latitude": 2.6086117,
+        "longitude": 102.0673949
+      },
+      {
+        "stop_id": "83000262",
+        "sequence": 38,
+        "direction": "inbound",
+        "stop_name": "Kompleks Pasar Awam Seremban Jaya",
+        "latitude": 2.6954349,
+        "longitude": 101.9207572
+      },
+      {
+        "stop_id": "83000227",
+        "sequence": 39,
+        "direction": "inbound",
+        "stop_name": "Klinik Desa Kampung Bongek",
+        "latitude": 2.5228876,
+        "longitude": 102.173087
+      },
+      {
+        "stop_id": "83000226",
+        "sequence": 40,
+        "direction": "inbound",
+        "stop_name": "Kem Pusat Latihan Khidmat Negara (Pkln) Pari Aqua Village",
+        "latitude": 2.734861,
+        "longitude": 101.82464
+      },
+      {
+        "stop_id": "83000225",
+        "sequence": 41,
+        "direction": "inbound",
+        "stop_name": "Kediaman Kakitangan JKR Pedas",
+        "latitude": 3.2023922,
+        "longitude": 101.5564849
+      },
+      {
+        "stop_id": "83000224",
+        "sequence": 42,
+        "direction": "inbound",
+        "stop_name": "Kawasan Perindustrian Sungai Gadut, Senawang",
+        "latitude": 2.6558564,
+        "longitude": 101.9994015
+      },
+      {
+        "stop_id": "83000223",
+        "sequence": 43,
+        "direction": "inbound",
+        "stop_name": "Kawasan Perindustrian Chembong, Pedas",
+        "latitude": 2.6081435,
+        "longitude": 102.0718556
+      },
+      {
+        "stop_id": "83000221",
+        "sequence": 44,
+        "direction": "inbound",
+        "stop_name": "Kampung Ulu Chuai, Rembau",
+        "latitude": 2.6098841,
+        "longitude": 102.106365
+      },
+      {
+        "stop_id": "83000220",
+        "sequence": 45,
+        "direction": "inbound",
+        "stop_name": "Kampung Seri Gedong, Kota",
+        "latitude": 6.1544262,
+        "longitude": 102.2309924
+      },
+      {
+        "stop_id": "83000219",
+        "sequence": 46,
+        "direction": "inbound",
+        "stop_name": "Kampung Senam, Rembau",
+        "latitude": 2.4937675,
+        "longitude": 102.1870967
+      },
+      {
+        "stop_id": "83000218",
+        "sequence": 47,
+        "direction": "inbound",
+        "stop_name": "Kampung Lada, Kota",
+        "latitude": 2.5337274,
+        "longitude": 102.1455347
+      },
+      {
+        "stop_id": "83000217",
+        "sequence": 48,
+        "direction": "inbound",
+        "stop_name": "Kampung Kota, Kota",
+        "latitude": 2.7496941,
+        "longitude": 101.7864317
+      },
+      {
+        "stop_id": "83000216",
+        "sequence": 49,
+        "direction": "inbound",
+        "stop_name": "Kampung Cherana Putih, Kota",
+        "latitude": 2.4773608,
+        "longitude": 102.1778699
+      },
+      {
+        "stop_id": "83000215",
+        "sequence": 50,
+        "direction": "inbound",
+        "stop_name": "Kampung Baru Rahang, Seremban",
+        "latitude": 2.7052284,
+        "longitude": 101.9600327
+      },
+      {
+        "stop_id": "83000261",
+        "sequence": 51,
+        "direction": "inbound",
+        "stop_name": "KTM Sungai Gadut",
+        "latitude": 2.6605794,
+        "longitude": 101.9962271
+      },
+      {
+        "stop_id": "83000214",
+        "sequence": 52,
+        "direction": "inbound",
+        "stop_name": "Institut Kemahiran Tinggi Belia Negara (Iktbn) Chembong",
+        "latitude": 2.8077647,
+        "longitude": 101.7183941
+      },
+      {
+        "stop_id": "83000068",
+        "sequence": 53,
+        "direction": "inbound",
+        "stop_name": "Dewan Perbandaran Seremban",
+        "latitude": 2.8222765,
+        "longitude": 101.7856242
+      },
+      {
+        "stop_id": "83000213",
+        "sequence": 54,
+        "direction": "inbound",
+        "stop_name": "Balai Raya Kampung Lada, Rembau",
+        "latitude": 2.5548093,
+        "longitude": 102.1269065
+      },
+      {
+        "stop_id": "83000212",
+        "sequence": 55,
+        "direction": "inbound",
+        "stop_name": "Balai Polis Daerah Rembau",
+        "latitude": 2.6010303,
+        "longitude": 102.0680281
+      },
+      {
+        "stop_id": "83000211",
+        "sequence": 56,
+        "direction": "inbound",
+        "stop_name": "Asrama Sekolah Rendah Kebangsaan Tengku Besar, Tampin",
+        "latitude": 2.4739899,
+        "longitude": 102.2198131
+      }
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+======================================================================
+Kuala Terengganu Bus Data Extraction Report
+======================================================================
+
+Total Routes: 9
+Total Stops: 263
+Total Route-Stop Associations: 663
+
+----------------------------------------------------------------------
+Routes:
+----------------------------------------------------------------------
+
+T100   T100 KUALA TERENGGANU - CITY FEEDER
+       39 stops (2 outbound, 37 inbound)
+
+T10    T10 KUALA TERENGGANU - JETI MERANG
+       88 stops (44 outbound, 44 inbound)
+
+T20    T20 KUALA TERENGGANU - PASIR PANJANG - KG. LAUT - BUKIT PAYUNG
+       78 stops (39 outbound, 39 inbound)
+
+T30    T30 KUALA TERENGGANU - CHENDERING(UiTM) - MARANG
+       52 stops (26 outbound, 26 inbound)
+
+T11A   T11A TERMINAL MBKT - BATU RAKIT (PAGI)
+       114 stops (57 outbound, 57 inbound)
+
+T11B   T11B TERMINAL MBKT - BATU RAKIT (PETANG)
+       128 stops (64 outbound, 64 inbound)
+
+T22    T22 TERMINAL MBKT - KUALA BERANG
+       50 stops (25 outbound, 25 inbound)
+
+T21    T21 TERMINAL MBKT - BUKIT PAYONG
+       56 stops (28 outbound, 28 inbound)
+
+T31    T31 TERMINAL MBKT - MARANG via KEDAI BULUH
+       58 stops (29 outbound, 29 inbound)
+
+======================================================================

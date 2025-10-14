@@ -1,0 +1,1257 @@
+[
+  {
+    "route_id": "30376",
+    "route_code": "T11B",
+    "name": "TERMINAL MBKT - BATU RAKIT (PETANG)",
+    "stops": [
+      {
+        "stop_id": "gtfs:kualaterengganu:6340",
+        "sequence": 1,
+        "direction": "outbound",
+        "stop_name": "TERMINAL MBKT",
+        "latitude": 5.33155,
+        "longitude": 103.137253
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:4138",
+        "sequence": 2,
+        "direction": "outbound",
+        "stop_name": "YAYASAN TERENGGANU",
+        "latitude": 5.3291939,
+        "longitude": 103.1386021
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6921",
+        "sequence": 3,
+        "direction": "outbound",
+        "stop_name": "STADIUM SULTAN ISMAIL NASSIRUDDIN SHAH",
+        "latitude": 5.328819,
+        "longitude": 103.139817
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6752",
+        "sequence": 4,
+        "direction": "outbound",
+        "stop_name": "MSU COLLEGE",
+        "latitude": 5.324247,
+        "longitude": 103.141578
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:4183",
+        "sequence": 5,
+        "direction": "outbound",
+        "stop_name": "Yayasan Pembangunan Keluarga",
+        "latitude": 5.3204606,
+        "longitude": 103.1424886
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6362",
+        "sequence": 6,
+        "direction": "outbound",
+        "stop_name": "OPPOSITE SMA KHAIRIAH JALAN SULTAN OMAR",
+        "latitude": 5.316356,
+        "longitude": 103.144844
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6922",
+        "sequence": 7,
+        "direction": "outbound",
+        "stop_name": "SMK KHAIRIAH JALAN SULTAN MOHAMAD",
+        "latitude": 5.316,
+        "longitude": 103.144817
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:4184",
+        "sequence": 8,
+        "direction": "outbound",
+        "stop_name": "SK Gong Kapas",
+        "latitude": 5.3141539,
+        "longitude": 103.1426689
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6849",
+        "sequence": 9,
+        "direction": "outbound",
+        "stop_name": "KOMPLEKS MAHKAMAH KUALA TERENGGANU",
+        "latitude": 5.312561,
+        "longitude": 103.136389
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6923",
+        "sequence": 10,
+        "direction": "outbound",
+        "stop_name": "MYDIN MALL KUALA TERENGGANU",
+        "latitude": 5.310178,
+        "longitude": 103.130956
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:4152",
+        "sequence": 11,
+        "direction": "outbound",
+        "stop_name": "WISMA PELADANG KUALA TERENGGANU",
+        "latitude": 5.309587,
+        "longitude": 103.129684
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6850",
+        "sequence": 12,
+        "direction": "outbound",
+        "stop_name": "PERUMAHAN POLIS PADANG HILIRAN",
+        "latitude": 5.308353,
+        "longitude": 103.127119
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6924",
+        "sequence": 13,
+        "direction": "outbound",
+        "stop_name": "SK PUSAT CHABANG TIGA",
+        "latitude": 5.3063564,
+        "longitude": 103.12112
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6366",
+        "sequence": 14,
+        "direction": "outbound",
+        "stop_name": "MASJID LAMA DURIAN BURUNG",
+        "latitude": 5.3075914,
+        "longitude": 103.109764
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6367",
+        "sequence": 15,
+        "direction": "outbound",
+        "stop_name": "MASJID AT TAQWA",
+        "latitude": 5.308195,
+        "longitude": 103.104385
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6925",
+        "sequence": 16,
+        "direction": "outbound",
+        "stop_name": "MAT LEH IKAN SEGAR/PULAU RUSA",
+        "latitude": 5.3092966,
+        "longitude": 103.09467
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6926",
+        "sequence": 17,
+        "direction": "outbound",
+        "stop_name": "JALAN BALAI POLIS MANIR",
+        "latitude": 5.310325,
+        "longitude": 103.0859
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6976",
+        "sequence": 18,
+        "direction": "outbound",
+        "stop_name": "SK MANIR",
+        "latitude": 5.310128,
+        "longitude": 103.083664
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6977",
+        "sequence": 19,
+        "direction": "outbound",
+        "stop_name": "KG MANIR 1/KG BALOH",
+        "latitude": 5.313975,
+        "longitude": 103.07603
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6978",
+        "sequence": 20,
+        "direction": "outbound",
+        "stop_name": "KG BALOH 2",
+        "latitude": 5.3168097,
+        "longitude": 103.070496
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6979",
+        "sequence": 21,
+        "direction": "outbound",
+        "stop_name": "SK KEBOR AYER",
+        "latitude": 5.318217,
+        "longitude": 103.066055
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6980",
+        "sequence": 22,
+        "direction": "outbound",
+        "stop_name": "KEBOR AYER 1",
+        "latitude": 5.321529,
+        "longitude": 103.05398
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6981",
+        "sequence": 23,
+        "direction": "outbound",
+        "stop_name": "MASJID BANGGOL PERADONG",
+        "latitude": 5.324787,
+        "longitude": 103.049736
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6982",
+        "sequence": 24,
+        "direction": "outbound",
+        "stop_name": "SURAU JERAM",
+        "latitude": 5.3283134,
+        "longitude": 103.05339
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6983",
+        "sequence": 25,
+        "direction": "outbound",
+        "stop_name": "MASJID JERAM",
+        "latitude": 5.332052,
+        "longitude": 103.05813
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6984",
+        "sequence": 26,
+        "direction": "outbound",
+        "stop_name": "TANJUNG SABTU 1",
+        "latitude": 5.339029,
+        "longitude": 103.063866
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6985",
+        "sequence": 27,
+        "direction": "outbound",
+        "stop_name": "MASJID KG TANJUNG SABTU",
+        "latitude": 5.340774,
+        "longitude": 103.06549
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6986",
+        "sequence": 28,
+        "direction": "outbound",
+        "stop_name": "JALAN KUBUR BINJAI",
+        "latitude": 5.339895,
+        "longitude": 103.07573
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6987",
+        "sequence": 29,
+        "direction": "outbound",
+        "stop_name": "MASJID TOK KU PETAI BUBUS",
+        "latitude": 5.339162,
+        "longitude": 103.07859
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6988",
+        "sequence": 30,
+        "direction": "outbound",
+        "stop_name": "KLINIK KESIHATAN PAYA DATU",
+        "latitude": 5.338335,
+        "longitude": 103.08481
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6989",
+        "sequence": 31,
+        "direction": "outbound",
+        "stop_name": "DEWAN SIVIK BULUH GADING",
+        "latitude": 5.337451,
+        "longitude": 103.08763
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6942",
+        "sequence": 32,
+        "direction": "outbound",
+        "stop_name": "PEJABAT HUTAN DAERAH KUALA TERENGGANU",
+        "latitude": 5.342253,
+        "longitude": 103.09086
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6943",
+        "sequence": 33,
+        "direction": "outbound",
+        "stop_name": "PASAR BATU ENAM",
+        "latitude": 5.346638,
+        "longitude": 103.09226
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6944",
+        "sequence": 34,
+        "direction": "outbound",
+        "stop_name": "SURAU BATU ENAM",
+        "latitude": 5.348595,
+        "longitude": 103.09265
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6945",
+        "sequence": 35,
+        "direction": "outbound",
+        "stop_name": "BANGGOL AYER LILIN",
+        "latitude": 5.3516955,
+        "longitude": 103.09312
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6380",
+        "sequence": 36,
+        "direction": "outbound",
+        "stop_name": "MYDIN GONG BADAK",
+        "latitude": 5.3552947,
+        "longitude": 103.09517
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3764",
+        "sequence": 37,
+        "direction": "outbound",
+        "stop_name": "KOLEJ VOKASIONAL WAKAF TEMBESU",
+        "latitude": 5.358457,
+        "longitude": 103.093736
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3766",
+        "sequence": 38,
+        "direction": "outbound",
+        "stop_name": "SM SAINS SULTAN MAHMUD",
+        "latitude": 5.3609059,
+        "longitude": 103.0921858
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6946",
+        "sequence": 39,
+        "direction": "outbound",
+        "stop_name": "SM TEKNIK KUALA TERENGGANU",
+        "latitude": 5.3619366,
+        "longitude": 103.09172
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3768",
+        "sequence": 40,
+        "direction": "outbound",
+        "stop_name": "PETRONAS WAKAF BARU",
+        "latitude": 5.3650767,
+        "longitude": 103.0896957
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3769",
+        "sequence": 41,
+        "direction": "outbound",
+        "stop_name": "TAMAN SRI JAYA",
+        "latitude": 5.3679921,
+        "longitude": 103.08775
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3770",
+        "sequence": 42,
+        "direction": "outbound",
+        "stop_name": "TAMAN SETIA JAYA",
+        "latitude": 5.3715408,
+        "longitude": 103.0854283
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3959",
+        "sequence": 43,
+        "direction": "outbound",
+        "stop_name": "KAMPUNG BARU GONG BADAK",
+        "latitude": 5.3757963,
+        "longitude": 103.0841237
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6948",
+        "sequence": 44,
+        "direction": "outbound",
+        "stop_name": "HADAMI REST HOUSE",
+        "latitude": 5.377767,
+        "longitude": 103.085343
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6950",
+        "sequence": 45,
+        "direction": "outbound",
+        "stop_name": "SIMPANG JALAN DAMAI",
+        "latitude": 5.378955,
+        "longitude": 103.087426
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6951",
+        "sequence": 46,
+        "direction": "outbound",
+        "stop_name": "SIMPANG PADANG GOLF",
+        "latitude": 5.3800116,
+        "longitude": 103.09192
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6953",
+        "sequence": 47,
+        "direction": "outbound",
+        "stop_name": "QUINARA",
+        "latitude": 5.380827,
+        "longitude": 103.094193
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6955",
+        "sequence": 48,
+        "direction": "outbound",
+        "stop_name": "BALAI RAYA KG PAK TIJAH",
+        "latitude": 5.3816857,
+        "longitude": 103.09625
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6956",
+        "sequence": 49,
+        "direction": "outbound",
+        "stop_name": "DEWAN SERBAGUNA KG PAK TIJAH",
+        "latitude": 5.383149,
+        "longitude": 103.10052
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6958",
+        "sequence": 50,
+        "direction": "outbound",
+        "stop_name": "TAMAN MURNI PERMAI",
+        "latitude": 5.385372,
+        "longitude": 103.10013
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6960",
+        "sequence": 51,
+        "direction": "outbound",
+        "stop_name": "SK TOK JEMBAL",
+        "latitude": 5.390666,
+        "longitude": 103.097242
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6961",
+        "sequence": 52,
+        "direction": "outbound",
+        "stop_name": "TAMAN DESA PERWIRA",
+        "latitude": 5.3930316,
+        "longitude": 103.09602
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6962",
+        "sequence": 53,
+        "direction": "outbound",
+        "stop_name": "TAMAN DESA WIRA",
+        "latitude": 5.3958335,
+        "longitude": 103.09451
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6964",
+        "sequence": 54,
+        "direction": "outbound",
+        "stop_name": "KEM PGA GONG BADAK",
+        "latitude": 5.399194,
+        "longitude": 103.092705
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6966",
+        "sequence": 55,
+        "direction": "outbound",
+        "stop_name": "UNIVERSITI MALAYSIA TERENGGANU 1",
+        "latitude": 5.4031606,
+        "longitude": 103.09036
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6967",
+        "sequence": 56,
+        "direction": "outbound",
+        "stop_name": "BULATAN KG TAK TUYU",
+        "latitude": 5.407937,
+        "longitude": 103.08494
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6968",
+        "sequence": 57,
+        "direction": "outbound",
+        "stop_name": "UNISZA A (MASUK)",
+        "latitude": 5.4093814,
+        "longitude": 103.08062
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6969",
+        "sequence": 58,
+        "direction": "outbound",
+        "stop_name": "UNISZA B (KELUAR)",
+        "latitude": 5.409402,
+        "longitude": 103.08017
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3975",
+        "sequence": 59,
+        "direction": "outbound",
+        "stop_name": "UNISZA PINTU B",
+        "latitude": 5.409111,
+        "longitude": 103.081594
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3976",
+        "sequence": 60,
+        "direction": "outbound",
+        "stop_name": "KAMPUNG GONG DATUK",
+        "latitude": 5.409608,
+        "longitude": 103.07935
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3977",
+        "sequence": 61,
+        "direction": "outbound",
+        "stop_name": "KAMPUNG GONG PAK JIN",
+        "latitude": 5.4099865,
+        "longitude": 103.077354
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3978",
+        "sequence": 62,
+        "direction": "outbound",
+        "stop_name": "KAMPUNG PADANG NENAS",
+        "latitude": 5.4127349,
+        "longitude": 103.0685383
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3979",
+        "sequence": 63,
+        "direction": "outbound",
+        "stop_name": "MASJID PADANG NENAS",
+        "latitude": 5.414397,
+        "longitude": 103.06653
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3980",
+        "sequence": 64,
+        "direction": "outbound",
+        "stop_name": "BALAI POLIS MENGABANG TELIPOT",
+        "latitude": 5.415949,
+        "longitude": 103.065411
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3981",
+        "sequence": 65,
+        "direction": "outbound",
+        "stop_name": "MRSM KUALA TERENGGANU / IPG BATU RAKIT",
+        "latitude": 5.420218,
+        "longitude": 103.062045
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3982",
+        "sequence": 66,
+        "direction": "outbound",
+        "stop_name": "SK KOMPLEKS MENGABANG TELIPOT",
+        "latitude": 5.4244691,
+        "longitude": 103.0598691
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3983",
+        "sequence": 67,
+        "direction": "outbound",
+        "stop_name": "KLINIK KESIHATAN BATU RAKIT",
+        "latitude": 5.425862,
+        "longitude": 103.058722
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3984",
+        "sequence": 68,
+        "direction": "outbound",
+        "stop_name": "TAMAN PERUMAHAN WAKAF TENGAH",
+        "latitude": 5.4295183,
+        "longitude": 103.0561542
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3985",
+        "sequence": 69,
+        "direction": "outbound",
+        "stop_name": "KAMPUNG MENGABANG TELONG 1",
+        "latitude": 5.432419,
+        "longitude": 103.05467
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3986",
+        "sequence": 70,
+        "direction": "outbound",
+        "stop_name": "KAMPUNG MENGABANG TELONG 2",
+        "latitude": 5.4361025,
+        "longitude": 103.0526757
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6974",
+        "sequence": 71,
+        "direction": "outbound",
+        "stop_name": "KAMPUNG MENGKABANG KAPAL",
+        "latitude": 5.438064,
+        "longitude": 103.05167
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3988",
+        "sequence": 72,
+        "direction": "outbound",
+        "stop_name": "TAMAN NIRWANA",
+        "latitude": 5.439974,
+        "longitude": 103.050634
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6715",
+        "sequence": 73,
+        "direction": "outbound",
+        "stop_name": "DESA KAYANGAN",
+        "latitude": 5.442533,
+        "longitude": 103.049297
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3989",
+        "sequence": 74,
+        "direction": "outbound",
+        "stop_name": "TAMAN DESA KAYANGAN",
+        "latitude": 5.4443735,
+        "longitude": 103.0482584
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3990",
+        "sequence": 75,
+        "direction": "outbound",
+        "stop_name": "KAMPUNG BATU RAKIT",
+        "latitude": 5.446629,
+        "longitude": 103.0466827
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3991",
+        "sequence": 76,
+        "direction": "outbound",
+        "stop_name": "SK BATU RAKIT",
+        "latitude": 5.4482691,
+        "longitude": 103.0456496
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6975",
+        "sequence": 77,
+        "direction": "outbound",
+        "stop_name": "PUSAT KHIDMAT MASYARAKAT ADUN BATU RAKIT",
+        "latitude": 5.449756,
+        "longitude": 103.04537
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6339",
+        "sequence": 78,
+        "direction": "outbound",
+        "stop_name": "HENTIAN BATU RAKIT",
+        "latitude": 5.450886,
+        "longitude": 103.046194
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6339",
+        "sequence": 1,
+        "direction": "inbound",
+        "stop_name": "HENTIAN BATU RAKIT",
+        "latitude": 5.450886,
+        "longitude": 103.046194
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6975",
+        "sequence": 2,
+        "direction": "inbound",
+        "stop_name": "PUSAT KHIDMAT MASYARAKAT ADUN BATU RAKIT",
+        "latitude": 5.449756,
+        "longitude": 103.04537
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3991",
+        "sequence": 3,
+        "direction": "inbound",
+        "stop_name": "SK BATU RAKIT",
+        "latitude": 5.4482691,
+        "longitude": 103.0456496
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3990",
+        "sequence": 4,
+        "direction": "inbound",
+        "stop_name": "KAMPUNG BATU RAKIT",
+        "latitude": 5.446629,
+        "longitude": 103.0466827
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3989",
+        "sequence": 5,
+        "direction": "inbound",
+        "stop_name": "TAMAN DESA KAYANGAN",
+        "latitude": 5.4443735,
+        "longitude": 103.0482584
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6715",
+        "sequence": 6,
+        "direction": "inbound",
+        "stop_name": "DESA KAYANGAN",
+        "latitude": 5.442533,
+        "longitude": 103.049297
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3988",
+        "sequence": 7,
+        "direction": "inbound",
+        "stop_name": "TAMAN NIRWANA",
+        "latitude": 5.439974,
+        "longitude": 103.050634
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6974",
+        "sequence": 8,
+        "direction": "inbound",
+        "stop_name": "KAMPUNG MENGKABANG KAPAL",
+        "latitude": 5.438064,
+        "longitude": 103.05167
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3986",
+        "sequence": 9,
+        "direction": "inbound",
+        "stop_name": "KAMPUNG MENGABANG TELONG 2",
+        "latitude": 5.4361025,
+        "longitude": 103.0526757
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3985",
+        "sequence": 10,
+        "direction": "inbound",
+        "stop_name": "KAMPUNG MENGABANG TELONG 1",
+        "latitude": 5.432419,
+        "longitude": 103.05467
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3984",
+        "sequence": 11,
+        "direction": "inbound",
+        "stop_name": "TAMAN PERUMAHAN WAKAF TENGAH",
+        "latitude": 5.4295183,
+        "longitude": 103.0561542
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3983",
+        "sequence": 12,
+        "direction": "inbound",
+        "stop_name": "KLINIK KESIHATAN BATU RAKIT",
+        "latitude": 5.425862,
+        "longitude": 103.058722
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3982",
+        "sequence": 13,
+        "direction": "inbound",
+        "stop_name": "SK KOMPLEKS MENGABANG TELIPOT",
+        "latitude": 5.4244691,
+        "longitude": 103.0598691
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3981",
+        "sequence": 14,
+        "direction": "inbound",
+        "stop_name": "MRSM KUALA TERENGGANU / IPG BATU RAKIT",
+        "latitude": 5.420218,
+        "longitude": 103.062045
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3980",
+        "sequence": 15,
+        "direction": "inbound",
+        "stop_name": "BALAI POLIS MENGABANG TELIPOT",
+        "latitude": 5.415949,
+        "longitude": 103.065411
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3979",
+        "sequence": 16,
+        "direction": "inbound",
+        "stop_name": "MASJID PADANG NENAS",
+        "latitude": 5.414397,
+        "longitude": 103.06653
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3978",
+        "sequence": 17,
+        "direction": "inbound",
+        "stop_name": "KAMPUNG PADANG NENAS",
+        "latitude": 5.4127349,
+        "longitude": 103.0685383
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3977",
+        "sequence": 18,
+        "direction": "inbound",
+        "stop_name": "KAMPUNG GONG PAK JIN",
+        "latitude": 5.4099865,
+        "longitude": 103.077354
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3976",
+        "sequence": 19,
+        "direction": "inbound",
+        "stop_name": "KAMPUNG GONG DATUK",
+        "latitude": 5.409608,
+        "longitude": 103.07935
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3975",
+        "sequence": 20,
+        "direction": "inbound",
+        "stop_name": "UNISZA PINTU B",
+        "latitude": 5.409111,
+        "longitude": 103.081594
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6969",
+        "sequence": 21,
+        "direction": "inbound",
+        "stop_name": "UNISZA B (KELUAR)",
+        "latitude": 5.409402,
+        "longitude": 103.08017
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6968",
+        "sequence": 22,
+        "direction": "inbound",
+        "stop_name": "UNISZA A (MASUK)",
+        "latitude": 5.4093814,
+        "longitude": 103.08062
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6967",
+        "sequence": 23,
+        "direction": "inbound",
+        "stop_name": "BULATAN KG TAK TUYU",
+        "latitude": 5.407937,
+        "longitude": 103.08494
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6966",
+        "sequence": 24,
+        "direction": "inbound",
+        "stop_name": "UNIVERSITI MALAYSIA TERENGGANU 1",
+        "latitude": 5.4031606,
+        "longitude": 103.09036
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6964",
+        "sequence": 25,
+        "direction": "inbound",
+        "stop_name": "KEM PGA GONG BADAK",
+        "latitude": 5.399194,
+        "longitude": 103.092705
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6962",
+        "sequence": 26,
+        "direction": "inbound",
+        "stop_name": "TAMAN DESA WIRA",
+        "latitude": 5.3958335,
+        "longitude": 103.09451
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6961",
+        "sequence": 27,
+        "direction": "inbound",
+        "stop_name": "TAMAN DESA PERWIRA",
+        "latitude": 5.3930316,
+        "longitude": 103.09602
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6960",
+        "sequence": 28,
+        "direction": "inbound",
+        "stop_name": "SK TOK JEMBAL",
+        "latitude": 5.390666,
+        "longitude": 103.097242
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6958",
+        "sequence": 29,
+        "direction": "inbound",
+        "stop_name": "TAMAN MURNI PERMAI",
+        "latitude": 5.385372,
+        "longitude": 103.10013
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6956",
+        "sequence": 30,
+        "direction": "inbound",
+        "stop_name": "DEWAN SERBAGUNA KG PAK TIJAH",
+        "latitude": 5.383149,
+        "longitude": 103.10052
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6955",
+        "sequence": 31,
+        "direction": "inbound",
+        "stop_name": "BALAI RAYA KG PAK TIJAH",
+        "latitude": 5.3816857,
+        "longitude": 103.09625
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6953",
+        "sequence": 32,
+        "direction": "inbound",
+        "stop_name": "QUINARA",
+        "latitude": 5.380827,
+        "longitude": 103.094193
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6951",
+        "sequence": 33,
+        "direction": "inbound",
+        "stop_name": "SIMPANG PADANG GOLF",
+        "latitude": 5.3800116,
+        "longitude": 103.09192
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6950",
+        "sequence": 34,
+        "direction": "inbound",
+        "stop_name": "SIMPANG JALAN DAMAI",
+        "latitude": 5.378955,
+        "longitude": 103.087426
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6948",
+        "sequence": 35,
+        "direction": "inbound",
+        "stop_name": "HADAMI REST HOUSE",
+        "latitude": 5.377767,
+        "longitude": 103.085343
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3959",
+        "sequence": 36,
+        "direction": "inbound",
+        "stop_name": "KAMPUNG BARU GONG BADAK",
+        "latitude": 5.3757963,
+        "longitude": 103.0841237
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3770",
+        "sequence": 37,
+        "direction": "inbound",
+        "stop_name": "TAMAN SETIA JAYA",
+        "latitude": 5.3715408,
+        "longitude": 103.0854283
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3769",
+        "sequence": 38,
+        "direction": "inbound",
+        "stop_name": "TAMAN SRI JAYA",
+        "latitude": 5.3679921,
+        "longitude": 103.08775
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3768",
+        "sequence": 39,
+        "direction": "inbound",
+        "stop_name": "PETRONAS WAKAF BARU",
+        "latitude": 5.3650767,
+        "longitude": 103.0896957
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6946",
+        "sequence": 40,
+        "direction": "inbound",
+        "stop_name": "SM TEKNIK KUALA TERENGGANU",
+        "latitude": 5.3619366,
+        "longitude": 103.09172
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3766",
+        "sequence": 41,
+        "direction": "inbound",
+        "stop_name": "SM SAINS SULTAN MAHMUD",
+        "latitude": 5.3609059,
+        "longitude": 103.0921858
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:3764",
+        "sequence": 42,
+        "direction": "inbound",
+        "stop_name": "KOLEJ VOKASIONAL WAKAF TEMBESU",
+        "latitude": 5.358457,
+        "longitude": 103.093736
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6380",
+        "sequence": 43,
+        "direction": "inbound",
+        "stop_name": "MYDIN GONG BADAK",
+        "latitude": 5.3552947,
+        "longitude": 103.09517
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6945",
+        "sequence": 44,
+        "direction": "inbound",
+        "stop_name": "BANGGOL AYER LILIN",
+        "latitude": 5.3516955,
+        "longitude": 103.09312
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6944",
+        "sequence": 45,
+        "direction": "inbound",
+        "stop_name": "SURAU BATU ENAM",
+        "latitude": 5.348595,
+        "longitude": 103.09265
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6943",
+        "sequence": 46,
+        "direction": "inbound",
+        "stop_name": "PASAR BATU ENAM",
+        "latitude": 5.346638,
+        "longitude": 103.09226
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6942",
+        "sequence": 47,
+        "direction": "inbound",
+        "stop_name": "PEJABAT HUTAN DAERAH KUALA TERENGGANU",
+        "latitude": 5.342253,
+        "longitude": 103.09086
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6989",
+        "sequence": 48,
+        "direction": "inbound",
+        "stop_name": "DEWAN SIVIK BULUH GADING",
+        "latitude": 5.337451,
+        "longitude": 103.08763
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6988",
+        "sequence": 49,
+        "direction": "inbound",
+        "stop_name": "KLINIK KESIHATAN PAYA DATU",
+        "latitude": 5.338335,
+        "longitude": 103.08481
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6987",
+        "sequence": 50,
+        "direction": "inbound",
+        "stop_name": "MASJID TOK KU PETAI BUBUS",
+        "latitude": 5.339162,
+        "longitude": 103.07859
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6986",
+        "sequence": 51,
+        "direction": "inbound",
+        "stop_name": "JALAN KUBUR BINJAI",
+        "latitude": 5.339895,
+        "longitude": 103.07573
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6985",
+        "sequence": 52,
+        "direction": "inbound",
+        "stop_name": "MASJID KG TANJUNG SABTU",
+        "latitude": 5.340774,
+        "longitude": 103.06549
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6984",
+        "sequence": 53,
+        "direction": "inbound",
+        "stop_name": "TANJUNG SABTU 1",
+        "latitude": 5.339029,
+        "longitude": 103.063866
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6983",
+        "sequence": 54,
+        "direction": "inbound",
+        "stop_name": "MASJID JERAM",
+        "latitude": 5.332052,
+        "longitude": 103.05813
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6982",
+        "sequence": 55,
+        "direction": "inbound",
+        "stop_name": "SURAU JERAM",
+        "latitude": 5.3283134,
+        "longitude": 103.05339
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6981",
+        "sequence": 56,
+        "direction": "inbound",
+        "stop_name": "MASJID BANGGOL PERADONG",
+        "latitude": 5.324787,
+        "longitude": 103.049736
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6980",
+        "sequence": 57,
+        "direction": "inbound",
+        "stop_name": "KEBOR AYER 1",
+        "latitude": 5.321529,
+        "longitude": 103.05398
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6979",
+        "sequence": 58,
+        "direction": "inbound",
+        "stop_name": "SK KEBOR AYER",
+        "latitude": 5.318217,
+        "longitude": 103.066055
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6978",
+        "sequence": 59,
+        "direction": "inbound",
+        "stop_name": "KG BALOH 2",
+        "latitude": 5.3168097,
+        "longitude": 103.070496
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6977",
+        "sequence": 60,
+        "direction": "inbound",
+        "stop_name": "KG MANIR 1/KG BALOH",
+        "latitude": 5.313975,
+        "longitude": 103.07603
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6976",
+        "sequence": 61,
+        "direction": "inbound",
+        "stop_name": "SK MANIR",
+        "latitude": 5.310128,
+        "longitude": 103.083664
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6926",
+        "sequence": 62,
+        "direction": "inbound",
+        "stop_name": "JALAN BALAI POLIS MANIR",
+        "latitude": 5.310325,
+        "longitude": 103.0859
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6925",
+        "sequence": 63,
+        "direction": "inbound",
+        "stop_name": "MAT LEH IKAN SEGAR/PULAU RUSA",
+        "latitude": 5.3092966,
+        "longitude": 103.09467
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6367",
+        "sequence": 64,
+        "direction": "inbound",
+        "stop_name": "MASJID AT TAQWA",
+        "latitude": 5.308195,
+        "longitude": 103.104385
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6366",
+        "sequence": 65,
+        "direction": "inbound",
+        "stop_name": "MASJID LAMA DURIAN BURUNG",
+        "latitude": 5.3075914,
+        "longitude": 103.109764
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6924",
+        "sequence": 66,
+        "direction": "inbound",
+        "stop_name": "SK PUSAT CHABANG TIGA",
+        "latitude": 5.3063564,
+        "longitude": 103.12112
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6850",
+        "sequence": 67,
+        "direction": "inbound",
+        "stop_name": "PERUMAHAN POLIS PADANG HILIRAN",
+        "latitude": 5.308353,
+        "longitude": 103.127119
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:4152",
+        "sequence": 68,
+        "direction": "inbound",
+        "stop_name": "WISMA PELADANG KUALA TERENGGANU",
+        "latitude": 5.309587,
+        "longitude": 103.129684
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6923",
+        "sequence": 69,
+        "direction": "inbound",
+        "stop_name": "MYDIN MALL KUALA TERENGGANU",
+        "latitude": 5.310178,
+        "longitude": 103.130956
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6849",
+        "sequence": 70,
+        "direction": "inbound",
+        "stop_name": "KOMPLEKS MAHKAMAH KUALA TERENGGANU",
+        "latitude": 5.312561,
+        "longitude": 103.136389
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:4184",
+        "sequence": 71,
+        "direction": "inbound",
+        "stop_name": "SK Gong Kapas",
+        "latitude": 5.3141539,
+        "longitude": 103.1426689
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6922",
+        "sequence": 72,
+        "direction": "inbound",
+        "stop_name": "SMK KHAIRIAH JALAN SULTAN MOHAMAD",
+        "latitude": 5.316,
+        "longitude": 103.144817
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6362",
+        "sequence": 73,
+        "direction": "inbound",
+        "stop_name": "OPPOSITE SMA KHAIRIAH JALAN SULTAN OMAR",
+        "latitude": 5.316356,
+        "longitude": 103.144844
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:4183",
+        "sequence": 74,
+        "direction": "inbound",
+        "stop_name": "Yayasan Pembangunan Keluarga",
+        "latitude": 5.3204606,
+        "longitude": 103.1424886
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6752",
+        "sequence": 75,
+        "direction": "inbound",
+        "stop_name": "MSU COLLEGE",
+        "latitude": 5.324247,
+        "longitude": 103.141578
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6921",
+        "sequence": 76,
+        "direction": "inbound",
+        "stop_name": "STADIUM SULTAN ISMAIL NASSIRUDDIN SHAH",
+        "latitude": 5.328819,
+        "longitude": 103.139817
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:4138",
+        "sequence": 77,
+        "direction": "inbound",
+        "stop_name": "YAYASAN TERENGGANU",
+        "latitude": 5.3291939,
+        "longitude": 103.1386021
+      },
+      {
+        "stop_id": "gtfs:kualaterengganu:6340",
+        "sequence": 78,
+        "direction": "inbound",
+        "stop_name": "TERMINAL MBKT",
+        "latitude": 5.33155,
+        "longitude": 103.137253
+      }
+    ]
+  }
+]

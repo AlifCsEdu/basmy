@@ -1,0 +1,1025 @@
+[
+  {
+    "stop_id": "S4278",
+    "name": "TERMINAL BUKIT LAGI KANGAR",
+    "latitude": 6.435254,
+    "longitude": 100.192604,
+    "routes": [
+      "R30275",
+      "R30271",
+      "R30273",
+      "R30272",
+      "R30268",
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4305",
+    "name": "KAYANGAN SQUARE KANGAR",
+    "latitude": 6.44,
+    "longitude": 100.194147,
+    "routes": [
+      "R30275",
+      "R30271",
+      "R30273",
+      "R30272",
+      "R30268",
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4306",
+    "name": "KOMPLEKS ISLAM PERLIS",
+    "latitude": 6.440983,
+    "longitude": 100.199203,
+    "routes": [
+      "R30268",
+      "R30271",
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4307",
+    "name": "PUTRA REGENCY",
+    "latitude": 6.443911,
+    "longitude": 100.203247,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S4308",
+    "name": "PEJABAT POS LAJU",
+    "latitude": 6.446517,
+    "longitude": 100.20485,
+    "routes": [
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4309",
+    "name": "TMN SENA INDAH/ TMN NORMA",
+    "latitude": 6.448314,
+    "longitude": 100.205256,
+    "routes": [
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4315",
+    "name": "HOSPITAL TUANKU FAUZIAH",
+    "latitude": 6.441297,
+    "longitude": 100.191758,
+    "routes": [
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4332",
+    "name": "TABUNG HAJI SERIAB",
+    "latitude": 6.415558,
+    "longitude": 100.183225,
+    "routes": [
+      "R30272"
+    ]
+  },
+  {
+    "stop_id": "S4334",
+    "name": "SK SERI PERLIS",
+    "latitude": 6.433622,
+    "longitude": 100.195297,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4346",
+    "name": "GIANT KANGAR cp",
+    "latitude": 6.420247,
+    "longitude": 100.198047,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4347",
+    "name": "SK RAJA SYED ALWI",
+    "latitude": 6.417725,
+    "longitude": 100.198578,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4351",
+    "name": "INSTITUT PERGURUAN",
+    "latitude": 6.430125,
+    "longitude": 100.218525,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S4352",
+    "name": "KOLEJ JURURAWAT",
+    "latitude": 6.430744,
+    "longitude": 100.224283,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S4353",
+    "name": "UNIMAP BIO PROSES",
+    "latitude": 6.437003,
+    "longitude": 100.23305,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S4354",
+    "name": "JPJ JEJAWI",
+    "latitude": 6.441164,
+    "longitude": 100.233856,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S4355",
+    "name": "SEK JEJAWI",
+    "latitude": 6.445856,
+    "longitude": 100.230211,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S4356",
+    "name": "KOMPLEKS PENYAYANG DR SITI HASMAH",
+    "latitude": 6.456167,
+    "longitude": 100.234783,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S4357",
+    "name": "NGULANG SELATAN",
+    "latitude": 6.462528,
+    "longitude": 100.239531,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S4358",
+    "name": "MASJID ISLAH",
+    "latitude": 6.482967,
+    "longitude": 100.247683,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S4359",
+    "name": "MASJID IBNU SINA PERAWAN DATO KAYAMAN",
+    "latitude": 6.495314,
+    "longitude": 100.246419,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S4401",
+    "name": "SMK DATO SHEIKH AHMAD cp",
+    "latitude": 6.439044,
+    "longitude": 100.267142,
+    "routes": [
+      "R30271",
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4411",
+    "name": "BATAS LIKU ARAU",
+    "latitude": 6.441561,
+    "longitude": 100.266189,
+    "routes": [
+      "R30271",
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4429",
+    "name": "SEK DERMA",
+    "latitude": 6.442606,
+    "longitude": 100.192178,
+    "routes": [
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4430",
+    "name": "MEGA STAR INN",
+    "latitude": 6.444794,
+    "longitude": 100.197758,
+    "routes": [
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4431",
+    "name": "SMK SYED HASSAN",
+    "latitude": 6.446172,
+    "longitude": 100.201275,
+    "routes": [
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4432",
+    "name": "TMN SENA INDAH",
+    "latitude": 6.447153,
+    "longitude": 100.204986,
+    "routes": [
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4433",
+    "name": "TMN SENA",
+    "latitude": 6.445806,
+    "longitude": 100.207822,
+    "routes": [
+      "R30271",
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4434",
+    "name": "MASJID TUN ABDUL RAZAK CP",
+    "latitude": 6.446544,
+    "longitude": 100.214253,
+    "routes": [
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4435",
+    "name": "SIMPANG TASIK MELATI",
+    "latitude": 6.446547,
+    "longitude": 100.216381,
+    "routes": [
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4436",
+    "name": "TMN PROGRESIF",
+    "latitude": 6.445883,
+    "longitude": 100.221969,
+    "routes": [
+      "R30271",
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4437",
+    "name": "UNIMAP JEJAWI/SK JEJAWI",
+    "latitude": 6.445239,
+    "longitude": 100.229769,
+    "routes": [
+      "R30271",
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4438",
+    "name": "MAJLIS PERBANDARAN KANGAR (JEJAWI)",
+    "latitude": 6.445158,
+    "longitude": 100.232303,
+    "routes": [
+      "R30271",
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4439",
+    "name": "MASJID MUHAMMADI CP",
+    "latitude": 6.445119,
+    "longitude": 100.235144,
+    "routes": [
+      "R30271",
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4440",
+    "name": "SMK SYED SIRAJUDDIN CP",
+    "latitude": 6.445203,
+    "longitude": 100.238922,
+    "routes": [
+      "R30271",
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4441",
+    "name": "ALOR LANCANG/TMN SAUJANA IDAMAN",
+    "latitude": 6.445392,
+    "longitude": 100.242606,
+    "routes": [
+      "R30271",
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4442",
+    "name": "UNIVERSITI MALAYSIA PERLIS JEJAWI KANGAR",
+    "latitude": 6.445678,
+    "longitude": 100.245042,
+    "routes": [
+      "R30271",
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4443",
+    "name": "SK SUBANG GAJAH",
+    "latitude": 6.446183,
+    "longitude": 100.250322,
+    "routes": [
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4444",
+    "name": "KG ALOR ARA",
+    "latitude": 6.446419,
+    "longitude": 100.252897,
+    "routes": [
+      "R30271",
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4461",
+    "name": "TMN MIDIN INDAH",
+    "latitude": 6.445495,
+    "longitude": 100.225299,
+    "routes": [
+      "R30275"
+    ]
+  },
+  {
+    "stop_id": "S4462",
+    "name": "KG SALANG cp",
+    "latitude": 6.460431,
+    "longitude": 100.208344,
+    "routes": [
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4463",
+    "name": "BATU 2",
+    "latitude": 6.472464,
+    "longitude": 100.212331,
+    "routes": [
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4464",
+    "name": "BATU 3 1/4",
+    "latitude": 6.475681,
+    "longitude": 100.213306,
+    "routes": [
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4465",
+    "name": "BATU 3 1/2",
+    "latitude": 6.480047,
+    "longitude": 100.214319,
+    "routes": [
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4466",
+    "name": "MASJID SIRAJUDDIN",
+    "latitude": 6.484706,
+    "longitude": 100.215369,
+    "routes": [
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4467",
+    "name": "KG PENGHULU CHOH",
+    "latitude": 6.487458,
+    "longitude": 100.216211,
+    "routes": [
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4468",
+    "name": "RTM PADANG PAUH",
+    "latitude": 6.490283,
+    "longitude": 100.217897,
+    "routes": [
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4469",
+    "name": "PADANG PAUH",
+    "latitude": 6.491625,
+    "longitude": 100.218722,
+    "routes": [
+      "R30274"
+    ]
+  },
+  {
+    "stop_id": "S4511",
+    "name": "SRJK (C) KHOO AIK cp",
+    "latitude": 6.429338,
+    "longitude": 100.196241,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4512",
+    "name": "TMN KEMAJUAN",
+    "latitude": 6.424467,
+    "longitude": 100.197219,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4513",
+    "name": "TMN SERI MEDAN/TMN CAHAYA",
+    "latitude": 6.415044,
+    "longitude": 100.199225,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4514",
+    "name": "JABATAN KESIHATAN NEGERI PERLIS cp",
+    "latitude": 6.408245,
+    "longitude": 100.200637,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4515",
+    "name": "SIMPANG TITI CHAI cp",
+    "latitude": 6.405549,
+    "longitude": 100.200837,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4516",
+    "name": "PASAR TITI CHAI cp",
+    "latitude": 6.404751,
+    "longitude": 100.201777,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4517",
+    "name": "SK UTAN AJI CP",
+    "latitude": 6.400055,
+    "longitude": 100.205172,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4518",
+    "name": "SIMPANG LORONG HAMID SAMAH",
+    "latitude": 6.390106,
+    "longitude": 100.205969,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4519",
+    "name": "KLINIK DESA KG SURAU cp",
+    "latitude": 6.384743,
+    "longitude": 100.206137,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4520",
+    "name": "DEWAN KG UJUNG BATU cp",
+    "latitude": 6.378942,
+    "longitude": 100.204361,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4521",
+    "name": "KUARI GUNUNG MEDAN",
+    "latitude": 6.386558,
+    "longitude": 100.201994,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4522",
+    "name": "SIMPANG TOK TINA ALUIH cp",
+    "latitude": 6.386118,
+    "longitude": 100.201969,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4523",
+    "name": "TMN MEDAN SEPAKAT cp",
+    "latitude": 6.396179,
+    "longitude": 100.197102,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4524",
+    "name": "SIMPANG GUNUNG MEDAN cp",
+    "latitude": 6.402121,
+    "longitude": 100.195415,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4525",
+    "name": "KG BUKIT KECHIK cp",
+    "latitude": 6.399641,
+    "longitude": 100.192201,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4526",
+    "name": "KG ALOR MARUS cp",
+    "latitude": 6.398524,
+    "longitude": 100.189998,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4527",
+    "name": "KLINIK DESA BEHOR LATEH cp",
+    "latitude": 6.396912,
+    "longitude": 100.183812,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4528",
+    "name": "SK KAYANG cp",
+    "latitude": 6.39607,
+    "longitude": 100.178811,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4529",
+    "name": "KG TITI SERONG/PERTUBUHAN PELADANG cp",
+    "latitude": 6.395317,
+    "longitude": 100.172144,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4530",
+    "name": "KRAFTANGAN MALAYSIA PERLIS cp",
+    "latitude": 6.395056,
+    "longitude": 100.168894,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4531",
+    "name": "KG TELUK BATU 5 cp",
+    "latitude": 6.392315,
+    "longitude": 100.149093,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4532",
+    "name": "SIMPANG TIGA PADANG BESAR SELATAN cp",
+    "latitude": 6.392315,
+    "longitude": 100.149093,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4533",
+    "name": "WARUNG KAK ETA",
+    "latitude": 6.392756,
+    "longitude": 100.143922,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4534",
+    "name": "TMN INDERA INDAH cp",
+    "latitude": 6.393072,
+    "longitude": 100.143114,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4535",
+    "name": "BALAI POLIS KUALA PERLIS cp",
+    "latitude": 6.393393,
+    "longitude": 100.141021,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4536",
+    "name": "SMK KUALA PERLIS cp",
+    "latitude": 6.395674,
+    "longitude": 100.13645,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4537",
+    "name": "KOMPLEKS PERNIAGAAN KUALA PERLIS",
+    "latitude": 6.395589,
+    "longitude": 100.133414,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4540",
+    "name": "PANGGUNG WAYANG",
+    "latitude": 6.400122,
+    "longitude": 100.132744,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4541",
+    "name": "PLAZA KUALA cp",
+    "latitude": 6.400488,
+    "longitude": 100.133137,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4542",
+    "name": "GERAI MAKAN TMN BUKIT KUBU",
+    "latitude": 6.4029,
+    "longitude": 100.139028,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4543",
+    "name": "TMN BUKIT KUBU",
+    "latitude": 6.405308,
+    "longitude": 100.140114,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4544",
+    "name": "UNIMAP KG WAI",
+    "latitude": 6.411525,
+    "longitude": 100.135456,
+    "routes": [
+      "R30273"
+    ]
+  },
+  {
+    "stop_id": "S4565",
+    "name": "KPJ KANGAR CP",
+    "latitude": 6.433728,
+    "longitude": 100.187464,
+    "routes": [
+      "R30272"
+    ]
+  },
+  {
+    "stop_id": "S4566",
+    "name": "KG BEHOR TEMAK",
+    "latitude": 6.427794,
+    "longitude": 100.184919,
+    "routes": [
+      "R30272"
+    ]
+  },
+  {
+    "stop_id": "S4567",
+    "name": "PERTUBUHAN PELADANG ",
+    "latitude": 6.399903,
+    "longitude": 100.182403,
+    "routes": [
+      "R30272"
+    ]
+  },
+  {
+    "stop_id": "S4568",
+    "name": "SMK SYED ALWI",
+    "latitude": 6.395089,
+    "longitude": 100.182589,
+    "routes": [
+      "R30272"
+    ]
+  },
+  {
+    "stop_id": "S4569",
+    "name": "KG BEHOR LATEH",
+    "latitude": 6.39275,
+    "longitude": 100.182681,
+    "routes": [
+      "R30272"
+    ]
+  },
+  {
+    "stop_id": "S4570",
+    "name": "KG BEHOR MALI",
+    "latitude": 6.383147,
+    "longitude": 100.183067,
+    "routes": [
+      "R30272"
+    ]
+  },
+  {
+    "stop_id": "S4571",
+    "name": "SEK AGAMA AL-ISLAHIYAH",
+    "latitude": 6.366486,
+    "longitude": 100.184211,
+    "routes": [
+      "R30272"
+    ]
+  },
+  {
+    "stop_id": "S4611",
+    "name": "MASJID AL-HIDAYAH",
+    "latitude": 6.371558,
+    "longitude": 100.183364,
+    "routes": [
+      "R30272"
+    ]
+  },
+  {
+    "stop_id": "S4612",
+    "name": " SK BEHOR MALI",
+    "latitude": 6.369731,
+    "longitude": 100.183511,
+    "routes": [
+      "R30272"
+    ]
+  },
+  {
+    "stop_id": "S4702",
+    "name": "HOTEL PUTRA REGENCY",
+    "latitude": 6.443869,
+    "longitude": 100.203289,
+    "routes": [
+      "R30274",
+      "R30271"
+    ]
+  },
+  {
+    "stop_id": "S4703",
+    "name": "MASJID REPOH ARAU",
+    "latitude": 6.446558,
+    "longitude": 100.214953,
+    "routes": [
+      "R30271"
+    ]
+  },
+  {
+    "stop_id": "S4704",
+    "name": "TMN SERI PILIHAN",
+    "latitude": 6.44645,
+    "longitude": 100.217211,
+    "routes": [
+      "R30271"
+    ]
+  },
+  {
+    "stop_id": "S4705",
+    "name": "TMN REPOH INDAH/TMN MIDIN INDAH",
+    "latitude": 6.4455,
+    "longitude": 100.225344,
+    "routes": [
+      "R30271"
+    ]
+  },
+  {
+    "stop_id": "S4706",
+    "name": "KG KUBANG GAJAH",
+    "latitude": 6.446364,
+    "longitude": 100.252314,
+    "routes": [
+      "R30271"
+    ]
+  },
+  {
+    "stop_id": "S4711",
+    "name": "SK KUBANG GAJAH",
+    "latitude": 6.446208,
+    "longitude": 100.250311,
+    "routes": [
+      "R30271"
+    ]
+  },
+  {
+    "stop_id": "S5857",
+    "name": "KPJ KANGAR",
+    "latitude": 6.440113,
+    "longitude": 100.194303,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S6044",
+    "name": "Hentian Masjid Alwi",
+    "latitude": 6.44073,
+    "longitude": 100.198747,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S6045",
+    "name": "Hentian Seberang Institut Pendidikan Guru Perlis",
+    "latitude": 6.430094,
+    "longitude": 100.218298,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S6046",
+    "name": "Hentian Puspakom Arau",
+    "latitude": 6.440824,
+    "longitude": 100.233731,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S6047",
+    "name": "Hentian Timur Sek Keb Jejawi",
+    "latitude": 6.44565,
+    "longitude": 100.230266,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S6048",
+    "name": "Hentian Simpang SRITI Al Furqan",
+    "latitude": 6.455563,
+    "longitude": 100.234416,
+    "routes": [
+      "R30268"
+    ]
+  },
+  {
+    "stop_id": "S6343",
+    "name": "TERMINAL BUKIT LAGI",
+    "latitude": 6.434569,
+    "longitude": 100.191981,
+    "routes": [
+      "R30380"
+    ]
+  },
+  {
+    "stop_id": "S6347",
+    "name": "KAYANGAN SQUARE",
+    "latitude": 6.44,
+    "longitude": 100.194147,
+    "routes": [
+      "R30380"
+    ]
+  },
+  {
+    "stop_id": "S6348",
+    "name": " HOTEL PUTRA REGENCY PERLIS",
+    "latitude": 6.443869,
+    "longitude": 100.203289,
+    "routes": [
+      "R30380"
+    ]
+  },
+  {
+    "stop_id": "S6349",
+    "name": "TMN SENA / TMN SIMPANG TIGA",
+    "latitude": 6.445828,
+    "longitude": 100.207816,
+    "routes": [
+      "R30380"
+    ]
+  },
+  {
+    "stop_id": "S6350",
+    "name": "MASJID REPOH",
+    "latitude": 6.446558,
+    "longitude": 100.214953,
+    "routes": [
+      "R30380"
+    ]
+  },
+  {
+    "stop_id": "S6351",
+    "name": "TMN REPOH INDAH / TMN MIDIN INDAH",
+    "latitude": 6.4455,
+    "longitude": 100.225344,
+    "routes": [
+      "R30380"
+    ]
+  },
+  {
+    "stop_id": "S6352",
+    "name": "MASJID MUHAMMADI",
+    "latitude": 6.445119,
+    "longitude": 100.235144,
+    "routes": [
+      "R30380"
+    ]
+  },
+  {
+    "stop_id": "S6353",
+    "name": "UNIVERSITI MALAYSIA PERLIS JEJAWI",
+    "latitude": 6.445678,
+    "longitude": 100.245042,
+    "routes": [
+      "R30380"
+    ]
+  },
+  {
+    "stop_id": "S6354",
+    "name": "SK KUBANG GAJAH / ALOR ARA",
+    "latitude": 6.446208,
+    "longitude": 100.250311,
+    "routes": [
+      "R30380"
+    ]
+  },
+  {
+    "stop_id": "S6355",
+    "name": "BATAS LIKU",
+    "latitude": 6.441561,
+    "longitude": 100.266189,
+    "routes": [
+      "R30380"
+    ]
+  },
+  {
+    "stop_id": "S6356",
+    "name": "SMK DATO SHEIKH AHMAD",
+    "latitude": 6.439044,
+    "longitude": 100.267142,
+    "routes": [
+      "R30380"
+    ]
+  }
+]

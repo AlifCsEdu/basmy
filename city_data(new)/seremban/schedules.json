@@ -1,0 +1,1297 @@
+[
+  {
+    "route_code": "N10A",
+    "title": "N10ATERMINAL 1 - BAHAU VIA JUASSEH",
+    "variants": [
+      {
+        "variant_id": "N10A",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "PAPER SEME SEE SORTS",
+            "times": [
+              "05:40",
+              "06:20",
+              "07:00",
+              "07:40",
+              "09:00",
+              "03:40",
+              "10:20",
+              "01:00",
+              "11:40",
+              "12:20",
+              "13:00",
+              "13:40",
+              "14:20",
+              "15:00",
+              "16:40",
+              "16:20",
+              "01:00",
+              "17:40",
+              "18:20",
+              "19:00",
+              "20:00",
+              "22:00"
+            ]
+          },
+          {
+            "label": "AU NE MEE",
+            "times": [
+              "05:40",
+              "06:20",
+              "07:00",
+              "07:40",
+              "09:00",
+              "09:40",
+              "10:20",
+              "11:00",
+              "11:40",
+              "02:20",
+              "12:00",
+              "13:40",
+              "14:20",
+              "15:00",
+              "15:40",
+              "16:20",
+              "17:00",
+              "17:40",
+              "18:20",
+              "19:00",
+              "20:00",
+              "22:00"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @\nBahau via Juasseh\npad eta by rent) Aa if |\nry = 3 sane / : a\n) i ° a a er |\nSA 7? — Ona - —— A\nCoe A ae arpa Ce\n© } me 2 ba a\" g 2 .\n? a ~ cathe,\n7 NES: ard eer) fm\npaper \\ “ ‘= seme see sorts ©\n‘au ne mee\nPergi Baik\n(Outbound) (Inbound)\nISNIN - AHAD\n05 40 05 40\n0620 06 20\n0700 07 00\n07 40 07 40\n08.0 08 20\n0900 0900\nD340 0940\n1020 10 20\ni100 1100\n1140 1140\n1220 220\n1300 1200\n1340 1340\n1420 1420\n15 60 15 00\n1640 15 40\n1620 16 20\n100 1700\n1740 1740\n1820 1820\n1900 1900\n2000 2000\nde 2100\n2200 2200\nBAS +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N10A\\N10A.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N10B",
+    "title": "N10BTERMINAL 1 - BAHAU VIA BATU KIKIR",
+    "variants": [
+      {
+        "variant_id": "N10B",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "ZR TTE AYE",
+            "times": [
+              "06:00",
+              "06:40",
+              "07:20",
+              "08:00",
+              "08:40",
+              "09:20",
+              "10:00",
+              "10:40",
+              "01:20",
+              "12:00",
+              "12:40",
+              "13:20",
+              "04:00",
+              "04:40",
+              "15:20",
+              "16:00",
+              "16:40",
+              "17:20",
+              "18:00",
+              "18:40",
+              "19:00",
+              "20:30",
+              "21:30",
+              "22:30"
+            ]
+          },
+          {
+            "label": "RAWA (ORN A FX",
+            "times": [
+              "06:00",
+              "06:40",
+              "07:20",
+              "08:00",
+              "08:40",
+              "09:20",
+              "10:00",
+              "10:40",
+              "01:20",
+              "12:00",
+              "12:40",
+              "13:20",
+              "04:00",
+              "04:40",
+              "15:20",
+              "16:00",
+              "16:40",
+              "17:20",
+              "18:00",
+              "18:40",
+              "00:19",
+              "20:30",
+              "21:30",
+              "22:30"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @\nBahau via Batu Kikir\nAO ai J mts ° a k |\np- - 3 sone < Noes\ny ° - = Cee\nA ) --\nwoe co re wt att ee ee OS\nS pra z - 7 - &\nPa : -\ne a eee ee ( »\nRAS a = Rao\not Ta o\nLAN N - nn\n“Ae \\ or Bis. pa\nZR tte aye\nrawa \\ ~\\ (Orn a fx\nPergi Balk\n(Outbound) (Inbound)\nISNIN - AHAD\n0600 0600\n0640 0640\n07 20 07 20\n08 00 08 00\n0840 08 40\n09 20 09 20\n10 00 10 00\n10 40 10 40\n120 120\n1200 1200\n1240 1240\n13 20 13 20\n400 400\n440 440\n15 20 15 20\n1600 1600\n1640 16 40\n17 20 17 20\n1800 1800\n18 40 18.40\n19930 1930\n20 30 20 30\n2130 2130\n2230 2230\nBAS: +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N10B\\N10B.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N30A",
+    "title": "N30ATERMINAL 1 - PORT DICKSON VIA SPRINGHILL",
+    "variants": [
+      {
+        "variant_id": "N30A",
+        "day_type": "weekday",
+        "day_line": "ISNIN AWAD",
+        "columns": [
+          {
+            "label": "A & -",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "01:00",
+              "12:00",
+              "13:00",
+              "04:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00",
+              "20:00",
+              "21:00",
+              "22:00"
+            ]
+          },
+          {
+            "label": "AR AS",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "01:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00",
+              "20:00",
+              "03:00",
+              "22:00"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @\nPort Dickson via Springhill\nD Du ya — \\ - Y —\n= mm ~ I, D we\nster td >) P i ye rere OS SRE “toe\nz : - pan A A\nAY ~ Hetvedn aM\n7 reid at a toe\nNa A P Se\noe. ae yo na\n- P apa \\ wee Sy \"\n—— wa ee) yy gh Sarg ® \\ HN si\nSN \\ ¢ { KA Na\n\\ a & -\nAr \\ as\nPergi Bahk\n(Outbound) (Inbound)\nISNIN AWAD\n06 00 06 00\n07 00 07 00\n08 00 08 00\n0900 0900\n1000 10 00\n100 100\n1200 1200\n1300 1300\n400 14.00\n1500 15 00\n1600 1600\n1700 1700\n1800 1800\n1900 1900\n20 00 20 00\n2100 5100\n2200 2200\nBAS::MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N30A\\N30A.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N30B",
+    "title": "N30BTERMINAL 1 - PORT DICKSON VIA SIMPANG SILIAU",
+    "variants": [
+      {
+        "variant_id": "N30B",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "OA SORY. SCA",
+            "times": [
+              "06:30",
+              "07:30",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "04:30",
+              "15:30",
+              "16:30",
+              "17:30",
+              "18:30",
+              "19:00",
+              "20:30",
+              "21:30"
+            ]
+          },
+          {
+            "label": "WE",
+            "times": [
+              "06:30",
+              "07:30",
+              "08:30",
+              "09:30",
+              "10:30",
+              "01:30",
+              "12:30",
+              "13:30",
+              "04:30",
+              "15:30",
+              "16:30",
+              "17:30",
+              "18:30",
+              "00:19",
+              "20:30",
+              "21:30"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @\nPort Dickson via Simpang Siliau\nD Du Tar — \\ - Y one\nmm ~ I -— Oe eo epenme\nhare nj © fos te\n; A - sau Oe OP We)\nAY - dada V/\nA \\ —— +\nPay 2a Sa SY = ea @ \\ aa\nelas igh o Sa. D. N Wa\nSERTA aL . eat 8 \\ ta\n: \\ aX = PS ee\noa \\ sory. + sca\nwe \\ =\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n06 30 06 30\n07 30 07 30\n08 30 08 30\n09 30 0930\n10 30 10 30\n1130 130\n1230 1230\n13 30 13 30\n430 430\n15 30 15 30\n16 30 16 30\n1730 1730\n18 30 1830\n19930 1930\n20 30 20 30\n2130 2130\nBAS: +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N30B\\N30B.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N31",
+    "title": "N31TERMINAL 1 - PEKAN LINGGI",
+    "variants": [
+      {
+        "variant_id": "N31",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "AD OC A NN GITE",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "01:00",
+              "12:00",
+              "13:00",
+              "04:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00",
+              "20:00",
+              "21:00"
+            ]
+          },
+          {
+            "label": "TAMPA BA MY FEE ROWED AL A OO ON V",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "01:00",
+              "12:00",
+              "13:00",
+              "04:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00",
+              "20:00",
+              "21:00"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @ Pengkalan Kempas\nvia Pekan Linggi\nPA write 7 Ne eo Aa Du Once sa\n< nt an ORO Be rape fi (\nuy - San OL . — = Noe\nwha Ta XK =e, =e - o . °\nSL a a .\n: a XX ja t \\ . Pees — y\n\\ P = N — H\nprot \\ Lf a. . See\nApe, 2 es AA\n> A Xz\n: be _ ce a \\ a zs\nyy = . - ox A \\\n°\naD oc a NN Gite :\nTampa BA my Fee rowed al a oO = \\ ON V\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n0600 0600\n0700 0700\n08 00 08 00\n0900 0900\n1000 1000\n100 100\n1200 1200\n1300 1300\n400 400\n15 00 15 00\n16 00 1600\n1700 1700\n1800 1800\n1900 1900\n20 00 20 00\n2100 2100\nBAS: +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N31\\N31.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N32",
+    "title": "N32PORT DICKSON - POLYMALL",
+    "variants": [
+      {
+        "variant_id": "N32",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "E AN",
+            "times": [
+              "06:00",
+              "06:45",
+              "07:30",
+              "08:15",
+              "09:00",
+              "09:45",
+              "10:30",
+              "12:00",
+              "12:45",
+              "13:30",
+              "15:00",
+              "15:45",
+              "16:30",
+              "18:00",
+              "19:30",
+              "20:15",
+              "21:00"
+            ]
+          },
+          {
+            "label": "LA BX) A",
+            "times": [
+              "06:00",
+              "06:45",
+              "07:30",
+              "08:15",
+              "09:00",
+              "09:45",
+              "10:30",
+              "12:00",
+              "12:45",
+              "13:30",
+              "15:00",
+              "15:45",
+              "16:30",
+              "18:00",
+              "19:30",
+              "20:15",
+              "21:00"
+            ]
+          }
+        ],
+        "raw_text": "Port Dickson ©\nPolymall\n(=k \\ 3 .\nc\nq \\\n: °\na\nF D. ° wane\ne AN\n\\\n4 x\n;\nLa Bx) A\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n0600 0600\n0645 0645\n0730 0730\n08 15 08 15\n0900 0900\n0945 0945\n10 30 10 30\n115 Wis\n1200 1200\n1245 1245\n13 30 13 30\nMis Mis\n15 00 15 00\n1545 15 45\n16 30 16 30\n715 71S\n1800 1800\nB45 B45\n1930 1930\n20 15 20 15\n2100 2100\nBAS:+MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N32\\N32.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N34",
+    "title": "N34POLYMALL - DATARAN TANJUNG DATARAN",
+    "variants": [
+      {
+        "variant_id": "N34",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "SO",
+            "times": [
+              "06:30",
+              "07:30",
+              "10:30",
+              "13:30",
+              "16:30"
+            ]
+          },
+          {
+            "label": "P",
+            "times": [
+              "06:30",
+              "07:30",
+              "10:30",
+              "13:30",
+              "16:30"
+            ]
+          }
+        ],
+        "raw_text": "Port Dickson ©\nTanjung Agas\n© Nos: i\n~ 4 =\niy es ee\neo as. >\nyay ° = -\n. 2\nvs ‘d * sa ¢ oars\niu ©, ho\nSo ; ;\np =: °\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n06 30 06 30\n0730 0730\n10 30 10 30\n13 30 13 30\n16 30 16 30\nBAS: +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N34\\N34.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N50",
+    "title": "N50TERMINAL 1 - NILAI SENTRAL VIA MANTIN",
+    "variants": [
+      {
+        "variant_id": "N50",
+        "day_type": "friday",
+        "day_line": "ISNIN - JUMAAT",
+        "columns": [
+          {
+            "label": "MA IG PAR DG",
+            "times": [
+              "06:00",
+              "06:00",
+              "06:30",
+              "06:30",
+              "07:00",
+              "07:00",
+              "07:30",
+              "07:30",
+              "08:00",
+              "08:00",
+              "08:30",
+              "08:30",
+              "09:00",
+              "09:00",
+              "10:00",
+              "10:00",
+              "01:00",
+              "01:00",
+              "12:00",
+              "12:00",
+              "13:00",
+              "13:00",
+              "06:00",
+              "06:00",
+              "07:00",
+              "07:00",
+              "08:00",
+              "08:00",
+              "09:00",
+              "09:00",
+              "10:00",
+              "10:00",
+              "11:00",
+              "01:00",
+              "12:00",
+              "12:00",
+              "13:00",
+              "13:00",
+              "14:00"
+            ]
+          },
+          {
+            "label": "SAS OH SEE X TR A MEH",
+            "times": [
+              "14:00",
+              "14:00",
+              "15:00",
+              "15:00",
+              "16:00",
+              "16:00",
+              "16:30",
+              "16:30",
+              "17:00",
+              "17:00",
+              "17:30",
+              "17:30",
+              "18:00",
+              "18:00",
+              "19:00",
+              "19:00",
+              "20:00",
+              "20:00",
+              "21:00",
+              "21:00",
+              "22:00",
+              "22:00",
+              "15:00",
+              "15:00",
+              "16:00",
+              "16:00",
+              "17:00",
+              "17:00",
+              "18:00",
+              "18:00",
+              "19:00",
+              "19:00",
+              "20:00",
+              "20:00",
+              "21:00",
+              "21:00",
+              "22:00",
+              "22:00",
+              "14:00"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @\nNilai via Mantin\nP at oe sree\n' a } os\nsean ae eo = -\nKp an ZO °\nLo Ks coe © Oo -\n—” a\npa p 8\nnd 7\n3 As\nbine P\n~_\\* Kg i\n=, fs Da a\nme fo a ow = \\\nST “ — “© D) Pen ° |\nAN O = kat ° )\nea a - Ta\n+ \\ ma Ig Par, Dg\nSas : Oh See | x tr a meh\nPergi Baik\n(Outbound) (Inbound)\nISNIN - JUMAAT\n06 00 1400 0600 1400\n06 30 15 00 06 30 15 00\n0700 1600 0700 16 00\n07 30 16 30 07 30 16 30\n08 00 1700 08 00 1700\n08 30 1730 08 30 1730\n0900 1800 0900 1800\n1000 1900 1000 1900\n100 2000 100 2000\n1200 2100 1200 2100\n1300 2200 13 00 2200\n06 00 15 00 06 00 15 00\n0700 1600 0700 1600\n0800 1700 0800 1700\n0900 1800 0900 1800\n1000 1900 1000 1900\n1100 2000 100 2000\n1200 2100 1200 2100\n1300 2200 1300 2200\n1400 1400\nBAS: +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N50\\N50.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N505",
+    "title": "N505LOOP - TERMINAL 1 - BUKIT MUTIARA",
+    "variants": [
+      {
+        "variant_id": "N505",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "PEAN F SG SS. KOR WOS SIE",
+            "times": []
+          },
+          {
+            "label": "(PUSINGAN)",
+            "times": []
+          }
+        ],
+        "raw_text": "Terminal 1 © Bukit Mutiara\n© Terminal 1 (Loop)\naires ok, G |\n° N < ° 2 9\n/ A eo So SN |\n2 en . Z ~ —\ntamat \\ DAN ° => A He\npean f Sg SS. Kor wos sie @\nPergi-Bahk\n(Pusingan)\nISNIN - AHAD\n06 00\n07 30\n0900\n10 30\n1200\n1330\n15 00\n1630\n1800\n19:30\n2100\n2230\nBAS +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N505\\N505.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N508",
+    "title": "N508LOOP - TERMINAL 1 - DESA RHU",
+    "variants": [
+      {
+        "variant_id": "N508",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "ANG CA A A D OP SI A N",
+            "times": []
+          },
+          {
+            "label": "(PUSINGAN)",
+            "times": []
+          }
+        ],
+        "raw_text": "Terminal 1@ Taman Desa Rhu\n© Terminal 1 (Loop)\n° a Y VEIN Ce\nsf ERR SZ —\nbs ails i a\nDAN ° Hn =! 1 Od:\nJe wi a the pe -\na\"! AS I EO ss ° I peN fv ses og\n/ y a Sa Laer en? re\n¢ a a a nega mae A VL H a ONS dice T\nre é- rary wee lon @ A a =o ==\nyy = St uy eo\n° S ee ber 3 ant Pa\nNa = Ve ‘NS, EBay ca f pa ¢ -\nANG ca < ‘a A D OP Si a N\nPergi-Bakk\n(Pusingan)\nISNIN - AHAD\n05 45\n0715\n0845\n10 15\n145\n1315\nMAS\n1615\n745\n15\n2045\n2215\nBAS +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N508\\N508.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N51",
+    "title": "N51NILAI SENTRAL - NILAI 3",
+    "variants": [
+      {
+        "variant_id": "N51",
+        "day_type": "friday",
+        "day_line": "ISNIN - AHAD (KECUALI JUMAAT",
+        "columns": [
+          {
+            "label": "A ARA WY",
+            "times": [
+              "06:30",
+              "07:15",
+              "07:15",
+              "08:00",
+              "08:00",
+              "08:45",
+              "08:45",
+              "09:30",
+              "09:30",
+              "10:15",
+              "10:15",
+              "01:00",
+              "11:00",
+              "11:45",
+              "01:45",
+              "12:30",
+              "12:30",
+              "13:15",
+              "13:15",
+              "04:00",
+              "04:00",
+              "06:30",
+              "06:30",
+              "07:00",
+              "07:00",
+              "07:30",
+              "07:30",
+              "08:00",
+              "08:00",
+              "08:30",
+              "08:30",
+              "09:00",
+              "09:00",
+              "09:30",
+              "09:30",
+              "10:00",
+              "10:00",
+              "10:30",
+              "10:30",
+              "11:00",
+              "11:00",
+              "11:30",
+              "00:11",
+              "12:00",
+              "12:00",
+              "12:30",
+              "12:30",
+              "13:00",
+              "13:00",
+              "13:30",
+              "13:30",
+              "04:00",
+              "04:00"
+            ]
+          },
+          {
+            "label": "P A A H",
+            "times": [
+              "06:30",
+              "15:30",
+              "15:30",
+              "16:15",
+              "16:15",
+              "17:00",
+              "17:00",
+              "07:45",
+              "07:45",
+              "18:30",
+              "18:30",
+              "19:15",
+              "19:15",
+              "20:00",
+              "20:00",
+              "20:45",
+              "20:45",
+              "21:30",
+              "21:30",
+              "22:15",
+              "22:15",
+              "04:30",
+              "04:30",
+              "15:00",
+              "15:00",
+              "15:30",
+              "15:30",
+              "16:00",
+              "16:00",
+              "16:30",
+              "16:30",
+              "17:00",
+              "17:00",
+              "07:30",
+              "17:30",
+              "18:00",
+              "18:00",
+              "18:30",
+              "18:30",
+              "19:00",
+              "19:00",
+              "19:00",
+              "06:19",
+              "20:00",
+              "20:00",
+              "20:30",
+              "20:30",
+              "21:00",
+              "21:00",
+              "21:30",
+              "21:30",
+              "22:00",
+              "22:00"
+            ]
+          }
+        ],
+        "raw_text": "Nilai Sentral ©\nNilai 3\nsion ys :\nsete Teman pee ee KN “RE Doge of\n. ray] st) AS sale\nP oF yj fen } eee\nso F™* Sees a \\ oe.\nSoe ite eee = Pera\n5 a ag AO\nA aR ain - AT na SS bars\nAN Ina OND ape Malone N\nz oot, Os.\nad) eer - \\ Sandar\n—— oe page wond RAN\nA ara wy {\n— P a a H\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD (KECUALI JUMAAT\n06 30 MAS 06 30 445\n0715 15 30 0715 15 30\n08 00 1615 0800 1615\n0845 1700 08 45 1700\n09 30 745 09:30 745\n1015 1830 1015 1830\n100 1915 1100 1915\n1145 20 00 145 20 00\n1230 20 45 1230 20 45\n13 15 2130 1315 2130\n400 2215 400 2215\n06 30 430 06 30 430\n0700 1500 0700 15 00\n0730 15 30 07 30 15 30\n08 00 1600 0800 16 00\n08 30 16 30 08 30 16 30\n0900 1700 0900 1700\n09 30 730 09 30 17:30\n10 00. 1800 10 00 1800\n10 30 18 30 10 30 1830\n1100 1900 1100 19.00\n1130 19930 1130 1930\n1200 2000 1200 2000\n1230 20 30 1230 20 30\n13 00 2100 13 00 2100\n13 30 2130 13 30 2130\n400 2200 400 2200\nBAS +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N51\\N51.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N513",
+    "title": "N513LOOP - NILAI SENTRAL - USIM",
+    "variants": [
+      {
+        "variant_id": "N513",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "PANY OS E NUE AK",
+            "times": []
+          },
+          {
+            "label": "(PUSINGAN)",
+            "times": []
+          }
+        ],
+        "raw_text": "Nilai @ USIM\n@ Nilai (Loop)\nD ya apts FE Se\nQt Octet\n: , kor YE\ng.. A ar a Sa\n° ® bs cat me\ni Pa } = of ° © gene A / Maan\n- ee J ” 4\n& - j \\ i °\nte x renee lee na\n= 4 _ ° 1 “> \\\n- aaa x i] : ey, °\n© , ;\na ° ons o~\nrs Sse sony |! ; zi\n° N\n° ad D - °\ntts jo 275: ) = °\n) o\\ eyes A Mahang Watert\n—l)~-- ‘“ /\n- Me -\n2 ee a ae rs\npany os E NUE AK > °\nPergi-Balk\n(Pusingan)\nISNIN - AHAD\n06 30\n0800\n0930\n1100\n1230\n1400\n15 30\n1700\n1830\n2000\n2130\nBAS +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N513\\N513.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N52",
+    "title": "N52TERMINAL 1 - NILAI SENTRAL VIA LABU",
+    "variants": [
+      {
+        "variant_id": "N52",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "I PA OD IME",
+            "times": [
+              "06:30",
+              "07:30",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "04:30",
+              "15:30",
+              "16:30",
+              "17:30",
+              "18:30",
+              "19:30",
+              "20:30",
+              "21:30"
+            ]
+          },
+          {
+            "label": "I A",
+            "times": [
+              "06:30",
+              "07:30",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "04:30",
+              "15:30",
+              "16:30",
+              "17:30",
+              "18:30",
+              "19:30",
+              "20:30",
+              "21:30"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @\nNilai via Labu\na wis Weta —~»—. —\nLapang toa sane Q\npnt e- wir ass)\ni Pa OD ime\n— * 9 = &\n= ~< i A\nPergi Balik\n(Outbound) (Inbound)\nISNIN - AHAD\n06 30 06 30\n0730 0730\n08 30 08 30\n0930 09 30\n10 30 10 30\n1130 1130\n1230 1230\n13 30 13 30\n430 430\n15 30 15 30\n16 30 16 30\n1730 1730\n18 30 18 30\n1930 1930\n20 30 20 30\n2130 2130\nBAS +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N52\\N52.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N53",
+    "title": "N53TERMINAL 1 - PORT DICKSON VIA RANTAU",
+    "variants": [
+      {
+        "variant_id": "N53",
+        "day_type": "friday",
+        "day_line": "ISNIN - JUMAAT",
+        "columns": [
+          {
+            "label": "A AG X AE. FIN",
+            "times": [
+              "05:45",
+              "05:45",
+              "06:30",
+              "06:30",
+              "07:00",
+              "07:00",
+              "07:30",
+              "07:30",
+              "08:00",
+              "08:00",
+              "08:30",
+              "08:30",
+              "09:00",
+              "09:00",
+              "10:00",
+              "10:00",
+              "01:00",
+              "01:00",
+              "12:00",
+              "12:00",
+              "05:45",
+              "05:45",
+              "07:00",
+              "07:00",
+              "08:00",
+              "08:00",
+              "09:00",
+              "09:00",
+              "10:00",
+              "10:00",
+              "11:00",
+              "01:00",
+              "12:00",
+              "12:00",
+              "13:00",
+              "13:00",
+              "14:00",
+              "14:00"
+            ]
+          },
+          {
+            "label": "A A - LAA",
+            "times": [
+              "13:00",
+              "13:00",
+              "14:00",
+              "14:00",
+              "15:00",
+              "15:00",
+              "16:00",
+              "16:00",
+              "17:00",
+              "17:00",
+              "18:00",
+              "18:00",
+              "19:00",
+              "19:00",
+              "20:00",
+              "20:00",
+              "21:00",
+              "21:00",
+              "22:00",
+              "22:00",
+              "15:00",
+              "15:00",
+              "16:00",
+              "16:00",
+              "17:00",
+              "17:00",
+              "18:00",
+              "18:00",
+              "19:00",
+              "19:00",
+              "20:00",
+              "20:00",
+              "21:00",
+              "21:00",
+              "22:00",
+              "22:00",
+              "15:00",
+              "15:00"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @\nPort Dickson via Rantau\nPer a Se \\ Mey - Na x we\nes en NG ang Kn\nHah - ete a NN.\nAY Py semuda NI Uv\nAN wir Eye, A\nif KAN Y Vix\nwe a x a a ah een @\nEee Cee NN Sa) Se @ \\ —\nSAT on BR > i ~ y AY\n\\ Da | X A ah rate\nSX oe we\n\\ mor \\\n° inne) NEE\n1 oe \\\na ag x: ae. fin \\\na a - laa \\\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - JUMAAT\n05 45 13 00 05 45 13 00\n06 30 14.00 06 30 1400\n0700 15 00 0700 15 00\n07 30 1600 07 30 16 00\n08 00 1700 0800 1700\n08 30 1800 08 30 18.00\n0900 1900 0900 1900\n1000 2000 1000 2000\n100 2100 100 2100\n1200 2200 1200 2200\n05 45 15 00 05 45 15 00\n0700 1600 0700 1600\n0800 1700 0800 1700\n0900 1800 0900 1800\n1000 1900 1000 1900\n1100 20 00 100 2000\n1200 2100 1200 2100\n1300 2200 1300 2200\n1400 15 00 1400 15 00\nBAS: +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N53\\N53.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N54",
+    "title": "N54TERMINAL 1 - BALAI BOMBA SEREMBAN 2",
+    "variants": [
+      {
+        "variant_id": "N54",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "X",
+            "times": [
+              "06:00",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:45",
+              "09:30",
+              "10:15",
+              "11:00",
+              "01:45",
+              "12:30",
+              "13:15",
+              "14:00",
+              "15:30",
+              "16:15",
+              "16:45",
+              "07:15",
+              "07:45",
+              "19:30",
+              "20:15",
+              "21:00",
+              "21:45"
+            ]
+          },
+          {
+            "label": "ATA X",
+            "times": [
+              "06:00",
+              "06:30",
+              "07:00",
+              "07:30",
+              "08:00",
+              "08:45",
+              "09:30",
+              "10:15",
+              "01:00",
+              "01:45",
+              "12:30",
+              "13:15",
+              "04:00",
+              "15:30",
+              "16:15",
+              "16:45",
+              "17:15",
+              "07:45",
+              "19:30",
+              "20:15",
+              "21:00",
+              "21:45"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @\nSeremban 2\nAe da Oo ost ae\npra rome RE Soh = f prey,\nN NN >\nP. Ooty mages m Padan /\n) fa x bag Kerana.\nsa to tm In Q A AS. ;\nPRA ae over “Kate ante ee\nsemen sejatan KER wt aft. °\n= x\nata x\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n0600 06 00\n06 30 06 30\n07 00 07 00\n07 30 07 30\n08 00 0800\n08 45 08 45\n0930 0930\n1015 1015\n1100 100\n145 145\n1230 1230\n1315 1315\n14.00 400\nMAS 445\n15 30 15 30\n16 15 1615\n1645 1645\n715 1715\n745 745\nB15 18.15\n1845 1B 45\n1930 1930\n20 15 2015\n2100 2100\n2145 2145\nBAS: +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N54\\N54.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N56",
+    "title": "N56TERMINAL 1 - POLITEKNIK NILAI",
+    "variants": [
+      {
+        "variant_id": "N56",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "A LA . -",
+            "times": [
+              "06:00",
+              "07:30",
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ]
+          },
+          {
+            "label": "HE SESS NO NY AAN S",
+            "times": [
+              "06:00",
+              "07:30",
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @\nPoliteknik Nilai\n= o heen\n\\ 8 Pk\nRK x i SAN\n° i ° 2 = fo\naa = 7\nPa o fs. - “4 \\ N )\nA ) ra a ° j\nA y SE a 3 oss\n/ NN NE:\nig\n> = ° - =e\n° ae a °\n° a la . -\nhe sess nO ny aan S\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n06 00 0600\n07 30 07 30\n0900 0900\n10 30 1030\n1200 1200\n1330 13 30\n15 00 1500\n1630 1630\n1800 1800\n1930 1930\n2100 2100\n2230 2230\nBAS +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N56\\N56.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N57",
+    "title": "N57NILAI SENTRAL - KLIA 2",
+    "variants": [
+      {
+        "variant_id": "N57",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "I BLE",
+            "times": [
+              "04:45",
+              "05:05",
+              "05:25",
+              "06:45",
+              "05:45",
+              "07:05",
+              "06:05",
+              "06:25",
+              "06:45",
+              "08:05",
+              "07:05",
+              "08:25",
+              "07:25",
+              "07:45",
+              "08:05",
+              "08:25",
+              "08:45",
+              "09:05",
+              "09:25",
+              "09:45",
+              "10:05",
+              "10:25",
+              "01:45",
+              "10:45",
+              "20:45",
+              "01:21",
+              "01:45",
+              "13:05",
+              "12:05",
+              "13:25",
+              "12:25",
+              "13:45",
+              "12:45",
+              "04:05",
+              "13:05",
+              "13:25",
+              "13:45",
+              "04:05"
+            ]
+          },
+          {
+            "label": "- O SME",
+            "times": [
+              "02:06",
+              "16:05",
+              "15:05",
+              "16:25",
+              "15:25",
+              "16:45",
+              "15:45",
+              "07:45",
+              "16:25",
+              "07:45",
+              "16:45",
+              "18:05",
+              "08:45",
+              "07:25",
+              "07:45",
+              "09:45",
+              "01:10",
+              "21:10",
+              "19:05",
+              "20:10",
+              "19:45",
+              "20:05",
+              "02:12",
+              "12:05",
+              "12:25",
+              "05:12",
+              "21:25",
+              "22:45",
+              "21:45",
+              "23:05",
+              "22:05",
+              "23:25",
+              "22:25",
+              "23:45",
+              "22:45",
+              "23:05",
+              "00:45",
+              "15:25"
+            ]
+          }
+        ],
+        "raw_text": "ner. Nilai @\nKLIA\n1 - = .\n{ u . ° H ° IX :\nA & e o =a / AN *\n° | - o~ 4 as =e\n° - Da -\nen\nx o, s\nne \"ua -\nena $ - P\n\\ °\nx A ss a\ni \\ Ble ]\n-——— o— sme ° = :\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n0445 M2 0605 15 45\n05 05 MAS 06 2% 1605\n05 25 1505 0645 16 25\n05 45 15 25 0705 16 45\n0605 15 45 07 25 70S\n06 25 16 0S 0745 7 2S\n0645 16 25 0805 745\n0705 1645 08 25 1805\n0725 70S 08 45 18 25\n0745 725 0905 B45\n08 05 745 09 2 1905\n08 25 1B 0S 0945 92%\n08 45 1B 25 10 05 R45\n0905 B45 10 25 2005\n0925 1905 10 45 20 2\n0945 92 105 20 45\n1005 1945 \"25 2105\n1025 2005 145 212%\n10 45 20 2% 1205 2145\n10S 20 45 1225 2205\n\"25 2105 1245 2225\n145 2125 1305 2245\n1205 2145 1325 2305\n1225 2205 1345 2325\n1245 2225 405 2345\n1305 2245 Ma 00 05\n1325 2305 MAS 00 25\n13 45 23 2% 15 0S 00 45\n405 15 25\nBAS +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N57\\N57.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N60A",
+    "title": "N60ATERMINAL 1 - TAMPIN VIA SENAWANG",
+    "variants": [
+      {
+        "variant_id": "N60A",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "R OX LAPSE",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00",
+              "20:00",
+              "21:00"
+            ]
+          },
+          {
+            "label": "SY GA X WAN FE ESTE FI YW",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "14:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00",
+              "20:00",
+              "23:00"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @\nTampin via Senawang\nXX > Si BET ~«C oe J sone\nx werent Aa \\\nDA ea Na bd ae ene Sete\nfy DAN = Sm “SAO\n\"6 ? & AN Ont es (=\nVai D L A zai\nA A\n\\ - sz. \\ Sree pico\nMo =| a aa : ( yo\nr ~ \\ ox LAPSE\nSy Ga x wan ° FE este fi yw\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n0600 0600\n07 00 0700\n0800 0800\n0900 09.00\n10 00 1000\n1100 1100\n1200 1200\n1300 1300\n1400 1400\n1500 15 00\n1600 1600\n1700 1700\n1800 18.00\n19.00 1900\n20.00 20 00\n2100 7100\n2200\nBAS +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N60A\\N60A.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N60B",
+    "title": "N60BTERMINAL 1 - TAMPIN VIA SEREMBAN JAYA",
+    "variants": [
+      {
+        "variant_id": "N60B",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "ELON NA COERCE NS ON / SOD",
+            "times": [
+              "06:30",
+              "07:30",
+              "08:30",
+              "09:30",
+              "10:30",
+              "01:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:30",
+              "19:30",
+              "20:30",
+              "21:30"
+            ]
+          },
+          {
+            "label": "SAAT A AE OS BE DA",
+            "times": [
+              "06:30",
+              "07:30",
+              "08:30",
+              "09:30",
+              "10:30",
+              "11:30",
+              "12:30",
+              "13:30",
+              "14:30",
+              "15:30",
+              "16:30",
+              "17:30",
+              "19:30",
+              "20:30",
+              "21:30"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @\nTampin via Seremban Jaya\nRAS Ku Oa a > P sae\n(Pa Nod = N\na5 +S, . an ° SE fo\n[> reer \\ - a Pei\nyi 2 4 ay\nP th - EA\nM Ban X =\n: \\ in an fs\n\" - \\ — Da.\nNES one) x AN peer NG:\nELON Na \\ coerce ns ON / Sod\nSaat A ae os \\ Be Da\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n06 30 06 30\n07 30 07 30\n08 30 08 30\n09:30 09:30\n10 30 10 30\n130 1130\n1230 1230\n1330 1330\n1430 1430\n15 30 15 30\n16 30 16 30\n1730 1730\n18 30 1B 30\n1930 1930\n20 30 20 30\n2130 2130\n2230\nBAS: MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N60B\\N60B.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N70",
+    "title": "N70TERMINAL 1 - KUALA KLAWANG & TITI",
+    "variants": [
+      {
+        "variant_id": "N70",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "WRITE OE OO A NEE",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "04:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00",
+              "20:00",
+              "21:00"
+            ]
+          },
+          {
+            "label": "' EO BEC WY APS SAY O EEE.",
+            "times": [
+              "06:00",
+              "07:00",
+              "08:00",
+              "09:00",
+              "10:00",
+              "11:00",
+              "12:00",
+              "13:00",
+              "04:00",
+              "15:00",
+              "16:00",
+              "17:00",
+              "18:00",
+              "19:00",
+              "20:00",
+              "21:00"
+            ]
+          }
+        ],
+        "raw_text": "Terminal 1 @\nKuala Klawang / Titi\nSua 9 D\nPEND , fr nn N\nsi, eal bs if =~. - \\\n\\ Ta ; : Sg nk,\n50. “Arte ; =\nLY, Sle ) esr . — a. >\nz a oe - aah Sr\n“7 \\ FP PN we win ) A ° we aaa\ni ) Paka + 2, = ce\n| IN Pena ° : :\na a & A ° a - 2\nPia — 9 > *\nSU ° Sg\nwrite oe Oo a —— nee >\n- oR NY st > ron 0 an =\n\\ > Os eae - 2 P|\n\\'¢ eo BEC wy aps Say =o eee. |\nSun 2 \\ 4 = é =\n== 1 ek L/P pat Zoo\nPergi Balik\n(Outbound) (Inbound)\nISNIN - AHAD\n0600 0600\n0700 0700\n0800 08 00\n0900 0900\n10.00 1000\n1100 1100\n1200 1200\n13 00 1300\n400 400\n15 00 1500\n16 00 1600\n1700 1700\n1800 1800\n1900 1900\n2000 2000\n2100 2100\nBAS: +MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N70\\N70.png"
+      }
+    ]
+  },
+  {
+    "route_code": "N71",
+    "title": "N71KUALA KELAWANG - KAMPUNG CHENNAH",
+    "variants": [
+      {
+        "variant_id": "N71",
+        "day_type": "daily",
+        "day_line": "ISNIN - AHAD",
+        "columns": [
+          {
+            "label": "SF FS NY",
+            "times": [
+              "07:30",
+              "08:00",
+              "13:00",
+              "13:30",
+              "17:30",
+              "18:00"
+            ]
+          },
+          {
+            "label": "A) SEE A",
+            "times": [
+              "06:00",
+              "06:30",
+              "09:00",
+              "12:00",
+              "15:00",
+              "15:30"
+            ]
+          }
+        ],
+        "raw_text": "Kuala Klawang ©\nKampung Chennah\nhed “<r rer\nrahe IL 7\n3 p {\n©,\n& / 1\nPa : ? ‘| De\n“Oo 7 se a 7 A,\nCer — J\nSF FS Ny\na) ; See a =\nDa 7 :\nPergi Bahk\n(Outbound) (Inbound)\nISNIN - AHAD\n07 30 06 00\n08 00 06 30\n1300 0900\n1330 1200\n1730 15 00\n1800 15 30\nBAS::MY SEREMBAN Untuk maklumat lanjut. sila layari bas.my",
+        "source_asset": "schedule_raw\\Seremban\\N71\\N71.png"
+      }
+    ]
+  }
+]

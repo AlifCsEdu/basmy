@@ -1,0 +1,3164 @@
+[
+  {
+    "stop_id": "gtfs:kuching:6518",
+    "name": "TERMINAL TAMAN MALIHAH",
+    "latitude": 1.547947,
+    "longitude": 110.240389,
+    "routes": [
+      "Q01"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6519",
+    "name": "TAMAN MALIHAH 1",
+    "latitude": 1.55405,
+    "longitude": 110.244936,
+    "routes": [
+      "Q01"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6520",
+    "name": "MATANG JAYA",
+    "latitude": 1.573178,
+    "longitude": 110.296775,
+    "routes": [
+      "Q01",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6521",
+    "name": "TERMINAL SAUJANA PARKING",
+    "latitude": 1.557719,
+    "longitude": 110.342517,
+    "routes": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6523",
+    "name": "EMART MATANG",
+    "latitude": 1.572653,
+    "longitude": 110.302853,
+    "routes": [
+      "Q01",
+      "Q02",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6524",
+    "name": "SATOK 1",
+    "latitude": 1.553003,
+    "longitude": 110.336086,
+    "routes": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6525",
+    "name": "SATOK 2",
+    "latitude": 1.553211,
+    "longitude": 110.333206,
+    "routes": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6526",
+    "name": "SATOK 3",
+    "latitude": 1.553467,
+    "longitude": 110.328956,
+    "routes": [
+      "Q01",
+      "Q02",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6527",
+    "name": "OPP BANGUNAN MARZUKI",
+    "latitude": 1.556814,
+    "longitude": 110.322778,
+    "routes": [
+      "Q01",
+      "Q02",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6528",
+    "name": "MAMI CENDOL",
+    "latitude": 1.559517,
+    "longitude": 110.318769,
+    "routes": [
+      "Q02"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6530",
+    "name": "PENDIDIKAN JALAN MATANG",
+    "latitude": 1.564783,
+    "longitude": 110.312733,
+    "routes": [
+      "Q01",
+      "Q02",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6533",
+    "name": "JALAN PERUPOK",
+    "latitude": 1.556067,
+    "longitude": 110.316078,
+    "routes": [
+      "Q02"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6534",
+    "name": "COPAL SATOK",
+    "latitude": 1.554181,
+    "longitude": 110.335272,
+    "routes": [
+      "Q01",
+      "Q02",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6535",
+    "name": "SEGO PRECINT 1",
+    "latitude": 1.554325,
+    "longitude": 110.332047,
+    "routes": [
+      "Q01",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6537",
+    "name": "TAMAN SEJOLI",
+    "latitude": 1.564611,
+    "longitude": 110.3215,
+    "routes": [
+      "Q01",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6539",
+    "name": "AMBANK SATOK",
+    "latitude": 1.554839,
+    "longitude": 110.338447,
+    "routes": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q05",
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6541",
+    "name": "BANGUNAN MARZUKI",
+    "latitude": 1.556761,
+    "longitude": 110.323217,
+    "routes": [
+      "Q01",
+      "Q02",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6542",
+    "name": "TAMAN HUSSEIN",
+    "latitude": 1.564244,
+    "longitude": 110.321806,
+    "routes": [
+      "Q01",
+      "Q02",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6543",
+    "name": "JALAN SEMARAK",
+    "latitude": 1.563486,
+    "longitude": 110.315975,
+    "routes": [
+      "Q01"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6544",
+    "name": "JALAN MATANG 4 EVERHYPER AUTO",
+    "latitude": 1.564503,
+    "longitude": 110.313442,
+    "routes": [
+      "Q01"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6545",
+    "name": "TAMAN DAHLIA",
+    "latitude": 1.567378,
+    "longitude": 110.310244,
+    "routes": [
+      "Q01"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6546",
+    "name": "MATANG JAYA 2",
+    "latitude": 1.573072,
+    "longitude": 110.301647,
+    "routes": [
+      "Q01",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6547",
+    "name": "TERMINAL KING CENTRE",
+    "latitude": 1.529029,
+    "longitude": 110.359371,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6548",
+    "name": "JALAN TUN JUGAH 1",
+    "latitude": 1.527889,
+    "longitude": 110.357689,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6549",
+    "name": "MATANG JAYA 1",
+    "latitude": 1.573269,
+    "longitude": 110.298839,
+    "routes": [
+      "Q01",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6550",
+    "name": "JALAN TUN JUGAH 2",
+    "latitude": 1.525183,
+    "longitude": 110.355856,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6551",
+    "name": "JLN LAKSAMANA CHENG HO 1",
+    "latitude": 1.522047,
+    "longitude": 110.351708,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6552",
+    "name": "JLN LAKSAMANA CHENG HO 2",
+    "latitude": 1.522217,
+    "longitude": 110.348328,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6553",
+    "name": "JALAN MATANG JAYA 3",
+    "latitude": 1.574228,
+    "longitude": 110.282086,
+    "routes": [
+      "Q01"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6554",
+    "name": "JLN LAKSAMANA CHENG HO 3",
+    "latitude": 1.522936,
+    "longitude": 110.344206,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6556",
+    "name": "JALAN MATANG 2 SURIA JAYA",
+    "latitude": 1.572881,
+    "longitude": 110.271072,
+    "routes": [
+      "Q01"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6558",
+    "name": "BOULEVARD",
+    "latitude": 1.507922,
+    "longitude": 110.335478,
+    "routes": [
+      "Q03",
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6559",
+    "name": "JALAN DB MUSTAPHA",
+    "latitude": 1.499489,
+    "longitude": 110.333686,
+    "routes": [
+      "Q03",
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6560",
+    "name": "SRBCH BATU 4 1/2",
+    "latitude": 1.502053,
+    "longitude": 110.332778,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6561",
+    "name": "JLN DA KALONG NINGKAN 1",
+    "latitude": 1.505953,
+    "longitude": 110.333433,
+    "routes": [
+      "Q03",
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6562",
+    "name": "JLN DA KALONG NINGKAN 2",
+    "latitude": 1.507883,
+    "longitude": 110.333664,
+    "routes": [
+      "Q03",
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6563",
+    "name": "JLN DA KALONG NINGKAN 3",
+    "latitude": 1.514878,
+    "longitude": 110.333564,
+    "routes": [
+      "Q03",
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6564",
+    "name": "JALAN MATANG 1 TAMAN MAKMUR",
+    "latitude": 1.573403,
+    "longitude": 110.269025,
+    "routes": [
+      "Q01"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6566",
+    "name": "JLN TAZA (OPP BELIA SUKAN)",
+    "latitude": 1.539211,
+    "longitude": 110.337172,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6567",
+    "name": "SM SAINS",
+    "latitude": 1.567528,
+    "longitude": 110.257972,
+    "routes": [
+      "Q01"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6568",
+    "name": "JLN TAZA (OPP SGH)",
+    "latitude": 1.543331,
+    "longitude": 110.337356,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6569",
+    "name": "TAMAN MALIHAH 4",
+    "latitude": 1.554622,
+    "longitude": 110.255461,
+    "routes": [
+      "Q01"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6570",
+    "name": "JLN TAZA (KEK LAPIS WARISAN)",
+    "latitude": 1.546672,
+    "longitude": 110.337494,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6571",
+    "name": "JLN TAZA (OPP BADARUDDIN)",
+    "latitude": 1.550458,
+    "longitude": 110.337617,
+    "routes": [
+      "Q03",
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6572",
+    "name": "TAMAN MALIHAH 3",
+    "latitude": 1.555022,
+    "longitude": 110.249097,
+    "routes": [
+      "Q01"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6574",
+    "name": "OPP TAMAN MALIHAH 2",
+    "latitude": 1.554058,
+    "longitude": 110.244703,
+    "routes": [
+      "Q01"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6577",
+    "name": "JALAN POH KWONG",
+    "latitude": 1.546728,
+    "longitude": 110.323856,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6578",
+    "name": "POH KWONG PARK",
+    "latitude": 1.54075,
+    "longitude": 110.328353,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6579",
+    "name": "JALAN BATU KAWA RPR",
+    "latitude": 1.515306,
+    "longitude": 110.318142,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6580",
+    "name": "OPPOSITE LAVIZO",
+    "latitude": 1.519139,
+    "longitude": 110.329281,
+    "routes": [
+      "Q03",
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6581",
+    "name": "SUNNY HILL",
+    "latitude": 1.521283,
+    "longitude": 110.3352,
+    "routes": [
+      "Q03",
+      "Q06",
+      "Q07",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6582",
+    "name": "OPPOSITE TIMBERLAND",
+    "latitude": 1.522656,
+    "longitude": 110.338933,
+    "routes": [
+      "Q03",
+      "Q06",
+      "Q07",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6583",
+    "name": "JALAN ROCK 1",
+    "latitude": 1.526917,
+    "longitude": 110.341222,
+    "routes": [
+      "Q03",
+      "Q06",
+      "Q07",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6584",
+    "name": "JALAN ROCK 2",
+    "latitude": 1.531556,
+    "longitude": 110.341767,
+    "routes": [
+      "Q06",
+      "Q07",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6585",
+    "name": "JALAN ROCK 3",
+    "latitude": 1.534222,
+    "longitude": 110.341314,
+    "routes": [
+      "Q03",
+      "Q06",
+      "Q07",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6586",
+    "name": "TM BATU LINTANG",
+    "latitude": 1.534631,
+    "longitude": 110.345392,
+    "routes": [
+      "Q03",
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6587",
+    "name": "OPP KUCHING WATER BOARD",
+    "latitude": 1.535392,
+    "longitude": 110.348669,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6588",
+    "name": "SHELL BATU LINTANG",
+    "latitude": 1.540011,
+    "longitude": 110.353414,
+    "routes": [
+      "Q03",
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6589",
+    "name": "THE SPRING KUCHING",
+    "latitude": 1.536758,
+    "longitude": 110.356328,
+    "routes": [
+      "Q03",
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6590",
+    "name": "BANGUNAN SULTAN ISKANDAR",
+    "latitude": 1.5320537,
+    "longitude": 110.3587649,
+    "routes": [
+      "Q03",
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6591",
+    "name": "WATERFRONT 1",
+    "latitude": 1.560269,
+    "longitude": 110.344997,
+    "routes": [
+      "Q04",
+      "Q09",
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6592",
+    "name": "WATERFRONT 2",
+    "latitude": 1.557758,
+    "longitude": 110.348589,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6593",
+    "name": "WATERFRONT 3",
+    "latitude": 1.558278,
+    "longitude": 110.351192,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6595",
+    "name": "JALAN ABELL",
+    "latitude": 1.556958,
+    "longitude": 110.355125,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6596",
+    "name": "PADUNGAN 1 OB",
+    "latitude": 1.552528,
+    "longitude": 110.3616,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6597",
+    "name": "PADUNGAN 2",
+    "latitude": 1.552317,
+    "longitude": 110.363881,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6598",
+    "name": "PADUNGAN 3",
+    "latitude": 1.550658,
+    "longitude": 110.367503,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6603",
+    "name": "DEMAK 1",
+    "latitude": 1.580964,
+    "longitude": 110.381178,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6604",
+    "name": "DEMAK 2",
+    "latitude": 1.581317,
+    "longitude": 110.387108,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6605",
+    "name": "PASAR DEMAK LAUT",
+    "latitude": 1.586806,
+    "longitude": 110.418003,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6606",
+    "name": "BAKO 2",
+    "latitude": 1.586867,
+    "longitude": 110.425722,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6607",
+    "name": "BAKO 3",
+    "latitude": 1.588806,
+    "longitude": 110.429178,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6608",
+    "name": "BAKO 4",
+    "latitude": 1.594389,
+    "longitude": 110.438339,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6610",
+    "name": "SMK BAKO",
+    "latitude": 1.645253,
+    "longitude": 110.448872,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6611",
+    "name": "KAMPUNG BAKO 1",
+    "latitude": 1.656953,
+    "longitude": 110.439689,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6613",
+    "name": "TERMINAL BAKO",
+    "latitude": 1.6633,
+    "longitude": 110.431564,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6614",
+    "name": "PCC DEMAK",
+    "latitude": 1.5913,
+    "longitude": 110.434075,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6619",
+    "name": "JALAN BAKO 1",
+    "latitude": 1.642556,
+    "longitude": 110.45505,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6620",
+    "name": "JALAN BAKO 2",
+    "latitude": 1.621658,
+    "longitude": 110.445103,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6621",
+    "name": "JALAN BAKO 3",
+    "latitude": 1.598425,
+    "longitude": 110.441414,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6622",
+    "name": "JALAN BAKO 4",
+    "latitude": 1.593072,
+    "longitude": 110.437147,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6623",
+    "name": "JALAN BAKO 5",
+    "latitude": 1.587944,
+    "longitude": 110.428233,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6624",
+    "name": "JALAN BAKO 6",
+    "latitude": 1.5866,
+    "longitude": 110.425872,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6625",
+    "name": "JALAN DEMAK 1",
+    "latitude": 1.587308,
+    "longitude": 110.410944,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6626",
+    "name": "JALAN DEMAK 2",
+    "latitude": 1.581064,
+    "longitude": 110.387414,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6627",
+    "name": "JALAN DEMAK 3",
+    "latitude": 1.580722,
+    "longitude": 110.382053,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6628",
+    "name": "SMK TUN ABANG HJ OPENG",
+    "latitude": 1.572478,
+    "longitude": 110.362564,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6629",
+    "name": "JALAN KWONG LEE BANK",
+    "latitude": 1.554106,
+    "longitude": 110.381253,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6630",
+    "name": "JLN PENDING 1 IB",
+    "latitude": 1.549517,
+    "longitude": 110.379197,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6631",
+    "name": "JLN PENDING 2 IB",
+    "latitude": 1.548658,
+    "longitude": 110.376061,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6632",
+    "name": "JLN PENDING 3 IB",
+    "latitude": 1.549706,
+    "longitude": 110.374222,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6633",
+    "name": "JLN PENDING 4 IB",
+    "latitude": 1.549647,
+    "longitude": 110.370869,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6634",
+    "name": "JLN PADUNGAN 1 IB",
+    "latitude": 1.550033,
+    "longitude": 110.367514,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6635",
+    "name": "JLN PADUNGAN 2 IB",
+    "latitude": 1.552314,
+    "longitude": 110.362097,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6636",
+    "name": "RIVERSIDE MAJESTIC HOTEL",
+    "latitude": 1.558186,
+    "longitude": 110.351792,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6638",
+    "name": "HERITAGE GARDEN",
+    "latitude": 1.560731,
+    "longitude": 110.321789,
+    "routes": [
+      "Q01",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6639",
+    "name": "SMK PETRAJAYA",
+    "latitude": 1.565642,
+    "longitude": 110.318608,
+    "routes": [
+      "Q01",
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6641",
+    "name": "JALAN MATANG 1",
+    "latitude": 1.576872,
+    "longitude": 110.254922,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6642",
+    "name": "JALAN MATANG 2",
+    "latitude": 1.577931,
+    "longitude": 110.25085,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6643",
+    "name": "JALAN MATANG 3",
+    "latitude": 1.582456,
+    "longitude": 110.23395,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6644",
+    "name": "JALAN MATANG 4",
+    "latitude": 1.601297,
+    "longitude": 110.224761,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6645",
+    "name": "HENTIAN SMKA MATANG",
+    "latitude": 1.635117,
+    "longitude": 110.195592,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6646",
+    "name": "POLITEKNIK KCH",
+    "latitude": 1.629342,
+    "longitude": 110.195694,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6647",
+    "name": "FAMILY PARK",
+    "latitude": 1.614575,
+    "longitude": 110.200719,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6648",
+    "name": "KPG SUNGAI AGAS BARU",
+    "latitude": 1.611833,
+    "longitude": 110.209106,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6649",
+    "name": "TAMAN JUBLEE MAS",
+    "latitude": 1.608289,
+    "longitude": 110.2244,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6650",
+    "name": "KPG MATANG LOT",
+    "latitude": 1.596683,
+    "longitude": 110.225919,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6651",
+    "name": "BATU 10 KPG MATANG",
+    "latitude": 1.593342,
+    "longitude": 110.226394,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6652",
+    "name": "LORONG KPG MATANG 2",
+    "latitude": 1.585019,
+    "longitude": 110.2264,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6653",
+    "name": "BATU 9 - TAMAN SRI JAYA",
+    "latitude": 1.582867,
+    "longitude": 110.233111,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6654",
+    "name": "KOLEJ VOKASIONAL MATANG",
+    "latitude": 1.581917,
+    "longitude": 110.236714,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6655",
+    "name": "BATU 8 - TAMAN GEMILANG",
+    "latitude": 1.580039,
+    "longitude": 110.243447,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6656",
+    "name": "SJK CHUNG HUA BATU 7",
+    "latitude": 1.576753,
+    "longitude": 110.255958,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6657",
+    "name": "TAMAN MATANG VILLA",
+    "latitude": 1.573531,
+    "longitude": 110.268847,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6658",
+    "name": "TAMAN SURIA JAYA",
+    "latitude": 1.572908,
+    "longitude": 110.271108,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6659",
+    "name": "BATU 5 - TAMAN DAHLIA",
+    "latitude": 1.574244,
+    "longitude": 110.282133,
+    "routes": [
+      "Q05"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6661",
+    "name": "KAMPUNG BENUK",
+    "latitude": 1.308353,
+    "longitude": 110.293608,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6663",
+    "name": "KAMPUNG PUNAU",
+    "latitude": 1.342944,
+    "longitude": 110.307922,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6664",
+    "name": "OPP SJKCH BATU 15",
+    "latitude": 1.360181,
+    "longitude": 110.319147,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6665",
+    "name": "PULAPOL KCH",
+    "latitude": 1.364481,
+    "longitude": 110.321306,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6666",
+    "name": "SEMENGGOH NATIONAL PARK",
+    "latitude": 1.400278,
+    "longitude": 110.324917,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6667",
+    "name": "KAMPUNG SRI ARJUNA",
+    "latitude": 1.413794,
+    "longitude": 110.325503,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6668",
+    "name": "ST ANN CHURCH",
+    "latitude": 1.422133,
+    "longitude": 110.325428,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6669",
+    "name": "SJKCH BATU 10",
+    "latitude": 1.424997,
+    "longitude": 110.326161,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6670",
+    "name": "MPP",
+    "latitude": 1.427319,
+    "longitude": 110.326336,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6671",
+    "name": "OPP OPEN UNIVERSITY MALAYSIA",
+    "latitude": 1.438856,
+    "longitude": 110.328022,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6672",
+    "name": "SMK WIRA PENRISSEN",
+    "latitude": 1.448419,
+    "longitude": 110.327614,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6673",
+    "name": "KEM PENRISSEN",
+    "latitude": 1.457061,
+    "longitude": 110.324961,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6674",
+    "name": "KOTA SENTOSA",
+    "latitude": 1.464697,
+    "longitude": 110.327664,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6675",
+    "name": "BORNEO HOUSE MUSEUM",
+    "latitude": 1.470078,
+    "longitude": 110.328278,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6676",
+    "name": "EVERWIN KOTA SENTOSA",
+    "latitude": 1.476083,
+    "longitude": 110.330283,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6677",
+    "name": "OPP KCH SENTRAL",
+    "latitude": 1.482231,
+    "longitude": 110.330986,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6678",
+    "name": "SK HARDWARE",
+    "latitude": 1.491278,
+    "longitude": 110.330506,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6679",
+    "name": "SIMPANG SEMABA",
+    "latitude": 1.494578,
+    "longitude": 110.331142,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6680",
+    "name": "SJKCH BATU 4 1/2",
+    "latitude": 1.502,
+    "longitude": 110.332792,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6684",
+    "name": "JALAN RR (TMC)",
+    "latitude": 1.521889,
+    "longitude": 110.338108,
+    "routes": [
+      "Q03",
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6688",
+    "name": "KOZI SQUARE",
+    "latitude": 1.540884,
+    "longitude": 110.341255,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6689",
+    "name": "SGH",
+    "latitude": 1.542892,
+    "longitude": 110.341134,
+    "routes": [
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6690",
+    "name": "BADARUDDIN",
+    "latitude": 1.549569,
+    "longitude": 110.341292,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6691",
+    "name": "TM JALAN WERE",
+    "latitude": 1.552194,
+    "longitude": 110.341953,
+    "routes": [
+      "Q06",
+      "Q08",
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6692",
+    "name": "ST TERESA",
+    "latitude": 1.552083,
+    "longitude": 110.342097,
+    "routes": [
+      "Q06",
+      "Q08",
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6693",
+    "name": "JALAN TAHO 1",
+    "latitude": 1.547519,
+    "longitude": 110.341664,
+    "routes": [
+      "Q06",
+      "Q08",
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6695",
+    "name": "OPP LORENZO",
+    "latitude": 1.538319,
+    "longitude": 110.341311,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6696",
+    "name": "JALAN ROCK ROAD 1",
+    "latitude": 1.534833,
+    "longitude": 110.341264,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6697",
+    "name": "JALAN ROCK ROAD 2",
+    "latitude": 1.530931,
+    "longitude": 110.341792,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6698",
+    "name": "JALAN ROCK ROAD 3",
+    "latitude": 1.526972,
+    "longitude": 110.341464,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6699",
+    "name": "JALAN DATUK TAWI SLI",
+    "latitude": 1.514883,
+    "longitude": 110.335928,
+    "routes": [
+      "Q03",
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6702",
+    "name": "FARLEY KCH",
+    "latitude": 1.484703,
+    "longitude": 110.331497,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6703",
+    "name": "BATU 7 MARKET",
+    "latitude": 1.470811,
+    "longitude": 110.330611,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6704",
+    "name": "JLN PENRISSEN 1",
+    "latitude": 1.467556,
+    "longitude": 110.328639,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6705",
+    "name": "OPP SMK WIRA PENRISSEN",
+    "latitude": 1.44955,
+    "longitude": 110.327308,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6706",
+    "name": "OUM",
+    "latitude": 1.439519,
+    "longitude": 110.329206,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6707",
+    "name": "JALAN PENRISSEN 2",
+    "latitude": 1.432878,
+    "longitude": 110.328536,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6708",
+    "name": "KOTA PADAWAN 1",
+    "latitude": 1.427011,
+    "longitude": 110.326464,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6709",
+    "name": "OPP SJKCH BATU 10",
+    "latitude": 1.424886,
+    "longitude": 110.326442,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6710",
+    "name": "OPP ST ANN CHURCH",
+    "latitude": 1.422139,
+    "longitude": 110.325586,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6711",
+    "name": "OPP RCBM HOSPITAL",
+    "latitude": 1.388925,
+    "longitude": 110.323581,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6712",
+    "name": "JLN BORNEO HEIGHTS",
+    "latitude": 1.352653,
+    "longitude": 110.313064,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6713",
+    "name": "BUNG BARAU",
+    "latitude": 1.310689,
+    "longitude": 110.293239,
+    "routes": [
+      "Q06"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6716",
+    "name": "BALAI POLIS BADARUDDIN",
+    "latitude": 1.550433,
+    "longitude": 110.337872,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6717",
+    "name": "JALAN TAZA 1",
+    "latitude": 1.547797,
+    "longitude": 110.337769,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6718",
+    "name": "JALAN TAZA 2",
+    "latitude": 1.539456,
+    "longitude": 110.337372,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6719",
+    "name": "JALAN TAZA 3",
+    "latitude": 1.536297,
+    "longitude": 110.337225,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6720",
+    "name": "PASAR BATU 3",
+    "latitude": 1.534531,
+    "longitude": 110.337064,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6721",
+    "name": "JALAN BATU KAWA 1",
+    "latitude": 1.518653,
+    "longitude": 110.328433,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6722",
+    "name": "JALAN BATU KAWA 2",
+    "latitude": 1.516872,
+    "longitude": 110.323336,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6723",
+    "name": "JALAN BATU KAWA 3",
+    "latitude": 1.514883,
+    "longitude": 110.317494,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6724",
+    "name": "JALAN BATU KAWA 4 MJC",
+    "latitude": 1.512756,
+    "longitude": 110.310881,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6725",
+    "name": "JALAN BATU KAWA 5",
+    "latitude": 1.509467,
+    "longitude": 110.301044,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6726",
+    "name": "JALAN BATU KAWA 6",
+    "latitude": 1.507825,
+    "longitude": 110.295728,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6727",
+    "name": "JALAN SEMABA 1",
+    "latitude": 1.491728,
+    "longitude": 110.294158,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6728",
+    "name": "SIMPANG TAMAN BOULDER BUILT",
+    "latitude": 1.460944,
+    "longitude": 110.290783,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6729",
+    "name": "TERMINAL BAS BAU",
+    "latitude": 1.417972,
+    "longitude": 110.154792,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6730",
+    "name": "PASAR BAU",
+    "latitude": 1.415356,
+    "longitude": 110.155689,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6735",
+    "name": "SK ST STEPHEN",
+    "latitude": 1.414561,
+    "longitude": 110.158417,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6736",
+    "name": "TAMAN INDAH",
+    "latitude": 1.421136,
+    "longitude": 110.170694,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6737",
+    "name": "JALAN KUCHING BAU 1",
+    "latitude": 1.421817,
+    "longitude": 110.182797,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6738",
+    "name": "SJK CHUNG HUA PAKU",
+    "latitude": 1.422189,
+    "longitude": 110.189231,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6739",
+    "name": "OPPOSITE SMK PAKU",
+    "latitude": 1.427542,
+    "longitude": 110.192956,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6740",
+    "name": "TAMAN SINIAWAN",
+    "latitude": 1.441881,
+    "longitude": 110.227708,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6741",
+    "name": "KAMPUNG KERANJI",
+    "latitude": 1.450436,
+    "longitude": 110.268272,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6742",
+    "name": "JALAN KUCHING BAU 2",
+    "latitude": 1.450292,
+    "longitude": 110.276089,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6743",
+    "name": "KAMPUNG BUKIT PANCUR",
+    "latitude": 1.452392,
+    "longitude": 110.280475,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6744",
+    "name": "SIMPANG BATU KITANG LAMA",
+    "latitude": 1.452186,
+    "longitude": 110.282422,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6745",
+    "name": "JALAN KUCHING BAU 3",
+    "latitude": 1.453506,
+    "longitude": 110.285969,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6746",
+    "name": "KAMPUNG BUMBOK",
+    "latitude": 1.456189,
+    "longitude": 110.297764,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6747",
+    "name": "SIMPANG KAMPUNG TEMATU",
+    "latitude": 1.459464,
+    "longitude": 110.305406,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6748",
+    "name": "SRBCH BATU 8 1/2",
+    "latitude": 1.462486,
+    "longitude": 110.312192,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6749",
+    "name": "SIMPANG KPG HJ BAKI",
+    "latitude": 1.467803,
+    "longitude": 110.321489,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6768",
+    "name": "SJKCH KRANJI",
+    "latitude": 1.450203,
+    "longitude": 110.266594,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6769",
+    "name": "SIMPANG BUDDHIST VILLAGE",
+    "latitude": 1.442236,
+    "longitude": 110.245658,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6770",
+    "name": "KAMPUNG SINIAWAN BARU",
+    "latitude": 1.444064,
+    "longitude": 110.232961,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6771",
+    "name": "TAMAN SINIAWAN 1",
+    "latitude": 1.442436,
+    "longitude": 110.229408,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6772",
+    "name": "TAMAN SINIAWAN 2",
+    "latitude": 1.441675,
+    "longitude": 110.226828,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6773",
+    "name": "KAMPUNG PODAM",
+    "latitude": 1.431633,
+    "longitude": 110.19645,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6774",
+    "name": "SMK PAKU",
+    "latitude": 1.427183,
+    "longitude": 110.193128,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6779",
+    "name": "PENDING 1 OB",
+    "latitude": 1.54965,
+    "longitude": 110.370433,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6780",
+    "name": "PENDING 2 OB",
+    "latitude": 1.549811,
+    "longitude": 110.374383,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6781",
+    "name": "PENDING 3 OB",
+    "latitude": 1.548828,
+    "longitude": 110.377108,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6782",
+    "name": "PENDING 4 OB",
+    "latitude": 1.549808,
+    "longitude": 110.379289,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6783",
+    "name": "JALAN UTAMA 1",
+    "latitude": 1.557717,
+    "longitude": 110.383117,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6784",
+    "name": "JALAN UTAMA 2",
+    "latitude": 1.560583,
+    "longitude": 110.384842,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6790",
+    "name": "JETI BAKO",
+    "latitude": 1.663522,
+    "longitude": 110.431783,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6791",
+    "name": "JALAN KAMPUNG BAKO 2",
+    "latitude": 1.659917,
+    "longitude": 110.434189,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6792",
+    "name": "JALAN KAMPUNG BAKO 3",
+    "latitude": 1.658192,
+    "longitude": 110.438494,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6793",
+    "name": "JALAN KAMPUNG BAKO 4",
+    "latitude": 1.6557,
+    "longitude": 110.441425,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6794",
+    "name": "JALAN KAMPUNG BAKO 5",
+    "latitude": 1.646397,
+    "longitude": 110.448197,
+    "routes": [
+      "Q04",
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6795",
+    "name": "KAMPUNG MUARA TEBAS",
+    "latitude": 1.647886,
+    "longitude": 110.481464,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6869",
+    "name": "SIMPANG MUARA TEBAS",
+    "latitude": 1.667894,
+    "longitude": 110.463711,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6870",
+    "name": "SIMPANG KAMPUNG BAKO",
+    "latitude": 1.642314,
+    "longitude": 110.455108,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6871",
+    "name": "SIMPANG KAMPUNG SENARI",
+    "latitude": 1.624131,
+    "longitude": 110.445586,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6872",
+    "name": "OPP TIONG NAM",
+    "latitude": 1.61665,
+    "longitude": 110.444056,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6873",
+    "name": "JLN BAKO 5 STAND",
+    "latitude": 1.609011,
+    "longitude": 110.442603,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6875",
+    "name": "RPR DEMAK",
+    "latitude": 1.597672,
+    "longitude": 110.410814,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6876",
+    "name": "SARAWAK ENERGY",
+    "latitude": 1.559233,
+    "longitude": 110.401822,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6877",
+    "name": "MEDAN PELITA",
+    "latitude": 1.562214,
+    "longitude": 110.395803,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6878",
+    "name": "JALAN KEMAJUAN",
+    "latitude": 1.565897,
+    "longitude": 110.388481,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6879",
+    "name": "JALAN UTAMA 1 WHITE HORSE",
+    "latitude": 1.564917,
+    "longitude": 110.385822,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6880",
+    "name": "JALAN UTAMA 2 MBKS",
+    "latitude": 1.562008,
+    "longitude": 110.385647,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6881",
+    "name": "JALAN UTAMA 3",
+    "latitude": 1.560206,
+    "longitude": 110.384911,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6882",
+    "name": "JALAN UTAMA 4",
+    "latitude": 1.557117,
+    "longitude": 110.383047,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6928",
+    "name": "JALAN SEMABA 2",
+    "latitude": 1.467128,
+    "longitude": 110.289611,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6929",
+    "name": "JALAN BATU KAWA 7 (ACH QUARY)",
+    "latitude": 1.508133,
+    "longitude": 110.290147,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6930",
+    "name": "JALAN BATU KAWA 8",
+    "latitude": 1.509031,
+    "longitude": 110.280122,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6931",
+    "name": "SJK CHUNG HUA BATU KAWA",
+    "latitude": 1.508964,
+    "longitude": 110.2669,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6932",
+    "name": "BATU KAWA COMMERCIAL CENTER",
+    "latitude": 1.506528,
+    "longitude": 110.266778,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6933",
+    "name": "ELM MACHINERY",
+    "latitude": 1.509078,
+    "longitude": 110.281469,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6934",
+    "name": "JALAN SEGEDUP",
+    "latitude": 1.508561,
+    "longitude": 110.287192,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6935",
+    "name": "TAMAN VISION LAND",
+    "latitude": 1.508014,
+    "longitude": 110.2957,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6954",
+    "name": "DESA WIRA",
+    "latitude": 1.510231,
+    "longitude": 110.3027,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6957",
+    "name": "MJC CITY 1",
+    "latitude": 1.514281,
+    "longitude": 110.307775,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6959",
+    "name": "MJC CITY 2",
+    "latitude": 1.514808,
+    "longitude": 110.311672,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6963",
+    "name": "RPR BATU KAWA",
+    "latitude": 1.515272,
+    "longitude": 110.318133,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6972",
+    "name": "PALM ROAD",
+    "latitude": 1.550425,
+    "longitude": 110.337653,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6973",
+    "name": "OPEN AIR MARKET",
+    "latitude": 1.558621,
+    "longitude": 110.341297,
+    "routes": [
+      "Q04",
+      "Q09",
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6992",
+    "name": "WISMA SABERKAS",
+    "latitude": 1.539781,
+    "longitude": 110.341636,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6993",
+    "name": "JKR BATU LINTANG",
+    "latitude": 1.535681,
+    "longitude": 110.341872,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6994",
+    "name": "KWB",
+    "latitude": 1.535222,
+    "longitude": 110.348667,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6997",
+    "name": "ARENA SUKAN",
+    "latitude": 1.529031,
+    "longitude": 110.361858,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6998",
+    "name": "CONDO FLORIDALE",
+    "latitude": 1.528825,
+    "longitude": 110.363936,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:6999",
+    "name": "OPPOSITE VIVACITY",
+    "latitude": 1.527522,
+    "longitude": 110.370233,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7000",
+    "name": "TABUAN JAYA",
+    "latitude": 1.525547,
+    "longitude": 110.376797,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7001",
+    "name": "EMART TABUAN JAYA",
+    "latitude": 1.515617,
+    "longitude": 110.386142,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7002",
+    "name": "PJS",
+    "latitude": 1.480261,
+    "longitude": 110.420175,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7003",
+    "name": "UNI VISTA",
+    "latitude": 1.467314,
+    "longitude": 110.418422,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7004",
+    "name": "UNIMAS",
+    "latitude": 1.464722,
+    "longitude": 110.42475,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7005",
+    "name": "HOSPITAL UNIMAS",
+    "latitude": 1.461694,
+    "longitude": 110.419011,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7006",
+    "name": "BATU 16 KUCHING SERIAN",
+    "latitude": 1.374719,
+    "longitude": 110.385183,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7007",
+    "name": "KAMPUNG DURAS",
+    "latitude": 1.373228,
+    "longitude": 110.390369,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7008",
+    "name": "INSTITUT MEMANDU SIBURAN",
+    "latitude": 1.369378,
+    "longitude": 110.398506,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7009",
+    "name": "PASAR SIBURAN",
+    "latitude": 1.365183,
+    "longitude": 110.402869,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7010",
+    "name": "CHUNG HUA SIBURAN",
+    "latitude": 1.361639,
+    "longitude": 110.405361,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7011",
+    "name": "KOMPLEKS SUKAN PADAWAN",
+    "latitude": 1.354161,
+    "longitude": 110.408792,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7012",
+    "name": "OPPOSITE UNACO SIBURAN",
+    "latitude": 1.345819,
+    "longitude": 110.408631,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7013",
+    "name": "BERATOK",
+    "latitude": 1.314325,
+    "longitude": 110.407311,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7014",
+    "name": "SJK TAPAH",
+    "latitude": 1.296161,
+    "longitude": 110.411553,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7015",
+    "name": "TAMAN HARMONI",
+    "latitude": 1.280747,
+    "longitude": 110.428658,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7016",
+    "name": "KAMPUNG RITUH LABUAN",
+    "latitude": 1.279744,
+    "longitude": 110.436853,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7017",
+    "name": "KAMPUNG RITUH PELAMAN",
+    "latitude": 1.279967,
+    "longitude": 110.443911,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7018",
+    "name": "JALAN KUCHING SERIAN 1",
+    "latitude": 1.277733,
+    "longitude": 110.451944,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7019",
+    "name": "SK GEMAN",
+    "latitude": 1.271933,
+    "longitude": 110.458167,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7020",
+    "name": "SJK CHUNG HUA BATU 29",
+    "latitude": 1.256278,
+    "longitude": 110.475611,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7021",
+    "name": "KAMPUNG TIAN MAWANG",
+    "latitude": 1.249778,
+    "longitude": 110.484278,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7022",
+    "name": "SUNGAI MAMAT",
+    "latitude": 1.239083,
+    "longitude": 110.498194,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7023",
+    "name": "JALAN KUCHING SERIAN 2",
+    "latitude": 1.233647,
+    "longitude": 110.502108,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7024",
+    "name": "SJK CHUNG HUA BATU 32",
+    "latitude": 1.2229,
+    "longitude": 110.511808,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7025",
+    "name": "TARAT",
+    "latitude": 1.209194,
+    "longitude": 110.5295,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7026",
+    "name": "TARAT JAYA",
+    "latitude": 1.200417,
+    "longitude": 110.542694,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7027",
+    "name": "JALAN KUCHING SERIAN 3",
+    "latitude": 1.191722,
+    "longitude": 110.556861,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7028",
+    "name": "JALAN KUCHING SERIAN 4",
+    "latitude": 1.187944,
+    "longitude": 110.56225,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7029",
+    "name": "KAMPUNG STABUN",
+    "latitude": 1.183417,
+    "longitude": 110.564528,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7030",
+    "name": "OPPOSITE HOSPITAL SERIAN",
+    "latitude": 1.1765,
+    "longitude": 110.565,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7031",
+    "name": "IPD SERIAN",
+    "latitude": 1.172306,
+    "longitude": 110.5665,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7032",
+    "name": "STESEN BAS SERIAN",
+    "latitude": 1.164571,
+    "longitude": 110.567035,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7041",
+    "name": "SEB SERIAN",
+    "latitude": 1.171228,
+    "longitude": 110.566308,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7042",
+    "name": "ROXY HOTEL SERIAN",
+    "latitude": 1.172719,
+    "longitude": 110.5664,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7043",
+    "name": "HOSPITAL SERIAN",
+    "latitude": 1.176736,
+    "longitude": 110.564556,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7044",
+    "name": "FLYOVER SERIAN",
+    "latitude": 1.179944,
+    "longitude": 110.564278,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7045",
+    "name": "OPPOSITE JALAN KUCHING SERIAN 1",
+    "latitude": 1.188444,
+    "longitude": 110.561722,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7046",
+    "name": "OPPOSITE JALAN KUCHING SERIAN 2",
+    "latitude": 1.191389,
+    "longitude": 110.557,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7047",
+    "name": "OPPOSITE JALAN KUCHING SERIAN 3",
+    "latitude": 1.197417,
+    "longitude": 110.546722,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7048",
+    "name": "SJK CHUNG HUA BATU 35",
+    "latitude": 1.201972,
+    "longitude": 110.539972,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7049",
+    "name": "TARAT JAYA FOOD JUNCTION",
+    "latitude": 1.206083,
+    "longitude": 110.53375,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7050",
+    "name": "OPPOSITE TARAT",
+    "latitude": 1.208944,
+    "longitude": 110.529444,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7051",
+    "name": "OPPOSITE SJK CHUNG HUA BATU 32",
+    "latitude": 1.223167,
+    "longitude": 110.511222,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7052",
+    "name": "OPPOSITE KAMPUNG TIAN MAWANG",
+    "latitude": 1.249325,
+    "longitude": 110.484439,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7053",
+    "name": "OPPOSITE SJK CHUNG HUA BATU 29",
+    "latitude": 1.256556,
+    "longitude": 110.474778,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7054",
+    "name": "KAMPUNG LINTANG BARU",
+    "latitude": 1.267944,
+    "longitude": 110.462889,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7055",
+    "name": "GEMANG",
+    "latitude": 1.2715,
+    "longitude": 110.458306,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7056",
+    "name": "OPPOSITE JALAN KUCHING SERIAN 4",
+    "latitude": 1.274917,
+    "longitude": 110.454706,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7057",
+    "name": "OPPOSITE KAMPUNG RITUH MAWANG",
+    "latitude": 1.276733,
+    "longitude": 110.452044,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7058",
+    "name": "OPOSITE KAMPUNG RITUH LABUAN",
+    "latitude": 1.279442,
+    "longitude": 110.436767,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7059",
+    "name": "OPPOSITE TAMAN HARMONI",
+    "latitude": 1.280072,
+    "longitude": 110.428811,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7060",
+    "name": "OPPOSITE SJK TAPAH",
+    "latitude": 1.294675,
+    "longitude": 110.412492,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7061",
+    "name": "OPPOSITE BERATOK",
+    "latitude": 1.312567,
+    "longitude": 110.407064,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7062",
+    "name": "UNACO SIBURAN",
+    "latitude": 1.3454,
+    "longitude": 110.408375,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7063",
+    "name": "IPD PADAWAN",
+    "latitude": 1.353803,
+    "longitude": 110.408631,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7064",
+    "name": "SIBURAN",
+    "latitude": 1.360919,
+    "longitude": 110.405578,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7065",
+    "name": "SMK SIBURAN",
+    "latitude": 1.369183,
+    "longitude": 110.398403,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7066",
+    "name": "TAMAN DURAS",
+    "latitude": 1.372306,
+    "longitude": 110.392406,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7067",
+    "name": "OPPOSITE BATU 16 KUCHING SERIAN",
+    "latitude": 1.374833,
+    "longitude": 110.384417,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7068",
+    "name": "OPPOSITE UNIMAS",
+    "latitude": 1.464306,
+    "longitude": 110.418444,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7069",
+    "name": "SMK TABUAN JAYA",
+    "latitude": 1.514667,
+    "longitude": 110.386056,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7070",
+    "name": "SARAWAK SKILLS",
+    "latitude": 1.518019,
+    "longitude": 110.383664,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7071",
+    "name": "TABUAN JAYA 1",
+    "latitude": 1.524528,
+    "longitude": 110.377972,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7072",
+    "name": "TABUAN JAYA 2",
+    "latitude": 1.525778,
+    "longitude": 110.375972,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7073",
+    "name": "VIVACITY",
+    "latitude": 1.526814,
+    "longitude": 110.3723,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7074",
+    "name": "JALAN WAN ALWI 1",
+    "latitude": 1.528294,
+    "longitude": 110.365264,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7075",
+    "name": "JALAN WAN ALWI 2",
+    "latitude": 1.52875,
+    "longitude": 110.363172,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7076",
+    "name": "BATU LINTANG 1",
+    "latitude": 1.540583,
+    "longitude": 110.354444,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7077",
+    "name": "BATU LINTANG 2",
+    "latitude": 1.538919,
+    "longitude": 110.351422,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7079",
+    "name": "BOMBA BATU LINTANG",
+    "latitude": 1.5342,
+    "longitude": 110.346019,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7080",
+    "name": "OPPOSITE JKR BATU LINTANG",
+    "latitude": 1.535394,
+    "longitude": 110.342064,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7081",
+    "name": "KOZY SQUARE",
+    "latitude": 1.5395,
+    "longitude": 110.341472,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7082",
+    "name": "ST3",
+    "latitude": 1.535861,
+    "longitude": 110.356472,
+    "routes": [
+      "Q10"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7083",
+    "name": "SATOK 3 (JLN RR BARAT 3)",
+    "latitude": 1.551434,
+    "longitude": 110.329822,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7084",
+    "name": "BOSCH-COURT MAMOTH",
+    "latitude": 1.529452,
+    "longitude": 110.341391,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7085",
+    "name": "BAHTERANGKUT",
+    "latitude": 1.531751,
+    "longitude": 110.341839,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7086",
+    "name": "JBALB (KCH)",
+    "latitude": 1.535369,
+    "longitude": 110.342533,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7088",
+    "name": "JALAN BAKO 7",
+    "latitude": 1.586255,
+    "longitude": 110.420988,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7089",
+    "name": "JALAN BAKO 8",
+    "latitude": 1.586704,
+    "longitude": 110.416391,
+    "routes": [
+      "Q04"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7090",
+    "name": "OPP SGH",
+    "latitude": 1.5428706,
+    "longitude": 110.3412945,
+    "routes": [
+      "Q06",
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7091",
+    "name": "INDIAN ASSOCIATION",
+    "latitude": 1.534614,
+    "longitude": 110.341153,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7092",
+    "name": "CARMELITE MONASTERY",
+    "latitude": 1.53986,
+    "longitude": 110.341538,
+    "routes": [
+      "Q07"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7093",
+    "name": "BAU 26",
+    "latitude": 1.4943,
+    "longitude": 110.3313097,
+    "routes": [
+      "Q08"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7094",
+    "name": "JLN BAKO 6 BULATAN",
+    "latitude": 1.5984194,
+    "longitude": 110.4415347,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7095",
+    "name": "JLN BAKO 7 SEJINGKAT",
+    "latitude": 1.5931195,
+    "longitude": 110.4371204,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7096",
+    "name": "JLN BAKO 9 DEMAK INDAH",
+    "latitude": 1.587877,
+    "longitude": 110.428158,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7097",
+    "name": "JLN BAKO 10",
+    "latitude": 1.586666,
+    "longitude": 110.425891,
+    "routes": [
+      "Q09"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7098",
+    "name": "TERMINAL SAUJANA",
+    "latitude": 1.557788,
+    "longitude": 110.342466,
+    "routes": [
+      "Q02",
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:7099",
+    "name": "OPP SUNNY HILL",
+    "latitude": 1.521028,
+    "longitude": 110.334747,
+    "routes": [
+      "Q03"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:8250",
+    "name": "TAMAN SRI PERKASA",
+    "latitude": 1.5684,
+    "longitude": 110.298994,
+    "routes": [
+      "Q02"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:8251",
+    "name": "TAMAN YEN YEN",
+    "latitude": 1.571011,
+    "longitude": 110.294225,
+    "routes": [
+      "Q02"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:8252",
+    "name": "TAMAN LEE LING",
+    "latitude": 1.570622,
+    "longitude": 110.301128,
+    "routes": [
+      "Q02"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:8253",
+    "name": "TAMAN MATANG JAYA",
+    "latitude": 1.577483,
+    "longitude": 110.298267,
+    "routes": [
+      "Q02"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:8254",
+    "name": "SMK MATANG JAYA",
+    "latitude": 1.582022,
+    "longitude": 110.308492,
+    "routes": [
+      "Q02"
+    ]
+  },
+  {
+    "stop_id": "gtfs:kuching:8255",
+    "name": "SEGO PRESINT",
+    "latitude": 1.554325,
+    "longitude": 110.332047,
+    "routes": [
+      "Q02"
+    ]
+  }
+]
