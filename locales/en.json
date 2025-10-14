@@ -113,7 +113,10 @@
     "nearbyStops": "Nearby Stops",
     "departures": "Departures",
     "noDepartures": "No departure data available at this time",
-    "notFound": "Stop not found"
+    "notFound": "Stop not found",
+    "popularStops": "Popular stops and major interchanges for",
+    "viewAllStops": "View all stops",
+    "noStops": "No stops recorded yet"
   },
   "common": {
     "loading": "Loading...",

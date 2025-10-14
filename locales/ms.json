@@ -115,7 +115,10 @@
     "nearbyStops": "Hentian Berdekatan",
     "departures": "Waktu Berlepas",
     "noDepartures": "Tiada data waktu berlepas pada masa ini",
-    "notFound": "Hentian tidak dijumpai"
+    "notFound": "Hentian tidak dijumpai",
+    "popularStops": "Hentian popular dan pertukaran utama untuk",
+    "viewAllStops": "Lihat semua hentian",
+    "noStops": "Tiada hentian direkodkan buat masa ini"
   },
   "common": {
     "loading": "Memuatkan...",
