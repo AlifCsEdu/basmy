@@ -22,6 +22,17 @@ export type MiniRouteMapProps = {
   originStop?: StopPoint
   destinationStop?: StopPoint
   routeStops?: StopPoint[]
+  routeSegments?: Array<{
+    type: 'ride' | 'transfer'
+    label: string
+    color: string
+    stops: StopPoint[]
+  }>
+  walkingSegments?: Array<{
+    from: StopPoint
+    to: StopPoint
+    minutes?: number
+  }>
   allStops?: StopPoint[]
   className?: string
   isLoading?: boolean
@@ -101,6 +112,8 @@ export default function MiniRouteMap({
   originStop,
   destinationStop,
   routeStops,
+  routeSegments = [],
+  walkingSegments = [],
   allStops = [],
   className,
   isLoading = false,
@@ -116,6 +129,8 @@ export default function MiniRouteMap({
   const containerRef = useRef<HTMLDivElement | null>(null)
   const mapRef = useRef<LeafletMap | null>(null)
   const polylineRef = useRef<LeafletPolyline | null>(null)
+  const segmentPolylinesRef = useRef<LeafletPolyline[]>([])
+  const walkingPolylinesRef = useRef<LeafletPolyline[]>([])
   const markersRef = useRef<LeafletMarker[]>([])
   const stopMarkersRef = useRef<LeafletMarker[]>([])
   const [selectedStopId, setSelectedStopId] = useState<number | null>(null)
@@ -165,21 +180,32 @@ export default function MiniRouteMap({
     return data
   }, [origin, destination])
 
+  const segmentCoordinateSets = useMemo<LatLngTuple[][]>(() => {
+    if (!routeSegments.length) return []
+    return routeSegments
+      .map((segment) =>
+        segment.stops
+          .filter((stop) => typeof stop.latitude === 'number' && typeof stop.longitude === 'number')
+          .map((stop) => [stop.latitude!, stop.longitude!] as LatLngTuple)
+      )
+      .filter((coords) => coords.length >= 2)
+  }, [routeSegments])
+
   const routePolyline = useMemo<LatLngTuple[]>(() => {
-    // Prefer explicit routeStops (full route) when available and containing coordinates
+    if (segmentCoordinateSets.length) {
+      return segmentCoordinateSets.flat()
+    }
     if (Array.isArray(routeStops) && routeStops.length) {
       const pts = routeStops
         .filter((s) => typeof s.latitude === 'number' && typeof s.longitude === 'number')
         .map((s) => [s.latitude!, s.longitude!] as LatLngTuple)
       if (pts.length >= 2) return pts
     }
-    // Fallback to origin/destination markers if present
     if (markerData.length >= 2) {
       return markerData.map((marker) => marker.position)
     }
-    // Final fallback to default polyline
     return DEFAULT_POLYLINE
-  }, [routeStops, markerData])
+  }, [segmentCoordinateSets, routeStops, markerData])
 
   const selectedStop = useMemo(() => {
     if (!allStops || !allStops.length || selectedStopId == null) return null
@@ -334,6 +360,12 @@ export default function MiniRouteMap({
     polylineRef.current?.remove()
     polylineRef.current = null
 
+    segmentPolylinesRef.current.forEach((poly) => poly.remove())
+    segmentPolylinesRef.current = []
+
+    walkingPolylinesRef.current.forEach((poly) => poly.remove())
+    walkingPolylinesRef.current = []
+
     stopMarkersRef.current.forEach((marker) => marker.remove())
     stopMarkersRef.current = []
 
@@ -367,16 +399,67 @@ export default function MiniRouteMap({
       })
     }
 
-    const line = L.polyline(routePolyline, {
-      color: routePolyline.length >= 2 ? '#38bdf8' : markerData.length >= 2 ? '#38bdf8' : '#6366f1',
-      weight: 5,
-      opacity: 0.85,
-      className: 'planner-route-line',
-    }).addTo(map)
+    if (segmentCoordinateSets.length) {
+      segmentPolylinesRef.current = segmentCoordinateSets
+        .map((coords, index) => {
+          const color = routeSegments[index]?.color ?? '#38bdf8'
+          const polyline = L.polyline(coords, {
+            color,
+            weight: 5,
+            opacity: 0.9,
+            className: 'planner-route-line-segment',
+          }).addTo(map)
+          const label = routeSegments[index]?.label
+          if (label) {
+            polyline.bindTooltip(label, { permanent: false })
+          }
+          return polyline
+        })
+        .filter((polyline): polyline is LeafletPolyline => Boolean(polyline))
+
+      walkingPolylinesRef.current = walkingSegments
+        .map((segment) => {
+          if (
+            typeof segment.from.latitude !== 'number' ||
+            typeof segment.from.longitude !== 'number' ||
+            typeof segment.to.latitude !== 'number' ||
+            typeof segment.to.longitude !== 'number'
+          ) {
+            return null
+          }
+          return L.polyline(
+            [
+              [segment.from.latitude, segment.from.longitude],
+              [segment.to.latitude, segment.to.longitude],
+            ],
+            {
+              color: '#facc15',
+              weight: 4,
+              opacity: 0.85,
+              dashArray: '8,8',
+              className: 'planner-route-walk',
+            }
+          ).addTo(map)
+        })
+        .filter((polyline): polyline is LeafletPolyline => Boolean(polyline))
+    }
+
+    const line = !segmentCoordinateSets.length
+      ? L.polyline(routePolyline, {
+          color: routePolyline.length >= 2 ? '#38bdf8' : markerData.length >= 2 ? '#38bdf8' : '#6366f1',
+          weight: 5,
+          opacity: 0.85,
+          className: 'planner-route-line',
+        }).addTo(map)
+      : null
     polylineRef.current = line
 
     const fitToContent = () => {
-      if (routePolyline.length >= 2) {
+      if (segmentPolylinesRef.current.length) {
+        const bounds = segmentPolylinesRef.current.reduce((acc, seg) => acc.extend(seg.getBounds()), segmentPolylinesRef.current[0].getBounds())
+        walkingPolylinesRef.current.forEach((walk) => bounds.extend(walk.getBounds()))
+        map.fitBounds(bounds, { padding: [30, 30] })
+      } else if (line && routePolyline.length >= 2) {
         map.fitBounds(line.getBounds(), { padding: [30, 30] })
       } else if (markerData.length >= 2) {
         const bounds = L.latLngBounds(markerData.map((m) => m.position))
@@ -406,7 +489,7 @@ export default function MiniRouteMap({
     } catch (err) {
       // ignore
     }
-  }, [routePolyline, markerData, allStops, selectedStopId, handleStopSelection])
+  }, [routePolyline, markerData, allStops, selectedStopId, handleStopSelection, segmentCoordinateSets, walkingSegments, routeStops, routeSegments])
 
   useEffect(() => {
     if (typeof window !== 'undefined') {

@@ -11,40 +11,35 @@ test.describe('Journey planner experience', () => {
 
     await page.goto('/planner')
 
-    const citiesResponse = page.waitForResponse((response) =>
+    const citiesResponsePromise = page.waitForResponse((response) =>
       response.url().includes('/api/cities') && response.request().method() === 'GET'
     )
 
-    const citySelect = page.locator('#city-select')
-    await expect(citySelect).toBeVisible()
-    await expect(citySelect).toBeEnabled()
+    const citySwitcher = page.getByTestId('city-switcher-planner')
+    await expect(citySwitcher).toBeVisible()
 
-    await citiesResponse
+    const citiesResponse = await citiesResponsePromise
+    const payload = await citiesResponse.json()
+    const cityList = Array.isArray(payload) ? payload : Array.isArray(payload?.cities)
+      ? payload.cities
+      : Array.isArray(payload?.data?.cities)
+      ? payload.data.cities
+      : []
 
-    await expect
-      .poll(async () => {
-        return await citySelect.evaluate((node) => {
-          const select = node as HTMLSelectElement | null
-          return select?.options.length ?? 0
-        })
-      })
-      .toBeGreaterThan(1)
+    expect(Array.isArray(cityList)).toBeTruthy()
+    expect(cityList.length).toBeGreaterThan(0)
 
-    const firstCityValue = await citySelect.evaluate((node) => {
-      const select = node as HTMLSelectElement | null
-      if (!select) return null
-      const options = Array.from(select.options).filter((option) => option.value)
-      if (!options.length) return null
-      const candidate = options[0]
-      return { value: candidate.value, label: candidate.textContent ?? '' }
-    })
+    const firstCity = cityList[0]
+    const firstCityName = String(firstCity.name ?? firstCity.slug ?? '')
+    expect(firstCityName.length).toBeGreaterThan(0)
 
-    expect(firstCityValue).not.toBeNull()
+    await citySwitcher.click()
 
-    if (firstCityValue) {
-      await citySelect.selectOption(firstCityValue.value)
-      await expect(citySelect).toHaveValue(firstCityValue.value)
-    }
+    const cityOption = page.getByRole('button', { name: new RegExp(firstCityName, 'i') }).first()
+    await expect(cityOption).toBeVisible()
+    await cityOption.click()
+
+    await expect(citySwitcher).toContainText(new RegExp(firstCityName, 'i'))
 
     const originSelect = page.locator('#origin-select')
     const destinationSelect = page.locator('#destination-select')
@@ -105,39 +100,67 @@ test.describe('Journey planner experience', () => {
       response.url().includes('/journey-planner') && response.request().method() === 'POST' && response.ok()
     )
 
-    const resultsHeading = page.getByRole('heading', { name: /Cadangan Laluan|Suggested Routes/i })
-    await expect(resultsHeading).toBeVisible()
+    const resultsTabs = page.getByRole('tablist', { name: /Results tabs/i })
+    await expect(resultsTabs).toBeVisible()
 
-    const directSection = page.locator('[data-testid="planner-direct-results"]')
-    await expect(directSection).toBeVisible()
-    await expect(directSection.locator('li').first()).toBeVisible()
+    const directTab = page.getByRole('tab', { name: /Direct Routes/i })
+    await expect(directTab).toBeVisible()
+    await expect(directTab).toHaveAttribute('aria-selected', 'true')
 
-    const plannerColumn = page.locator('form').first()
-    const mapPanel = page.locator('aside').first()
-    const [plannerBox, mapBox] = await Promise.all([plannerColumn.boundingBox(), mapPanel.boundingBox()])
+    const directPanel = page.locator('[data-testid="planner-direct-panel"]')
+    await expect(directPanel).toBeVisible()
+    await expect(directPanel.getByText(/Showing \d+ direct/i)).toBeVisible()
+    await expect(directPanel).toContainText(/Fare/i)
+    await expect(directPanel).toContainText(/Service span/i)
 
-    expect(plannerBox?.width ?? 0).toBeGreaterThan(200)
-    expect(mapBox?.width ?? 0).toBeGreaterThan(200)
+    const metricsPanel = page.locator('[data-testid="planner-metrics"]')
+    await expect(metricsPanel).toBeVisible()
+    await expect(metricsPanel.getByText(/journey insights/i)).toBeVisible()
+
+    const sortFewestStops = page.getByRole('button', { name: /Fewest stops/i })
+    await expect(sortFewestStops).toBeVisible()
+    await expect(page.getByRole('button', { name: /Short walk/i })).toBeVisible()
+
+    const firstDirectCard = page.locator('button[data-route-code]').first()
+    await expect(firstDirectCard).toBeVisible()
+    const routeCode = await firstDirectCard.getAttribute('data-route-code')
+    await firstDirectCard.click()
+
+    const selectedRoutePanel = page.locator('[data-testid="planner-selected-route"]')
+    await expect(selectedRoutePanel).toBeVisible()
+    await expect(selectedRoutePanel.getByText(/Selected route/i)).toBeVisible()
+    await expect(selectedRoutePanel).toContainText(/Route/i)
+    if (routeCode) {
+      await expect(selectedRoutePanel).toContainText(new RegExp(routeCode, 'i'))
+    }
 
     const isMobile = /mobile/i.test(testInfo.project.name)
     if (isMobile) {
-      expect((mapBox?.y ?? 0)).toBeGreaterThan((plannerBox?.y ?? 0))
-      expect(Math.abs((plannerBox?.x ?? 0) - (mapBox?.x ?? 0))).toBeLessThanOrEqual(40)
+      const mobileMapToggle = page.getByRole('button', { name: /Show Map|Hide Map/i })
+      await expect(mobileMapToggle).toBeVisible()
     } else {
-      expect((plannerBox?.x ?? 0)).toBeLessThan(mapBox?.x ?? 0)
+      const fullscreenButton = page.getByRole('button', { name: /Fullscreen map/i })
+      await expect(fullscreenButton).toBeVisible()
     }
 
-    const fitButton = page.getByRole('button', { name: 'FIT' })
-    await expect(fitButton).toBeVisible({ timeout: 15000 })
+    await expect
+      .poll(
+        async () =>
+          await page.locator('.leaflet-container').evaluateAll((elements) =>
+            elements.filter((el) => {
+              if (!(el instanceof HTMLElement)) return false
+              const style = window.getComputedStyle(el)
+              const visibleDisplay = style.display !== 'none'
+              const visibleVisibility = style.visibility !== 'hidden' && style.visibility !== 'collapse'
+              const hasLayout = el.offsetWidth > 0 && el.offsetHeight > 0
+              const inDocFlow = el.offsetParent !== null || style.position === 'fixed'
+              return visibleDisplay && visibleVisibility && hasLayout && inDocFlow
+            }).length
+          ),
+        { timeout: 15_000 }
+      )
+      .toBeGreaterThan(0)
 
-    const hasMousePointer = !/mobile/i.test(testInfo.project.name)
-    const zoomInControl = page.locator('.leaflet-control-zoom-in')
-    if (hasMousePointer) {
-      await expect(zoomInControl).toBeVisible({ timeout: 15000 })
-    } else {
-      await expect(zoomInControl).toBeVisible({ timeout: 15000 })
-    }
-
-    await expect(page.locator('text=/Tiada laluan ditemui|No routes found/')).toHaveCount(0)
+    await expect(page.locator('text=/No routes found between these stops|Tiada laluan ditemui/i')).toHaveCount(0)
   })
 })

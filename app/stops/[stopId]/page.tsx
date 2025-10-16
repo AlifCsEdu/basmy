@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { fetchCities, fetchStop, fetchRoutesServingStop, fetchNearbyStops } from '@/lib/data/fetchers'
+import { fetchCities, fetchStop, fetchRoutesServingStop, fetchNearbyStops, fetchStopDepartures } from '@/lib/data/fetchers'
+import { deriveNumericStopId, deriveStopKey, cleanStopCode } from '@/lib/utils/stop-id'
 
 interface Params {
   stopId: string
@@ -35,22 +36,29 @@ export default async function StopPage({ params }: { params: Promise<Params> }) 
   const { data: cities } = await fetchCities()
   let citySlug: string | null = null
   let cityName: string | null = null
-  let stopData: { id: number; name: string; latitude: number; longitude: number } | null = null
+  let stopData: { id: number; name: string; latitude: number; longitude: number; code?: string | null } | null = null
   for (const c of cities) {
     const { stop } = await fetchStop(c.slug, stopId)
     const s = stop
     if (s) {
       citySlug = c.slug
       cityName = c.name
-      stopData = { id: stopId, name: s.name, latitude: s.latitude, longitude: s.longitude }
+      stopData = {
+        id: stopId,
+        name: s.name,
+        latitude: s.latitude,
+        longitude: s.longitude,
+        code: cleanStopCode((s as any).code ?? s.stop_id ?? null),
+      }
       break
     }
   }
   if (!citySlug || !stopData) notFound()
 
-  const [{ data: servingRoutes }, { data: nearbyStops }] = await Promise.all([
+  const [{ data: servingRoutes }, { data: nearbyStops }, { data: stopDepartures }] = await Promise.all([
     fetchRoutesServingStop(citySlug!, stopId),
     fetchNearbyStops(citySlug!, stopId, 8),
+    fetchStopDepartures(citySlug!, stopId, 5),
   ])
 
   const enrichedRoutes = servingRoutes.flatMap((r) =>
@@ -62,7 +70,60 @@ export default async function StopPage({ params }: { params: Promise<Params> }) 
     }))
   )
 
-  const departures = enrichedRoutes.map((route) => ({ route, nextDepartures: [] as { departureTime: string; minutesUntil: number }[] }))
+  const departureMap = new Map<string, typeof stopDepartures[number]>
+  const routeOnlyMap = new Map<string, typeof stopDepartures[number]>
+
+  for (const entry of stopDepartures) {
+    const key = `${entry.routeCode.toLowerCase()}:${(entry.direction ?? '').toLowerCase()}`
+    departureMap.set(key, entry)
+    if (!routeOnlyMap.has(entry.routeCode.toLowerCase())) {
+      routeOnlyMap.set(entry.routeCode.toLowerCase(), entry)
+    }
+  }
+
+  const consumedKeys = new Set<string>()
+
+  const routeDepartures = enrichedRoutes.map((route) => {
+    const directionKey = `${route.code.toLowerCase()}:${(route.directionName ?? '').toLowerCase()}`
+    const schedule = departureMap.get(directionKey) ?? routeOnlyMap.get(route.code.toLowerCase()) ?? null
+    if (schedule) {
+      consumedKeys.add(schedule.routeCode.toLowerCase())
+      if (schedule.direction) {
+        consumedKeys.add(`${schedule.routeCode.toLowerCase()}:${schedule.direction.toLowerCase()}`)
+      }
+    }
+    const nextDepartures = schedule
+      ? schedule.nextTimes.map((time) => ({
+          departureTime: time.time,
+          minutesUntil: time.minutesUntil,
+          dayOffset: time.dayOffset,
+        }))
+      : []
+    return { route, schedule, nextDepartures }
+  })
+
+  for (const entry of stopDepartures) {
+    const directionKey = `${entry.routeCode.toLowerCase()}:${(entry.direction ?? '').toLowerCase()}`
+    if (consumedKeys.has(directionKey) || consumedKeys.has(entry.routeCode.toLowerCase())) {
+      continue
+    }
+    const fallbackDirection = entry.direction?.toLowerCase() === 'outbound' ? 'outbound' : 'inbound'
+    const fallbackRoute = {
+      code: entry.routeCode,
+      directionId: fallbackDirection === 'outbound' ? 2 : 1,
+      directionName: fallbackDirection as 'inbound' | 'outbound',
+      sequence: 0,
+    }
+    routeDepartures.push({
+      route: fallbackRoute,
+      schedule: entry,
+      nextDepartures: entry.nextTimes.map((time) => ({
+        departureTime: time.time,
+        minutesUntil: time.minutesUntil,
+        dayOffset: time.dayOffset,
+      })),
+    })
+  }
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-black text-white">
@@ -88,6 +149,9 @@ export default async function StopPage({ params }: { params: Promise<Params> }) 
           </div>
           <div className="space-y-3">
             <h1 className="text-4xl font-semibold tracking-tight text-white sm:text-5xl">{stopData.name}</h1>
+            {stopData.code ? (
+              <p className="text-xs uppercase tracking-[0.3em] text-white/50">Kod hentian · {stopData.code}</p>
+            ) : null}
             <p className="max-w-2xl text-sm text-white/70">
               Lihat laluan yang berhenti di sini, jadual keberangkatan seterusnya, dan cadangan hentian berdekatan untuk
               pertukaran.
@@ -139,26 +203,42 @@ export default async function StopPage({ params }: { params: Promise<Params> }) 
             <p className="text-xs text-white/60">Senarai keberangkatan seterusnya berdasarkan jadual dan anggaran masa ke hentian ini.</p>
           </div>
           <div className="grid gap-3">
-            {departures.map(({ route, nextDepartures }) => (
-              <div key={`${route.code}-${route.directionId}`} className="rounded-2xl border border-white/10 bg-white/5 p-4">
+            {routeDepartures.map(({ route, schedule, nextDepartures }) => (
+              <div key={`${route.code}-${route.directionId}-${route.sequence}`} className="rounded-2xl border border-white/10 bg-white/5 p-4">
                 <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
-                  <h3 className="text-base font-semibold text-white">{route.code} · {route.directionName}</h3>
+                  <div>
+                    <h3 className="text-base font-semibold text-white">
+                      {route.code}
+                      {route.directionName ? ` · ${route.directionName}` : ''}
+                    </h3>
+                    {schedule?.routeName ? (
+                      <p className="text-xs text-white/55">{schedule.routeName}</p>
+                    ) : null}
+                    {schedule?.dayLine ? (
+                      <p className="text-[11px] uppercase tracking-[0.25em] text-white/40">{schedule.dayLine}</p>
+                    ) : null}
+                  </div>
                   <Link className="text-xs font-semibold uppercase tracking-[0.2em] text-white/60 hover:text-white" href={`/cities/${citySlug}/routes/${route.code}`}>
                     Lihat laluan
                   </Link>
                 </div>
                 {nextDepartures.length ? (
                   <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-                    {nextDepartures.map((item) => (
-                      <div key={`${route.code}-${item.departureTime}`} className="rounded-xl border border-white/10 bg-white/10 p-3">
+                    {nextDepartures.map((item, idx) => (
+                      <div key={`${route.code}-${item.departureTime}-${idx}`} className="rounded-xl border border-white/10 bg-white/10 p-3">
                         <p className="text-xs uppercase tracking-[0.2em] text-white/50">Berlepas</p>
-                        <p className="text-lg font-semibold text-white">{item.departureTime}</p>
+                        <p className="text-lg font-semibold text-white">
+                          {item.departureTime}
+                          {item.dayOffset > 0 ? <span className="ml-1 text-xs text-white/50">+{item.dayOffset}d</span> : null}
+                        </p>
                         <p className="text-xs text-white/60">Dalam {item.minutesUntil} minit</p>
                       </div>
                     ))}
                   </div>
+                ) : schedule ? (
+                  <p className="text-sm text-white/60">Tiada keberangkatan dalam tempoh 24 jam akan datang.</p>
                 ) : (
-                  <p className="text-sm text-white/60">Tiada data jadual untuk laluan ini.</p>
+                  <p className="text-sm text-white/60">Tiada jadual rasmi direkodkan untuk laluan ini.</p>
                 )}
               </div>
             ))}
@@ -171,19 +251,23 @@ export default async function StopPage({ params }: { params: Promise<Params> }) 
             <p className="text-xs text-white/60">Cadangan hentian dalam lingkungan ~1km untuk pertukaran pantas.</p>
           </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {nearbyStops.map(({ stop: nearby, distance }) => (
-              <Link
-                key={Number(String(nearby.stop_id).replace(/\D+/g, ''))}
-                href={`/stops/${Number(String(nearby.stop_id).replace(/\D+/g, ''))}`}
-                className="rounded-2xl border border-white/10 bg-white/5 p-4 transition hover:border-white/25 hover:bg-white/15"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-base font-semibold text-white/90">{nearby.name}</span>
-                  <span className="text-xs text-white/60">{distance.toFixed(0)} m</span>
-                </div>
-                <p className="mt-2 text-xs text-white/60">Hentian berdekatan</p>
-              </Link>
-            ))}
+            {nearbyStops.map(({ stop: nearby, distance }) => {
+              const normalizedId = deriveNumericStopId(nearby.stop_id)
+              const linkKey = deriveStopKey(nearby.stop_id)
+              return (
+                <Link
+                  key={linkKey}
+                  href={`/stops/${normalizedId}`}
+                  className="rounded-2xl border border-white/10 bg-white/5 p-4 transition hover:border-white/25 hover:bg-white/15"
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-base font-semibold text-white/90">{nearby.name}</span>
+                    <span className="text-xs text-white/60">{distance.toFixed(0)} m</span>
+                  </div>
+                  <p className="mt-2 text-xs text-white/60">Hentian berdekatan</p>
+                </Link>
+              )
+            })}
             {!nearbyStops.length ? <p className="text-sm text-white/60">Tiada hentian lain berdekatan direkodkan.</p> : null}
           </div>
         </section>

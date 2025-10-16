@@ -16,6 +16,17 @@ export interface StopOption {
 // Alias for compatibility
 export type Stop = StopOption
 
+export type JourneyPlanMetadata = {
+  fareEstimate?: number
+  currency?: string
+  frequencyMinutes?: number
+  firstDeparture?: string
+  lastDeparture?: string
+  walkingMinutes?: number
+  walkingDistanceMeters?: number | null
+  transferCount?: number
+}
+
 export interface JourneyDirectPlan {
   id: string
   minutes: number
@@ -27,6 +38,7 @@ export interface JourneyDirectPlan {
   destinationStop: StopOption
   intermediateStops?: number
   stops?: { name: string; arrivalTime?: string }[]
+  metadata?: JourneyPlanMetadata
 }
 
 // Alias for compatibility
@@ -41,6 +53,7 @@ export interface RouteSegment {
   toStop: StopOption
   minutes: number
   stops?: { name: string; arrivalTime?: string }[]
+  metadata?: JourneyPlanMetadata
 }
 
 // Legacy alias
@@ -51,6 +64,7 @@ export interface JourneyTransferPlan {
   totalMinutes: number
   transferStop: StopOption
   segments: RouteSegment[]
+  metadata?: JourneyPlanMetadata
 }
 
 // Alias for compatibility

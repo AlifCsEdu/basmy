@@ -5,13 +5,19 @@ import { DirectRouteCard } from "./DirectRouteCard"
 import { TransferRouteCard } from "./TransferRouteCard"
 import type { JourneyDirectPlan, JourneyTransferPlan } from "./types"
 
+type RouteSelectionPayload =
+  | { kind: 'direct'; plan: JourneyDirectPlan }
+  | { kind: 'transfer'; plan: JourneyTransferPlan }
+
 interface ResultsTabsProps {
   directPlans: JourneyDirectPlan[]
   transferPlans: JourneyTransferPlan[]
   activeTab: 'direct' | 'transfer'
   onTabChange: (tab: 'direct' | 'transfer') => void
   formatMinutes: (minutes: number) => string
-  onSelectRoute?: (route: { code: string; stops: any[] }) => void
+  onSelectRoute?: (selection: RouteSelectionPayload) => void
+  onSaveFavorite?: (type: 'direct' | 'transfer', plan: JourneyDirectPlan | JourneyTransferPlan) => void
+  isFavorite?: (type: 'direct' | 'transfer', plan: JourneyDirectPlan | JourneyTransferPlan) => boolean
 }
 
 export function ResultsTabs({
@@ -20,7 +26,9 @@ export function ResultsTabs({
   activeTab,
   onTabChange,
   formatMinutes,
-  onSelectRoute
+  onSelectRoute,
+  onSaveFavorite,
+  isFavorite,
 }: ResultsTabsProps) {
   const hasDirectRoutes = directPlans.length > 0
   const hasTransferRoutes = transferPlans.length > 0
@@ -113,9 +121,10 @@ export function ResultsTabs({
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3 }}
             className="space-y-4"
+            data-testid="planner-direct-panel"
           >
             {hasDirectRoutes ? (
-              <div className="space-y-3">
+              <div className="space-y-3" data-testid="planner-direct-results">
                 <p className="text-sm text-white/60">
                   Showing {directPlans.length} direct {directPlans.length === 1 ? 'route' : 'routes'}
                 </p>
@@ -125,7 +134,9 @@ export function ResultsTabs({
                     plan={plan}
                     index={i}
                     formatMinutes={formatMinutes}
-                    onSelectRoute={() => onSelectRoute?.({ code: plan.route.code, stops: plan.stops ?? [] })}
+                    onSelectRoute={() => onSelectRoute?.({ kind: 'direct', plan })}
+                    isFavorite={isFavorite?.('direct', plan) ?? false}
+                    onToggleFavorite={() => onSaveFavorite?.('direct', plan)}
                   />
                 ))}
               </div>
@@ -161,9 +172,10 @@ export function ResultsTabs({
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3 }}
             className="space-y-4"
+            data-testid="planner-transfer-panel"
           >
             {hasTransferRoutes ? (
-              <div className="space-y-3">
+              <div className="space-y-3" data-testid="planner-transfer-results">
                 <p className="text-sm text-white/60">
                   Showing {transferPlans.length} transfer {transferPlans.length === 1 ? 'option' : 'options'}
                 </p>
@@ -173,12 +185,9 @@ export function ResultsTabs({
                     plan={plan}
                     index={i}
                     formatMinutes={formatMinutes}
-                    onSelectRoute={() =>
-                      onSelectRoute?.({
-                        code: plan.segments?.[0]?.route?.code ?? `transfer-${i}`,
-                        stops: plan.segments ? plan.segments.flatMap((s) => s.stops ?? []) : [],
-                      })
-                    }
+                    onSelectRoute={() => onSelectRoute?.({ kind: 'transfer', plan })}
+                    isFavorite={isFavorite?.('transfer', plan) ?? false}
+                    onToggleFavorite={() => onSaveFavorite?.('transfer', plan)}
                   />
                 ))}
               </div>

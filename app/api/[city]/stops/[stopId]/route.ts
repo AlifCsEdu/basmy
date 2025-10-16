@@ -3,6 +3,7 @@ import { getStopByNumericId, getRoutesServingStop, findNearbyStops } from '@/lib
 import { isSupabaseEnabled } from '@/lib/supabase/client'
 import { supaGetStopByNumericId, supaGetRoutesServingStop, supaFindNearbyStops } from '@/lib/data/supabase-data'
 import { fetchCities } from '@/lib/data/fetchers'
+import { deriveNumericStopId, cleanStopCode } from '@/lib/utils/stop-id'
 
 interface Params { city: string; stopId: string }
 
@@ -46,9 +47,9 @@ export async function GET(_request: Request, { params }: { params: Promise<Param
     // Nearby stops with distance meters
     nearbyStops: nearby.map(({ stop: s, distance }) => ({
       stop: {
-        id: Number(String(s.stop_id).replace(/\D+/g, '')),
+        id: deriveNumericStopId(s.stop_id),
         name: s.name,
-        code: null as string | null,
+        code: cleanStopCode(s.stop_id),
         latitude: s.latitude,
         longitude: s.longitude,
       },

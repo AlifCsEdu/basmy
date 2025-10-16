@@ -2,6 +2,7 @@ import fsSync from 'fs'
 import { promises as fs } from 'fs'
 import path from 'path'
 import { AVERAGE_MINUTES_PER_STOP } from '@/lib/schedules'
+import { deriveNumericStopId } from '@/lib/utils/stop-id'
 
 export type DatasetCity = { slug: string; name: string; id: number }
 
@@ -139,9 +140,40 @@ export type DatasetRoute = {
 export type StopSummary = { id: number; name: string; code?: string | null; latitude?: number | null; longitude?: number | null }
 export type RouteSummary = { code: string; name: string; directionName?: string | null; color?: string | null }
 
+export type DatasetScheduleColumn = {
+  label: string
+  direction?: string | null
+  stop_id: string
+  times: string[]
+}
+
+export type DatasetScheduleVariant = {
+  variant_id: string
+  service_id: string
+  day_type?: string | null
+  day_line?: string | null
+  columns: DatasetScheduleColumn[]
+}
+
+export type DatasetSchedule = {
+  route_code: string
+  title?: string | null
+  variants: DatasetScheduleVariant[]
+}
+
+export type StopDepartureEstimate = {
+  routeCode: string
+  routeName?: string | null
+  direction?: string | null
+  label?: string | null
+  serviceId?: string | null
+  dayLine?: string | null
+  nextTimes: Array<{ time: string; minutesUntil: number; dayOffset: number }>
+  allTimes: string[]
+}
+
 function toNumericId(stopId: string): number {
-  const digits = stopId.replace(/\D+/g, '')
-  return Number(digits)
+  return deriveNumericStopId(stopId)
 }
 
 export async function loadStops(slug: string): Promise<DatasetStop[]> {
@@ -160,6 +192,19 @@ export async function loadRoutes(slug: string): Promise<DatasetRoute[]> {
   }
   const raw = await fs.readFile(file, 'utf8')
   return JSON.parse(raw)
+}
+
+export async function loadSchedules(slug: string): Promise<DatasetSchedule[]> {
+  const file = await resolveDataFile(slug, 'schedules.json')
+  if (!file) return []
+  const raw = await fs.readFile(file, 'utf8')
+  try {
+    const schedules = JSON.parse(raw)
+    return Array.isArray(schedules) ? (schedules as DatasetSchedule[]) : []
+  } catch (error) {
+    console.warn(`[city-data] Failed to parse schedules for ${slug}`, error)
+    return []
+  }
 }
 
 export async function getStopIndex(slug: string): Promise<Map<number, DatasetStop>> {
@@ -446,6 +491,121 @@ export async function getRoutesServingStop(slug: string, stopNumericId: number):
     }
   }
   return metas
+}
+
+function parseTimeToMinutes(value: string): number | null {
+  const trimmed = value.trim()
+  const match = /^([0-9]{1,2}):([0-9]{2})$/.exec(trimmed)
+  if (!match) return null
+  const hours = Number.parseInt(match[1], 10)
+  const minutes = Number.parseInt(match[2], 10)
+  if (!Number.isFinite(hours) || !Number.isFinite(minutes)) return null
+  return hours * 60 + minutes
+}
+
+function minutesToClock(minutes: number) {
+  const normalized = ((minutes % 1440) + 1440) % 1440
+  const h = Math.floor(normalized / 60)
+  const m = normalized % 60
+  return `${h.toString().padStart(2, '0')}:${m.toString().padStart(2, '0')}`
+}
+
+export async function getStopDepartures(slug: string, stopId: number, limit = 3): Promise<StopDepartureEstimate[]> {
+  const schedules = await loadSchedules(slug)
+  if (!schedules.length) return []
+
+  const targetNumeric = toNumericId(String(stopId))
+  const now = new Date()
+  const nowMinutes = now.getHours() * 60 + now.getMinutes()
+
+  type Accumulator = {
+    routeCode: string
+    routeName?: string | null
+    direction?: string | null
+    label?: string | null
+    serviceId?: string | null
+    dayLine?: string | null
+    times: Array<{ absoluteMinutes: number; display: string }>
+  }
+
+  const grouped = new Map<string, Accumulator>()
+
+  for (const schedule of schedules) {
+    const routeCode = schedule.route_code
+    const routeName = schedule.title ?? schedule.route_code
+    const variants = Array.isArray(schedule.variants) ? schedule.variants : []
+    for (const variant of variants) {
+      const columns = Array.isArray(variant.columns) ? variant.columns : []
+      for (const column of columns) {
+        const numeric = toNumericId(column.stop_id)
+        if (numeric !== targetNumeric) continue
+        const key = `${routeCode}:${column.direction ?? variant.variant_id ?? column.label ?? 'default'}`
+        const entry = grouped.get(key) ?? {
+          routeCode,
+          routeName,
+          direction: column.direction ?? undefined,
+          label: column.label ?? undefined,
+          serviceId: variant.service_id ?? undefined,
+          dayLine: variant.day_line ?? variant.day_type ?? undefined,
+          times: [],
+        }
+        const times = Array.isArray(column.times) ? column.times : []
+        for (const rawTime of times) {
+          const baseMinutes = parseTimeToMinutes(rawTime)
+          if (baseMinutes == null) continue
+          entry.times.push({ absoluteMinutes: baseMinutes, display: minutesToClock(baseMinutes) })
+        }
+        grouped.set(key, entry)
+      }
+    }
+  }
+
+  const results: StopDepartureEstimate[] = []
+
+  grouped.forEach((entry) => {
+    if (!entry.times.length) return
+    const enriched = entry.times.map(({ absoluteMinutes, display }) => {
+      const totalMinutes = absoluteMinutes
+      const baseMinutes = ((totalMinutes % 1440) + 1440) % 1440
+      const dayCycles = Math.floor(totalMinutes / 1440)
+      let minutesUntil = baseMinutes - nowMinutes + dayCycles * 1440
+      let dayOffset = dayCycles
+      if (minutesUntil < 0) {
+        minutesUntil += 1440
+        dayOffset += 1
+      }
+      return { display, minutesUntil, dayOffset }
+    })
+
+    enriched.sort((a, b) => a.minutesUntil - b.minutesUntil)
+
+    const nextTimes = enriched.slice(0, Math.max(1, limit)).map((item) => ({
+      time: item.display,
+      minutesUntil: item.minutesUntil,
+      dayOffset: item.dayOffset,
+    }))
+
+    if (!nextTimes.length) return
+
+    results.push({
+      routeCode: entry.routeCode,
+      routeName: entry.routeName,
+      direction: entry.direction,
+      label: entry.label,
+      serviceId: entry.serviceId,
+      dayLine: entry.dayLine,
+      nextTimes,
+      allTimes: entry.times.map((time) => time.display),
+    })
+  })
+
+  results.sort((a, b) => {
+    const aMinutes = a.nextTimes[0]?.minutesUntil ?? Number.POSITIVE_INFINITY
+    const bMinutes = b.nextTimes[0]?.minutesUntil ?? Number.POSITIVE_INFINITY
+    return aMinutes - bMinutes
+  })
+
+  return results
 }
 
 function haversineMeters(lat1: number, lon1: number, lat2: number, lon2: number) {

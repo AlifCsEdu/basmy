@@ -7,6 +7,7 @@ import {
   type DatasetStop,
 } from '@/lib/data/city-data'
 import type { RouteRecord, RouteStopRecord, StopRecord } from '@/lib/serializers'
+import { deriveNumericStopId } from '@/lib/utils/stop-id'
 
 type SupabaseStopRow = {
   id?: number
@@ -30,13 +31,7 @@ type SupabaseRouteStopRow = {
 }
 
 function toNumericId(value: string | number | null | undefined) {
-  if (typeof value === 'number') return value
-  if (typeof value === 'string') {
-    const digits = value.replace(/\D+/g, '')
-    if (!digits) return Number.NaN
-    return Number(digits)
-  }
-  return Number.NaN
+  return deriveNumericStopId(value)
 }
 
 function mapDirectionId(direction: string | null | undefined) {

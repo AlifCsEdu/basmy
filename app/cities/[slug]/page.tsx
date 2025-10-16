@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { normalizeCitySlug } from '@/lib/data/city-data'
 import { fetchCities, fetchRouteSummaries, fetchStops } from '@/lib/data/fetchers'
+import { deriveNumericStopId } from '@/lib/utils/stop-id'
 
 interface Params {
   slug: string
@@ -39,8 +40,8 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
 
   const stopCards = stops
     .map((s) => {
-      const numericId = Number(String(s.stop_id).replace(/\D+/g, ''))
-      if (!Number.isFinite(numericId) || numericId <= 0) return null
+      const numericId = deriveNumericStopId(s.stop_id)
+      if (!Number.isFinite(numericId)) return null
       const routes = Array.isArray(s.routes)
         ? (s.routes.map((rid) => routeLookup.get(rid) ?? rid).filter(Boolean).slice(0, 3) as string[])
         : []

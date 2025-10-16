@@ -7,11 +7,7 @@ import type {
   RouteSummary,
 } from '@/lib/data/city-data'
 import { AVERAGE_MINUTES_PER_STOP } from '@/lib/schedules'
-
-function toNumericId(stopId: string) {
-  const digits = stopId.replace(/\D+/g, '')
-  return Number(digits)
-}
+import { deriveNumericStopId } from '@/lib/utils/stop-id'
 
 const debugLog = (...args: any[]) => {
   if (process.env.DEBUG_JOURNEY === '1') {
@@ -167,7 +163,7 @@ export async function supaPlanJourney(slug: string, originStopId: number, destin
     name: row.routes.name,
     dir: row.direction,
     seq: row.sequence,
-    stop_id: typeof row.stop_id === 'number' ? row.stop_id : toNumericId(String(row.stop_id)),
+    stop_id: typeof row.stop_id === 'number' ? row.stop_id : deriveNumericStopId(String(row.stop_id)),
     stop_name: row.stop_name,
   }))
 
