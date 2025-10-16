@@ -2,6 +2,7 @@ import { errorJson, successJson } from '@/lib/api/response'
 import { listDatasetCities, loadStops, type DatasetCity, type DatasetStop } from '@/lib/data/city-data'
 import { isSupabaseEnabled } from '@/lib/supabase/client'
 import { supaListCities, supaLoadStops } from '@/lib/data/supabase-data'
+import { deriveNumericStopId, cleanStopCode } from '@/lib/utils/stop-id'
 
 
 type NormalizedStop = {
@@ -67,14 +68,12 @@ export async function GET(request: Request, { params }: RouteContext) {
     : dsStops
 
   const stops = filtered.reduce<NormalizedStop[]>((acc, s) => {
-    const digits = s.stop_id.replace(/\D+/g, '')
-    if (!digits) return acc
-    const numericId = Number.parseInt(digits, 10)
-    if (Number.isNaN(numericId)) return acc
+    const numericId = deriveNumericStopId(s.stop_id)
+    if (!Number.isFinite(numericId)) return acc
     acc.push({
       id: numericId,
       name: s.name,
-      code: typeof s.stop_id === 'string' ? s.stop_id : null,
+      code: cleanStopCode(typeof s.stop_id === 'string' ? s.stop_id : null),
       latitude: typeof s.latitude === 'number' ? s.latitude : null,
       longitude: typeof s.longitude === 'number' ? s.longitude : null,
       routes: Array.isArray(s.routes) ? s.routes : [],

@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useTranslation } from '@/lib/i18n/context'
+import { CitySwitcher } from '@/components/public/city-switcher'
 
 export function SiteHeader() {
   const pathname = usePathname()
@@ -51,6 +52,8 @@ export function SiteHeader() {
               )
             })}
           </nav>
+
+          <CitySwitcher variant="header" align="right" size="sm" testId="city-switcher-header" />
 
           <div className="flex items-center gap-1 rounded-full border border-white/10 bg-white/5 p-1">
             <button
@@ -134,6 +137,10 @@ export function SiteHeader() {
                   )
                 })}
               </nav>
+
+              <div className="mt-4">
+                <CitySwitcher variant="form" align="left" />
+              </div>
 
               <motion.div
                 initial={{ opacity: 0 }}

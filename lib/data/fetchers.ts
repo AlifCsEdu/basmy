@@ -7,6 +7,7 @@ import {
   getStopByNumericId as getDatasetStopByNumericId,
   getRoutesServingStop as getDatasetRoutesServingStop,
   findNearbyStops as findNearbyDatasetStops,
+  getStopDepartures as getDatasetStopDepartures,
   type DatasetCity,
   type DatasetStop,
   type RouteDetail,
@@ -118,4 +119,9 @@ export async function fetchNearbyStops(slug: string, stopId: number, limit = 8) 
     () => supaFindNearbyStops(slug, stopId, limit),
     () => findNearbyDatasetStops(slug, stopId, limit)
   )
+}
+
+export async function fetchStopDepartures(slug: string, stopId: number, limit = 3) {
+  const data = await getDatasetStopDepartures(slug, stopId, limit)
+  return { data, source: 'dataset' as DataSource }
 }

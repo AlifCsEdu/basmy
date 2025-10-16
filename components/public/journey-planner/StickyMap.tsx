@@ -18,6 +18,17 @@ interface StickyMapProps {
   selectedRoute?: {
     code: string
     stops: StopOption[]
+    segments?: Array<{
+      type: 'ride' | 'transfer'
+      label: string
+      color: string
+      stops: StopOption[]
+    }>
+    walkingSegments?: Array<{
+      from: StopOption
+      to: StopOption
+      minutes?: number
+    }>
   }
   hasResults: boolean
 }
@@ -76,6 +87,8 @@ export function StickyMap({
                 originStop={originStop}
                 destinationStop={destinationStop}
                 routeStops={selectedRoute?.stops || []}
+                routeSegments={selectedRoute?.segments || []}
+                walkingSegments={selectedRoute?.walkingSegments || []}
                 allStops={allStops}
                 refreshKey={invalidateKey}
               />
@@ -130,6 +143,8 @@ export function StickyMap({
                   originStop={originStop}
                   destinationStop={destinationStop}
                   routeStops={selectedRoute?.stops || []}
+                  routeSegments={selectedRoute?.segments || []}
+                  walkingSegments={selectedRoute?.walkingSegments || []}
                   allStops={allStops}
                   refreshKey={invalidateKey}
                 />
@@ -172,6 +187,8 @@ export function StickyMap({
                   originStop={originStop}
                   destinationStop={destinationStop}
                   routeStops={selectedRoute?.stops || []}
+                  routeSegments={selectedRoute?.segments || []}
+                  walkingSegments={selectedRoute?.walkingSegments || []}
                   allStops={allStops}
                   refreshKey={invalidateKey}
                 />

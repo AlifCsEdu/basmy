@@ -1,6 +1,7 @@
 import { getSupabase, isSupabaseEnabled } from '@/lib/supabase/client'
 import { listDatasetCities, loadRoutes, type DatasetRoute } from '@/lib/data/city-data'
 import { supaGetRouteDetail } from '@/lib/data/supabase-data'
+import { deriveNumericStopId } from '@/lib/utils/stop-id'
 
 function toRouteRecord(row: any, cityId: number) {
   return {
@@ -183,29 +184,32 @@ export async function getRoutesByCodeWithDetails(cityId: number, routeCode: stri
       createdAt: null,
       updatedAt: null,
     }
-    const routeStops = seq.map((s: any) => ({
-      id: `${match.route_id}:${direction}:${s.sequence}`,
-      routeId: match.route_id,
-      stopId: Number(String(s.stop_id).replace(/\D+/g, '')),
-      sequence: s.sequence,
-      travelTimeToNext: null,
-      createdAt: null,
-      stop: {
-        id: Number(String(s.stop_id).replace(/\D+/g, '')),
-        cityId,
-        code: null,
-        name: s.stop_name,
-        latitude: s.latitude,
-        longitude: s.longitude,
-        location: null,
-        servingRoutes: [],
-        facilities: [],
-        active: true,
+    const routeStops = seq.map((s: any) => {
+      const stopNumericId = deriveNumericStopId(s.stop_id)
+      return {
+        id: `${match.route_id}:${direction}:${s.sequence}`,
+        routeId: match.route_id,
+        stopId: stopNumericId,
+        sequence: s.sequence,
+        travelTimeToNext: null,
         createdAt: null,
-        updatedAt: null,
-      },
-      route: route as any,
-    }))
+        stop: {
+          id: stopNumericId,
+          cityId,
+          code: null,
+          name: s.stop_name,
+          latitude: s.latitude,
+          longitude: s.longitude,
+          location: null,
+          servingRoutes: [],
+          facilities: [],
+          active: true,
+          createdAt: null,
+          updatedAt: null,
+        },
+        route: route as any,
+      }
+    })
     return { ...route, routeStops, schedules: [] as any[] }
   }
   const res = [] as any[]

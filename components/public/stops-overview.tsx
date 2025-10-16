@@ -3,6 +3,8 @@ import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import { useTranslation } from '@/lib/i18n/context'
+import { useCity } from '@/lib/context/city-context'
+import { deriveNumericStopId, cleanStopCode } from '@/lib/utils/stop-id'
 
 type Stop = {
   id: number
@@ -15,71 +17,65 @@ type Stop = {
 
 export function StopsOverview() {
   const { t } = useTranslation()
+  const { currentCity, currentCitySlug, loading: citiesLoading } = useCity()
   const [cards, setCards] = useState<Stop[]>([])
   const [loading, setLoading] = useState(true)
-  const featuredCitySlug = cards[0]?.citySlug ?? null
-  const featuredCityName = cards[0]?.cityName ?? null
 
   useEffect(() => {
+    if (!currentCitySlug) {
+      setCards([])
+      setLoading(citiesLoading)
+      return
+    }
+
     async function fetchStops() {
       try {
-        const citiesRes = await fetch('/api/cities')
-        if (!citiesRes.ok) throw new Error(`Failed to fetch cities (${citiesRes.status})`)
-        const citiesPayload = await citiesRes.json()
-        const cityList =
-          Array.isArray(citiesPayload) ? citiesPayload : Array.isArray(citiesPayload?.cities)
-          ? citiesPayload.cities
-          : Array.isArray(citiesPayload?.data?.cities)
-          ? citiesPayload.data.cities
-          : []
-
-        if (!cityList?.length) {
-          setCards([])
-          return
-        }
-
-        const primaryCity = cityList[0]
-        const stopsRes = await fetch(`/api/${primaryCity.slug}/stops`)
-        if (!stopsRes.ok) throw new Error(`Failed to fetch stops (${stopsRes.status})`)
-        const stopsPayload = await stopsRes.json()
+        setLoading(true)
+        const res = await fetch(`/api/${currentCitySlug}/stops`)
+        if (!res.ok) throw new Error(`Failed to fetch stops (${res.status})`)
+        const payload = await res.json()
         const stopsList =
-          Array.isArray(stopsPayload) ? stopsPayload : Array.isArray(stopsPayload?.stops)
-          ? stopsPayload.stops
-          : Array.isArray(stopsPayload?.data?.stops)
-          ? stopsPayload.data.stops
+          Array.isArray(payload) ? payload : Array.isArray(payload?.stops)
+          ? payload.stops
+          : Array.isArray(payload?.data?.stops)
+          ? payload.data.stops
           : []
 
         const normalizedStops: Stop[] = []
         for (const stop of stopsList) {
           if (normalizedStops.length >= 6) break
           const idCandidate = stop.id ?? stop.stop_id ?? stop.stopId ?? stop.stop_code ?? null
-          const numericId = typeof idCandidate === 'number' ? idCandidate : Number(String(idCandidate).replace(/\D+/g, ''))
-          if (!Number.isFinite(numericId) || numericId <= 0) continue
+          const numericId = deriveNumericStopId(idCandidate)
+          if (!Number.isFinite(numericId)) continue
 
           normalizedStops.push({
             id: numericId,
             name: stop.name ?? '',
-            code: stop.code ?? stop.stop_code ?? null,
+            code: cleanStopCode(stop.code ?? stop.stop_code ?? null),
             servingRoutes: Array.isArray(stop.servingRoutes)
               ? stop.servingRoutes
               : Array.isArray(stop.routes)
               ? stop.routes
               : [],
-            citySlug: primaryCity.slug,
-            cityName: primaryCity.name,
+            citySlug: currentCitySlug ?? undefined,
+            cityName: currentCity?.name ?? undefined,
           })
         }
 
         setCards(normalizedStops)
       } catch (error) {
         console.error('Failed to fetch stops:', error)
+        setCards([])
       } finally {
         setLoading(false)
       }
     }
-    
-    fetchStops()
-  }, [])
+
+    void fetchStops()
+  }, [currentCity, currentCitySlug, citiesLoading])
+
+  const featuredCitySlug = currentCitySlug ?? cards[0]?.citySlug ?? null
+  const featuredCityName = currentCity?.name ?? cards[0]?.cityName ?? null
 
   if (loading) {
     return (

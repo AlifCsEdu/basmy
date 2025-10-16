@@ -40,11 +40,13 @@
   },
   "planner": {
     "title": "Plan your bus journey",
-    "subtitle": "Select city, origin stop and destination to view direct routes or transfers with estimated travel time.",
+    "subtitle": "Choose your origin and destination stops in the active city to compare direct and transfer journeys.",
     "quickPlanner": "Quick Planner",
-    "step1": "1. Select City",
-    "step2": "2. Origin Stop",
-    "step3": "3. Destination Stop",
+    "cityActiveLabel": "Active city",
+    "cityFallback": "Select a city",
+    "cityMissing": "Use the switcher to choose a city before planning.",
+    "step2": "Origin stop",
+    "step3": "Destination stop",
     "city": "City",
     "originStop": "Origin Stop",
     "destinationStop": "Destination Stop",
@@ -73,10 +75,42 @@
     "segmentPlural": "segments",
     "intermediateStopSingular": "intermediate stop",
     "intermediateStopPlural": "intermediate stops",
+    "metrics": {
+      "title": "Journey insights",
+      "fastest": "Fastest option",
+      "average": "Average travel time",
+      "coverage": "Stops covered",
+      "routes": "Routes involved"
+    },
+    "sort": {
+      "label": "Sort",
+      "fastest": "Fastest",
+      "fewestStops": "Fewest stops",
+      "fewestTransfers": "Fewest transfers"
+    },
+    "filters": {
+      "label": "Filters",
+      "lowTransfers": "≤1 transfer",
+      "shortWalk": "Short walk",
+      "empty": "No filters applied",
+      "clear": "Clear filters"
+    },
+    "recentPlans": "Recent plans",
+    "clearRecent": "Clear recent",
+    "savedPlans": "Saved itineraries",
+    "applySaved": "Apply plan",
+    "removeSaved": "Remove",
+    "mapPanelTitle": "Route map",
+    "mapPanelSubtitle": "Highlight stops, walking links, and live segments.",
+    "selectedRoute": "Selected route",
+    "selectRouteHint": "Select a route above to preview the stop sequence.",
+    "tryDifferentStops": "Try different stops or adjust the filters.",
     "error": {
-      "selectAll": "Please select city and origin/destination stops.",
-      "mustDiffer": "Origin and destination stops must differ."
-    }
+      "selectAll": "Select a city plus both stops before planning.",
+      "mustDiffer": "Origin and destination stops must differ.",
+      "generic": "Failed to load suggestions. Please try again later."
+    },
+    "step1": "1. Select City"
   },
   "cities": {
     "title": "Cities",
