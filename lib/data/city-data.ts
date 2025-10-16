@@ -2,7 +2,7 @@ import fsSync from 'fs'
 import { promises as fs } from 'fs'
 import path from 'path'
 import { AVERAGE_MINUTES_PER_STOP } from '@/lib/schedules'
-import { deriveNumericStopId } from '@/lib/utils/stop-id'
+import { deriveNumericStopId, deriveStopKey } from '@/lib/utils/stop-id'
 
 export type DatasetCity = { slug: string; name: string; id: number }
 
@@ -10,6 +10,27 @@ const DEFAULT_DATA_ROOTS = [
   path.resolve(process.cwd(), 'city_data(new)'),
   path.resolve(process.cwd(), 'city_data'),
 ]
+
+type CacheEntry<T> = { expires: number; value: T }
+
+const DATA_CACHE_TTL_MS = Number(process.env.DATA_CACHE_TTL_MS ?? 5 * 60 * 1000)
+
+const datasetCache = new Map<string, CacheEntry<unknown>>()
+
+function cacheKey(parts: (string | number)[]) {
+  return parts.join('|')
+}
+
+async function getCached<T>(key: string, loader: () => Promise<T>): Promise<T> {
+  const entry = datasetCache.get(key) as CacheEntry<T> | undefined
+  const now = Date.now()
+  if (entry && entry.expires > now) {
+    return entry.value
+  }
+  const value = await loader()
+  datasetCache.set(key, { value, expires: now + DATA_CACHE_TTL_MS })
+  return value
+}
 
 function resolveConfiguredRoots() {
   const env = process.env.CITY_DATA_DIRS
@@ -76,40 +97,53 @@ async function resolveDataFile(slug: string, file: string) {
   return null
 }
 
-export async function listDatasetCities(): Promise<DatasetCity[]> {
-  const seen = new Map<string, DatasetCity>()
-
+async function collectDataFiles(slug: string, file: string) {
+  const files: string[] = []
   for (const base of getDataDirs()) {
-    const entries = await fs.readdir(base, { withFileTypes: true }).catch(() => [])
-    for (const entry of entries) {
-      if (!entry.isDirectory()) continue
-
-      const slug = entry.name
-      if (seen.has(slug)) continue
-
-      const hasStops = await fileExists(path.join(base, slug, 'stops.json'))
-      const hasRoutes = await fileExists(path.join(base, slug, 'routes.json'))
-      if (!hasStops || !hasRoutes) {
-        // Some of the newer dumps only contain CSV scaffolding — skip until JSON is generated.
-        continue
-      }
-
-      const name = CITY_NAME_BY_SLUG[slug] ?? slug
-      seen.set(slug, { slug, name, id: seen.size + 1 })
+    const candidate = path.join(base, slug, file)
+    if (await fileExists(candidate)) {
+      files.push(candidate)
     }
   }
+  return files
+}
 
-  if (!seen.size) {
-    Object.keys(CITY_NAME_BY_SLUG)
-      .sort()
-      .forEach((slug, index) => {
-        seen.set(slug, { slug, name: CITY_NAME_BY_SLUG[slug], id: index + 1 })
-      })
-  }
+export async function listDatasetCities(): Promise<DatasetCity[]> {
+  return getCached(cacheKey(['cities', 'dataset', process.env.CITY_DATA_DIRS ?? '']), async () => {
+    const seen = new Map<string, DatasetCity>()
 
-  return Array.from(seen.values())
-    .sort((a, b) => a.slug.localeCompare(b.slug))
-    .map((city, index) => ({ ...city, id: index + 1 }))
+    for (const base of getDataDirs()) {
+      const entries = await fs.readdir(base, { withFileTypes: true }).catch(() => [])
+      for (const entry of entries) {
+        if (!entry.isDirectory()) continue
+
+        const slug = entry.name
+        if (seen.has(slug)) continue
+
+        const hasStops = await fileExists(path.join(base, slug, 'stops.json'))
+        const hasRoutes = await fileExists(path.join(base, slug, 'routes.json'))
+        if (!hasStops || !hasRoutes) {
+          // Some of the newer dumps only contain CSV scaffolding — skip until JSON is generated.
+          continue
+        }
+
+        const name = CITY_NAME_BY_SLUG[slug] ?? slug
+        seen.set(slug, { slug, name, id: seen.size + 1 })
+      }
+    }
+
+    if (!seen.size) {
+      Object.keys(CITY_NAME_BY_SLUG)
+        .sort()
+        .forEach((slug, index) => {
+          seen.set(slug, { slug, name: CITY_NAME_BY_SLUG[slug], id: index + 1 })
+        })
+    }
+
+    return Array.from(seen.values())
+      .sort((a, b) => a.slug.localeCompare(b.slug))
+      .map((city, index) => ({ ...city, id: index + 1 }))
+  })
 }
 
 // dataset types
@@ -177,34 +211,192 @@ function toNumericId(stopId: string): number {
 }
 
 export async function loadStops(slug: string): Promise<DatasetStop[]> {
-  const file = await resolveDataFile(slug, 'stops.json')
-  if (!file) {
-    throw new Error(`Dataset stops.json not found for city "${slug}". Ensure city_data(new) is populated.`)
-  }
-  const raw = await fs.readFile(file, 'utf8')
-  return JSON.parse(raw)
+  return getCached(cacheKey(['stops', slug, process.env.CITY_DATA_DIRS ?? '']), async () => {
+    const files = await collectDataFiles(slug, 'stops.json')
+    if (!files.length) {
+      throw new Error(`Dataset stops.json not found for city "${slug}". Ensure city_data(new) is populated.`)
+    }
+
+    const seen = new Set<string>()
+    const merged: DatasetStop[] = []
+
+    for (const file of files) {
+      const raw = await fs.readFile(file, 'utf8')
+      const stops: DatasetStop[] = JSON.parse(raw)
+      for (const stop of stops) {
+        const key = deriveStopKey(stop.stop_id ?? stop.name ?? null)
+        if (seen.has(key)) continue
+        seen.add(key)
+        merged.push(stop)
+      }
+    }
+
+    return merged
+  })
 }
 
 export async function loadRoutes(slug: string): Promise<DatasetRoute[]> {
-  const file = await resolveDataFile(slug, 'routes.json')
-  if (!file) {
-    throw new Error(`Dataset routes.json not found for city "${slug}". Ensure city_data(new) is populated.`)
+  return getCached(cacheKey(['routes', slug, process.env.CITY_DATA_DIRS ?? '']), async () => {
+    const files = await collectDataFiles(slug, 'routes.json')
+    if (!files.length) {
+      throw new Error(`Dataset routes.json not found for city "${slug}". Ensure city_data(new) is populated.`)
+    }
+
+    const byKey = new Map<string, DatasetRoute>()
+    const order: string[] = []
+
+    for (const file of files) {
+      const raw = await fs.readFile(file, 'utf8')
+      const routes: DatasetRoute[] = JSON.parse(raw)
+      for (const route of routes) {
+        if (!route) continue
+        const keySource = route.route_code ?? route.route_id ?? route.name
+        if (!keySource) continue
+        const key = String(keySource).trim().toLowerCase()
+        if (!key.length) continue
+
+        const incomingStops = Array.isArray(route.stops) ? route.stops.length : 0
+        if (!byKey.has(key)) {
+          byKey.set(key, route)
+          order.push(key)
+          continue
+        }
+
+        const existing = byKey.get(key)!
+        const existingStops = Array.isArray(existing.stops) ? existing.stops.length : 0
+        if (incomingStops > existingStops) {
+          byKey.set(key, route)
+        }
+      }
+    }
+
+    return order
+      .map((key) => byKey.get(key))
+      .filter((route): route is DatasetRoute => Boolean(route))
+  })
+}
+
+function normalizeTimes(times: string[]): string[] {
+  const set = new Set<string>()
+  for (const time of times) {
+    const trimmed = typeof time === 'string' ? time.trim() : ''
+    if (trimmed) set.add(trimmed)
   }
-  const raw = await fs.readFile(file, 'utf8')
-  return JSON.parse(raw)
+  return Array.from(set)
+}
+
+function scheduleColumnKey(column: DatasetScheduleColumn) {
+  return [column.stop_id?.toLowerCase() ?? '', column.direction ?? '', column.label ?? ''].join('|')
+}
+
+function mergeScheduleColumn(target: DatasetScheduleColumn, source: DatasetScheduleColumn) {
+  const combinedTimes = normalizeTimes([...(target.times ?? []), ...(source.times ?? [])])
+  target.times = combinedTimes
+  if (!target.direction && source.direction) target.direction = source.direction
+  if (!target.label && source.label) target.label = source.label
+}
+
+function scheduleVariantKey(variant: DatasetScheduleVariant) {
+  return (
+    variant.variant_id?.toLowerCase() ??
+    [variant.service_id ?? '', variant.day_line ?? variant.day_type ?? '', variant.columns?.length ?? 0].join('|')
+  )
+}
+
+function mergeScheduleVariant(target: DatasetScheduleVariant, source: DatasetScheduleVariant) {
+  if (!Array.isArray(target.columns)) target.columns = []
+  const columnMap = new Map<string, DatasetScheduleColumn>()
+  for (const column of target.columns) {
+    columnMap.set(scheduleColumnKey(column), column)
+  }
+
+  for (const column of source.columns ?? []) {
+    const key = scheduleColumnKey(column)
+    const existing = columnMap.get(key)
+    if (existing) {
+      mergeScheduleColumn(existing, column)
+    } else {
+      const clone = { ...column, times: normalizeTimes(column.times ?? []) }
+      target.columns.push(clone)
+      columnMap.set(key, clone)
+    }
+  }
+
+  if (!target.day_line && source.day_line) target.day_line = source.day_line
+  if (!target.day_type && source.day_type) target.day_type = source.day_type
+  if (!target.service_id && source.service_id) target.service_id = source.service_id
+}
+
+function mergeScheduleRecord(target: DatasetSchedule, incoming: DatasetSchedule) {
+  const targetVariants = Array.isArray(target.variants) ? target.variants : []
+  const variantMap = new Map<string, DatasetScheduleVariant>()
+  for (const variant of targetVariants) {
+    variantMap.set(scheduleVariantKey(variant), variant)
+  }
+
+  for (const variant of incoming.variants ?? []) {
+    const key = scheduleVariantKey(variant)
+    const existing = variantMap.get(key)
+    if (existing) {
+      mergeScheduleVariant(existing, variant)
+    } else {
+      const clone: DatasetScheduleVariant = {
+        ...variant,
+        columns: (variant.columns ?? []).map((column) => ({ ...column, times: normalizeTimes(column.times ?? []) })),
+      }
+      targetVariants.push(clone)
+      variantMap.set(key, clone)
+    }
+  }
+
+  target.variants = targetVariants
+  if (!target.title && incoming.title) target.title = incoming.title
 }
 
 export async function loadSchedules(slug: string): Promise<DatasetSchedule[]> {
-  const file = await resolveDataFile(slug, 'schedules.json')
-  if (!file) return []
-  const raw = await fs.readFile(file, 'utf8')
-  try {
-    const schedules = JSON.parse(raw)
-    return Array.isArray(schedules) ? (schedules as DatasetSchedule[]) : []
-  } catch (error) {
-    console.warn(`[city-data] Failed to parse schedules for ${slug}`, error)
-    return []
-  }
+  return getCached(cacheKey(['schedules', slug, process.env.CITY_DATA_DIRS ?? '']), async () => {
+    const files = await collectDataFiles(slug, 'schedules.json')
+    if (!files.length) return []
+
+    const byRoute = new Map<string, DatasetSchedule>()
+
+    for (const file of files) {
+      let parsed: unknown
+      try {
+        const raw = await fs.readFile(file, 'utf8')
+        parsed = JSON.parse(raw)
+      } catch (error) {
+        console.warn(`[city-data] Failed to parse schedules for ${slug} (${file})`, error)
+        continue
+      }
+
+      const schedules = Array.isArray(parsed) ? (parsed as DatasetSchedule[]) : []
+      for (const schedule of schedules) {
+        if (!schedule || !schedule.route_code) continue
+        const key = schedule.route_code.trim().toLowerCase()
+        if (!key.length) continue
+
+        const existing = byRoute.get(key)
+        if (existing) {
+          mergeScheduleRecord(existing, schedule)
+        } else {
+          const clone: DatasetSchedule = {
+            ...schedule,
+            variants: (schedule.variants ?? []).map((variant) => ({
+              ...variant,
+              columns: (variant.columns ?? []).map((column) => ({
+                ...column,
+                times: normalizeTimes(column.times ?? []),
+              })),
+            })),
+          }
+          byRoute.set(key, clone)
+        }
+      }
+    }
+
+    return Array.from(byRoute.values())
+  })
 }
 
 export async function getStopIndex(slug: string): Promise<Map<number, DatasetStop>> {

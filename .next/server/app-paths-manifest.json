@@ -1,0 +1,10 @@
+{
+  "/api/cities/route": "app/api/cities/route.js",
+  "/api/[city]/stops/route": "app/api/[city]/stops/route.js",
+  "/api/[city]/journey-planner/route": "app/api/[city]/journey-planner/route.js",
+  "/page": "app/page.js",
+  "/cities/[slug]/page": "app/cities/[slug]/page.js",
+  "/stops/[stopId]/page": "app/stops/[stopId]/page.js",
+  "/cities/[slug]/routes/[routeCode]/page": "app/cities/[slug]/routes/[routeCode]/page.js",
+  "/planner/page": "app/planner/page.js"
+}

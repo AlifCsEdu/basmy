@@ -98,6 +98,117 @@ async function readJson(filePath) {
   return JSON.parse(raw)
 }
 
+async function collectDataFiles(slug, file) {
+  const files = []
+  for (const base of resolveDataRoots()) {
+    const candidate = path.join(base, slug, file)
+    if (await fileExists(candidate)) {
+      files.push(candidate)
+    }
+  }
+  return files
+}
+
+async function loadMergedStops(slug) {
+  const files = await collectDataFiles(slug, 'stops.json')
+  if (!files.length) {
+    throw new Error(`Dataset stops.json not found for city "${slug}"`)
+  }
+
+  const seen = new Set()
+  const merged = []
+
+  for (const file of files) {
+    const stops = await readJson(file)
+    for (const stop of stops) {
+      const identifier = stop.stop_id ?? stop.id ?? stop.name ?? ''
+      const numericKey = toNumericId(identifier)
+      const key = `id:${numericKey}`
+      if (seen.has(key)) continue
+      seen.add(key)
+      merged.push(stop)
+    }
+  }
+
+  return merged
+}
+
+async function loadMergedRoutes(slug) {
+  const files = await collectDataFiles(slug, 'routes.json')
+  if (!files.length) {
+    throw new Error(`Dataset routes.json not found for city "${slug}"`)
+  }
+
+  const byKey = new Map()
+  const order = []
+
+  for (const file of files) {
+    const routes = await readJson(file)
+    for (const route of routes) {
+      if (!route) continue
+      const keySource = route.route_code ?? route.route_id ?? route.name
+      if (!keySource) continue
+      const key = String(keySource).trim().toLowerCase()
+      if (!key.length) continue
+
+      const incomingStops = Array.isArray(route.stops) ? route.stops.length : 0
+      if (!byKey.has(key)) {
+        byKey.set(key, route)
+        order.push(key)
+        continue
+      }
+
+      const existing = byKey.get(key)
+      const existingStops = Array.isArray(existing?.stops) ? existing.stops.length : 0
+      if (incomingStops > existingStops) {
+        byKey.set(key, route)
+      }
+    }
+  }
+
+  return order.map((key) => byKey.get(key)).filter(Boolean)
+}
+
+async function loadMergedSchedules(slug) {
+  const files = await collectDataFiles(slug, 'schedules.json')
+  if (!files.length) return []
+  const merged = new Map()
+
+  for (const file of files) {
+    try {
+      const schedules = await readJson(file)
+      if (!Array.isArray(schedules)) continue
+      for (const schedule of schedules) {
+        if (!schedule || !schedule.route_code) continue
+        const key = String(schedule.route_code).trim().toLowerCase()
+        if (!key.length) continue
+        if (!merged.has(key)) {
+          merged.set(key, schedule)
+          continue
+        }
+        // Merge simple arrays by preferring incoming variants that are not already present
+        const existing = merged.get(key)
+        if (!Array.isArray(existing?.variants) || !Array.isArray(schedule.variants)) continue
+        const seen = new Set((existing.variants ?? []).map((variant) => variant?.variant_id ?? variant?.day_line ?? ''))
+        const nextVariants = [...existing.variants]
+        for (const variant of schedule.variants) {
+          const signature = variant?.variant_id ?? variant?.day_line ?? ''
+          if (!seen.has(signature)) {
+            nextVariants.push(variant)
+            seen.add(signature)
+          }
+        }
+        existing.variants = nextVariants
+        merged.set(key, existing)
+      }
+    } catch (error) {
+      console.warn(`⚠️  Failed to parse schedules for ${slug} from ${file}`, error)
+    }
+  }
+
+  return Array.from(merged.values())
+}
+
 async function gatherDatasetCities() {
   const roots = resolveDataRoots().filter((dir) => {
     try {
@@ -122,8 +233,6 @@ async function gatherDatasetCities() {
       seen.set(slug, {
         slug,
         name: CITY_NAME_BY_SLUG[slug] ?? slug,
-        stopsPath,
-        routesPath,
       })
     }
   }
@@ -196,8 +305,9 @@ function summarize(citySlug, stops, routes, insertedStops, insertedRoutes, inser
 }
 
 async function ingestCity(supabase, city) {
-  const stops = await readJson(city.stopsPath)
-  const routes = await readJson(city.routesPath)
+  const stops = await loadMergedStops(city.slug)
+  const routes = await loadMergedRoutes(city.slug)
+  const schedules = await loadMergedSchedules(city.slug)
 
   const stopRows = []
   const skippedStops = []
@@ -286,6 +396,9 @@ async function ingestCity(supabase, city) {
     warnings.push(
       `ignored ${missingRouteStopCoords.length} route_stops missing coordinates (${missingRouteStopCoords.slice(0, 5).join(', ')}${missingRouteStopCoords.length > 5 ? ', ...' : ''})`
     )
+  }
+  if (!schedules.length) {
+    warnings.push('no schedules.json data detected')
   }
   if (warnings.length) {
     console.warn(`⚠️  ${city.slug}: ${warnings.join('; ')}`)

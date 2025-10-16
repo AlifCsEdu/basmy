@@ -1,5 +1,9 @@
 import { defineConfig, devices } from '@playwright/test'
 
+const playwrightPort = Number(process.env.PLAYWRIGHT_PORT ?? process.env.PORT ?? 3000)
+const baseURL = process.env.PLAYWRIGHT_BASE_URL ?? `http://localhost:${playwrightPort}`
+const devCommand = process.env.PLAYWRIGHT_DEV_COMMAND ?? `PORT=${playwrightPort} npm run dev`
+
 export default defineConfig({
   testDir: './tests/e2e',
   timeout: 60_000,
@@ -9,7 +13,7 @@ export default defineConfig({
   fullyParallel: true,
   reporter: [['list'], ['html', { open: 'never' }]],
   use: {
-    baseURL: process.env.PLAYWRIGHT_BASE_URL ?? 'http://localhost:3000',
+    baseURL,
     trace: 'on-first-retry',
     video: 'retain-on-failure',
     screenshot: 'only-on-failure',
@@ -39,8 +43,8 @@ export default defineConfig({
     },
   ],
   webServer: {
-    command: 'npm run dev',
-    url: 'http://localhost:3000',
+    command: devCommand,
+    url: baseURL,
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
   },

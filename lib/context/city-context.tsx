@@ -54,6 +54,7 @@ export function CityProvider({ children }: { children: ReactNode }) {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
   const hydratedRef = useRef(false)
+  const skipInitialFetchRef = useRef(false)
 
   const applySlug = useCallback(
     (slug: string | null, nextCities: CityRecord[]) => {
@@ -84,6 +85,26 @@ export function CityProvider({ children }: { children: ReactNode }) {
     }
   }, [])
 
+  useEffect(() => {
+    if (typeof window === 'undefined') return
+    const globalCities = (window as any).__BASMY_CITIES__
+    if (!Array.isArray(globalCities) || !globalCities.length) return
+    const normalized: CityRecord[] = globalCities
+      .map((entry: any) => ({
+        id: Number(entry.id ?? entry.cityId ?? 0),
+        slug: String(entry.slug ?? entry.citySlug ?? ''),
+        name: String(entry.name ?? entry.cityName ?? entry.slug ?? ''),
+      }))
+      .filter((entry) => entry.id && entry.slug && entry.name)
+    if (!normalized.length) return
+    setCities(normalized)
+    const storedSlug = loadStoredSlug()
+    const initialSlug = storedSlug && normalized.some((city) => city.slug === storedSlug) ? storedSlug : normalized[0].slug
+    applySlug(initialSlug, normalized)
+    setLoading(false)
+    skipInitialFetchRef.current = true
+  }, [applySlug, loadStoredSlug])
+
   const loadCities = useCallback(async () => {
     try {
       setLoading(true)
@@ -113,6 +134,11 @@ export function CityProvider({ children }: { children: ReactNode }) {
   }, [loadStoredSlug])
 
   useEffect(() => {
+    if (skipInitialFetchRef.current) {
+      skipInitialFetchRef.current = false
+      return
+    }
+
     const controller = new AbortController()
     fetchCityList(controller.signal)
       .then((list) => {

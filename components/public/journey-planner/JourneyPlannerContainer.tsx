@@ -10,7 +10,7 @@ import { ResultsTabs } from './ResultsTabs'
 import type { JourneyDirectPlan, JourneyTransferPlan, JourneyPlanMetadata, RouteSegment, StopOption } from './types'
 import { computeWalkingLeg, formatDistance } from './utils'
 
-const StickyMap = dynamic(() => import('./StickyMap').then((mod) => mod.StickyMap), { ssr: false })
+const MiniRouteMap = dynamic(() => import('@/components/public/mini-route-map'), { ssr: false })
 
 type PlannerSortOption = 'fastest' | 'fewestStops' | 'fewestTransfers'
 
@@ -220,6 +220,13 @@ export function JourneyPlannerContainer() {
   const pendingPlanRef = useRef<PendingSelection | null>(null)
   const pendingHighlightRef = useRef<{ type: 'direct' | 'transfer'; planId: string } | null>(null)
   const [filters, setFilters] = useState<{ lowTransfers: boolean; shortWalk: boolean }>({ lowTransfers: false, shortWalk: false })
+  const [panelOpen, setPanelOpen] = useState(true)
+  const [mapRefreshKey, setMapRefreshKey] = useState(0)
+
+  useEffect(() => {
+    const timer = setTimeout(() => setMapRefreshKey((key) => key + 1), 350)
+    return () => clearTimeout(timer)
+  }, [panelOpen])
 
   const activeCitySlug = currentCity?.slug ?? currentCitySlug ?? ''
 
@@ -909,348 +916,237 @@ export function JourneyPlannerContainer() {
     )
   }
 
-  return (
-    <section className="relative isolate overflow-hidden rounded-3xl border border-white/10 bg-slate-950/60">
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-pink-500/10 via-slate-900/15 to-sky-500/10" />
 
-      <div className="relative mx-auto flex flex-col gap-10 px-4 py-10 sm:px-6 lg:max-w-7xl lg:flex-row lg:items-start lg:gap-12 lg:px-10">
-        <div className="flex-1 space-y-8">
-          <header className="space-y-4">
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1 text-xs uppercase tracking-[0.35em] text-white/60">
-              <span className="inline-flex h-1 w-6 rounded-full bg-pink-400" />
-              {t.planner?.quickPlanner ?? 'Quick planner'}
-            </div>
-            <div className="space-y-3">
-              <h2 className="text-balance text-[2.2rem] font-semibold leading-tight text-white sm:text-[2.5rem]">
-                {t.planner?.title ?? 'Plan your bus journey'}
-              </h2>
-              <p className="max-w-xl text-sm text-white/70 sm:text-base">
-                {t.planner?.subtitle ??
-                  'Select a city, choose your origin and destination stops, then compare fast or transfer routes with detailed maps.'}
-              </p>
-            </div>
-          </header>
+  const showMap = hasResults || stops.length > 0 || loading
 
-          <SearchForm
-            stops={stops}
-            originStopId={origin}
-            destinationStopId={destination}
-            onOriginChange={setOrigin}
-            onDestinationChange={setDestination}
-            onSwapStops={() => {
-              setOrigin(destination)
-              setDestination(origin)
-            }}
-            onSubmit={(event) => {
-              event.preventDefault()
-              if (activeCitySlug) {
-                void runPlannerSearch(activeCitySlug, origin, destination)
-              } else {
-                setError(plannerErrors.selectAll)
-              }
-            }}
-            isLoading={loading}
-            error={error}
-          />
+  const renderPanelContent = (scrollClass: string) => (
+    <>
+      <div className="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-4 lg:px-6 lg:py-6">
+        <div className="space-y-1">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-white/45">
+            {t.planner?.quickPlanner ?? 'Quick planner'}
+          </p>
+          <h2 className="text-lg font-semibold text-white lg:text-xl">
+            {t.planner?.title ?? 'Plan your bus journey'}
+          </h2>
+          <p className="hidden text-xs text-white/55 lg:block">
+            {t.planner?.subtitle ??
+              'Select a city, choose your origin and destination stops, then compare direct or transfer journeys.'}
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={() => setPanelOpen((prev) => !prev)}
+          className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.35em] text-white/70 transition hover:border-white/35 hover:text-white lg:hidden"
+        >
+          {panelOpen ? 'Lihat peta' : 'Buka panel'}
+        </button>
+      </div>
 
-          <div className="grid gap-4 sm:grid-cols-2">
-            {renderStopSummary(t.planner?.originStop ?? 'Origin stop', originStop, 'origin')}
-            {renderStopSummary(t.planner?.destinationStop ?? 'Destination stop', destinationStop, 'destination')}
-          </div>
+      <div className={scrollClass}>
+        <SearchForm
+          stops={stops}
+          originStopId={origin}
+          destinationStopId={destination}
+          onOriginChange={setOrigin}
+          onDestinationChange={setDestination}
+          onSwapStops={() => {
+            setOrigin(destination)
+            setDestination(origin)
+          }}
+          onSubmit={(event) => {
+            event.preventDefault()
+            if (activeCitySlug) {
+              void runPlannerSearch(activeCitySlug, origin, destination)
+            } else {
+              setError(plannerErrors.selectAll)
+            }
+          }}
+          isLoading={loading}
+          error={error}
+        />
 
-          {plannerStats && (
-            <div
-              className="rounded-3xl border border-white/10 bg-slate-900/70 p-6 shadow-2xl shadow-pink-500/10"
-              data-testid="planner-metrics"
-            >
-              <div className="flex flex-wrap items-baseline justify-between gap-3">
-                <h3 className="text-sm font-semibold uppercase tracking-[0.3em] text-white/60">
-                  {t.planner?.metrics?.title ?? 'Journey insights'}
-                </h3>
-                <span className="text-xs font-semibold text-white/60">
-                  {plannerStats.totalOptions} {t.planner?.options ?? 'options'}
-                </span>
-              </div>
-              <dl className="mt-4 grid gap-4 sm:grid-cols-2">
-                <div>
-                  <dt className="text-xs uppercase tracking-[0.3em] text-white/50">
-                    {t.planner?.metrics?.fastest ?? 'Fastest option'}
-                  </dt>
-                  <dd className="mt-1 text-lg font-semibold text-white">
-                    {plannerStats.fastestMinutes != null ? formatMinutes(plannerStats.fastestMinutes) : '—'}
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-xs uppercase tracking-[0.3em] text-white/50">
-                    {t.planner?.metrics?.average ?? 'Average travel time'}
-                  </dt>
-                  <dd className="mt-1 text-lg font-semibold text-white">
-                    {plannerStats.averageMinutes != null ? formatMinutes(plannerStats.averageMinutes) : '—'}
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-xs uppercase tracking-[0.3em] text-white/50">
-                    {t.planner?.metrics?.coverage ?? 'Stops covered'}
-                  </dt>
-                  <dd className="mt-1 text-lg font-semibold text-white">{plannerStats.uniqueStops}</dd>
-                </div>
-                <div>
-                  <dt className="text-xs uppercase tracking-[0.3em] text-white/50">
-                    {t.planner?.metrics?.routes ?? 'Routes involved'}
-                  </dt>
-                  <dd className="mt-1 text-lg font-semibold text-white">{plannerStats.uniqueRoutes}</dd>
-                </div>
-              </dl>
-            </div>
-          )}
-
-          {hasResults && (
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-4 text-xs text-white/70 sm:text-sm">
-              <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-                <div className="flex flex-wrap items-center gap-3">
-                  <span className="uppercase tracking-[0.3em] text-white/60">{t.planner?.sort?.label ?? 'Sort by'}</span>
-                  <div className="flex flex-wrap gap-2">
-                    {(['fastest', 'fewestStops', 'fewestTransfers'] as const).map((option) => (
-                      <button
-                        key={option}
-                        type="button"
-                        onClick={() => setSortOption(option)}
-                        className={`rounded-full px-3 py-1 text-xs font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink-400 ${
-                          sortOption === option
-                            ? 'bg-gradient-to-r from-pink-500 to-pink-600 text-white shadow-lg shadow-pink-500/30'
-                            : 'bg-white/10 text-white/70 hover:bg-white/20'
-                        }`}
-                      >
-                        {option === 'fastest'
-                          ? t.planner?.sort?.fastest ?? 'Fastest'
-                          : option === 'fewestStops'
-                          ? t.planner?.sort?.fewestStops ?? 'Fewest stops'
-                          : t.planner?.sort?.fewestTransfers ?? 'Fewest transfers'}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="uppercase tracking-[0.3em] text-white/60">{t.planner?.filters?.label ?? 'Filters'}</span>
-                  <button
-                    type="button"
-                    onClick={() => setFilters((current) => ({ ...current, lowTransfers: !current.lowTransfers }))}
-                    className={`rounded-full px-3 py-1 text-xs font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink-400 ${
-                      filters.lowTransfers
-                        ? 'bg-gradient-to-r from-emerald-500 to-emerald-600 text-white shadow-lg shadow-emerald-500/25'
-                        : 'bg-white/10 text-white/70 hover:bg-white/20'
-                    }`}
-                  >
-                    {t.planner?.filters?.lowTransfers ?? '≤1 transfer'}
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setFilters((current) => ({ ...current, shortWalk: !current.shortWalk }))}
-                    className={`rounded-full px-3 py-1 text-xs font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink-400 ${
-                      filters.shortWalk
-                        ? 'bg-gradient-to-r from-sky-500 to-sky-600 text-white shadow-lg shadow-sky-500/25'
-                        : 'bg-white/10 text-white/70 hover:bg-white/20'
-                    }`}
-                  >
-                    {t.planner?.filters?.shortWalk ?? 'Short walk'}
-                  </button>
-                  {filtersActive ? (
-                    <button
-                      type="button"
-                      onClick={() => setFilters({ lowTransfers: false, shortWalk: false })}
-                      className="rounded-full border border-white/15 px-3 py-1 text-xs text-white/60 transition hover:text-white"
-                    >
-                      {t.planner?.filters?.clear ?? 'Clear'}
-                    </button>
-                  ) : null}
-                </div>
-              </div>
-            </div>
-          )}
-
-          {hasResults && (
-            <>
-              <ResultsTabs
-                directPlans={filteredDirectPlans}
-                transferPlans={filteredTransferPlans}
-                activeTab={activeTab}
-                onTabChange={setActiveTab}
-                formatMinutes={formatMinutes}
-                onSelectRoute={handleRouteHighlight}
-                onSaveFavorite={handleToggleFavorite}
-                isFavorite={isPlanFavorite}
-              />
-              {filtersActive && filteredDirectPlans.length === 0 && filteredTransferPlans.length === 0 ? (
-                <p className="rounded-2xl border border-white/10 bg-slate-900/60 p-4 text-xs text-white/60 sm:text-sm">
-                  {t.planner?.filters?.empty ?? 'No routes match the current filters. Try relaxing your constraints.'}
-                </p>
-              ) : null}
-            </>
-          )}
-
-          {hasSearched && !loading && directPlans.length === 0 && transferPlans.length === 0 && (
-            <div className="rounded-2xl border border-white/10 bg-slate-900/50 p-8 text-center">
-              <svg className="mx-auto h-12 w-12 text-white/20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M12 12h.01M12 12h.01M12 12h.01M12 12h.01" />
-              </svg>
-              <p className="mt-4 text-white/60">{t.planner?.noRoutesFound ?? 'No routes found between these stops'}</p>
-              <p className="mt-2 text-sm text-white/40">
-                {t.planner?.tryDifferentStops ?? 'Try selecting different stops or a neighbouring interchange.'}
-              </p>
-            </div>
-          )}
-
-          {loading && (
-            <div className="space-y-4">
-              <div className="h-24 animate-pulse rounded-2xl bg-white/5" />
-              <div className="h-24 animate-pulse rounded-2xl bg-white/5" />
-              <div className="h-24 animate-pulse rounded-2xl bg-white/5" />
-            </div>
-          )}
-
-          {recentPlans.length > 0 && (
-            <div className="rounded-3xl border border-white/10 bg-slate-900/70 p-6" data-testid="planner-recents">
-              <div className="mb-4 flex items-center justify-between gap-3">
-                <h3 className="text-sm font-semibold uppercase tracking-[0.3em] text-white/60">
-                  {t.planner?.recentPlans ?? 'Recent plans'}
-                </h3>
-                <button
-                  type="button"
-                  onClick={handleClearRecents}
-                  className="text-xs font-semibold text-white/50 transition hover:text-white"
-                >
-                  {t.planner?.clearRecent ?? 'Clear'}
-                </button>
-              </div>
-              <ul className="space-y-3">
-                {recentPlans.map((plan) => (
-                  <li key={plan.id}>
-                    <button
-                      type="button"
-                      onClick={() => handleRecentPlanApply(plan)}
-                      className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-left transition hover:border-pink-500/40 hover:bg-pink-500/10"
-                    >
-                      <div className="flex items-center justify-between text-sm text-white">
-                        <span className="font-semibold">{plan.cityName}</span>
-                        <span className="text-xs text-white/60">
-                          {new Date(plan.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
-                        </span>
-                      </div>
-                      <div className="mt-1 text-xs text-white/70">
-                        {plan.origin.name}
-                        <span className="mx-2 text-pink-400">→</span>
-                        {plan.destination.name}
-                      </div>
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-
-          {favorites.length > 0 && (
-            <div className="rounded-3xl border border-white/10 bg-slate-900/70 p-6" data-testid="planner-favorites">
-              <div className="mb-4 flex items-center justify-between gap-3">
-                <h3 className="text-sm font-semibold uppercase tracking-[0.3em] text-white/60">
-                  {t.planner?.savedPlans ?? 'Saved plans'}
-                </h3>
-              </div>
-              <ul className="space-y-3">
-                {favorites.map((favorite) => (
-                  <li key={favorite.id}>
-                    <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
-                      <div className="flex flex-wrap items-start justify-between gap-3">
-                        <div className="space-y-1">
-                          <p className="text-sm font-semibold text-white">{favorite.routeLabel}</p>
-                          <p className="text-xs text-white/60">
-                            {favorite.cityName} · {favorite.origin.name}
-                            <span className="mx-2 text-pink-400">→</span>
-                            {favorite.destination.name}
-                          </p>
-                          <div className="flex flex-wrap gap-3 text-xs text-white/50">
-                            {favorite.metadata?.fareEstimate != null ? (
-                              <span>
-                                Fare ~ {(favorite.metadata.currency === 'MYR' ? 'RM' : favorite.metadata.currency ?? 'RM')}{' '}
-                                {favorite.metadata.fareEstimate.toFixed(2)}
-                              </span>
-                            ) : null}
-                            {favorite.metadata?.frequencyMinutes ? (
-                              <span>Every {favorite.metadata.frequencyMinutes} min</span>
-                            ) : null}
-                            {favorite.metadata?.walkingMinutes ? (
-                              <span>{favorite.metadata.walkingMinutes} min walking</span>
-                            ) : null}
-                          </div>
-                        </div>
-                        <div className="flex flex-col items-end gap-2 text-xs text-white/50">
-                          <button
-                            type="button"
-                            onClick={() => handleApplyFavorite(favorite)}
-                            className="rounded-full border border-pink-500/40 bg-pink-500/15 px-3 py-1 text-xs font-semibold text-pink-200 transition hover:border-pink-500/60 hover:text-pink-100"
-                          >
-                            {t.planner?.applySaved ?? 'Use plan'}
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => handleRemoveFavorite(favorite.id)}
-                            className="rounded-full border border-white/10 px-3 py-1 text-xs text-white/60 transition hover:text-white"
-                          >
-                            {t.planner?.removeSaved ?? 'Remove'}
-                          </button>
-                        </div>
-                      </div>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
+        <div className="grid gap-4 sm:grid-cols-2">
+          {renderStopSummary(t.planner?.originStop ?? 'Origin stop', originStop, 'origin')}
+          {renderStopSummary(t.planner?.destinationStop ?? 'Destination stop', destinationStop, 'destination')}
         </div>
 
-        <aside className="flex w-full max-w-[520px] flex-col gap-6 lg:sticky lg:top-8">
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-slate-900/80 shadow-2xl shadow-pink-600/10">
-            <div className="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-4">
+        {plannerStats && (
+          <div
+            className="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-[0_20px_45px_rgba(15,23,42,0.35)]"
+            data-testid="planner-metrics"
+          >
+            <div className="flex flex-wrap items-baseline justify-between gap-3">
+              <h3 className="text-sm font-semibold uppercase tracking-[0.3em] text-white/60">
+                {t.planner?.metrics?.title ?? 'Journey insights'}
+              </h3>
+              <span className="text-xs font-semibold text-white/60">
+                {plannerStats.totalOptions} {t.planner?.options ?? 'options'}
+              </span>
+            </div>
+            <dl className="mt-4 grid gap-4 sm:grid-cols-2">
               <div>
-                <h3 className="text-sm font-semibold text-white">{t.planner?.mapPanelTitle ?? 'Interactive map'}</h3>
-                <p className="text-xs text-white/60">
-                  {t.planner?.mapPanelSubtitle ?? 'Drag, zoom, and tap any stop to fine-tune your journey.'}
-                </p>
+                <dt className="text-xs uppercase tracking-[0.3em] text-white/50">
+                  {t.planner?.metrics?.fastest ?? 'Fastest option'}
+                </dt>
+                <dd className="mt-1 text-lg font-semibold text-white">
+                  {plannerStats.fastestMinutes != null ? formatMinutes(plannerStats.fastestMinutes) : '—'}
+                </dd>
+              </div>
+              <div>
+                <dt className="text-xs uppercase tracking-[0.3em] text-white/50">
+                  {t.planner?.metrics?.average ?? 'Average travel time'}
+                </dt>
+                <dd className="mt-1 text-lg font-semibold text-white">
+                  {plannerStats.averageMinutes != null ? formatMinutes(plannerStats.averageMinutes) : '—'}
+                </dd>
+              </div>
+              <div>
+                <dt className="text-xs uppercase tracking-[0.3em] text-white/50">
+                  {t.planner?.metrics?.coverage ?? 'Stops covered'}
+                </dt>
+                <dd className="mt-1 text-lg font-semibold text-white">{plannerStats.uniqueStops}</dd>
+              </div>
+              <div>
+                <dt className="text-xs uppercase tracking-[0.3em] text-white/50">
+                  {t.planner?.metrics?.routes ?? 'Routes involved'}
+                </dt>
+                <dd className="mt-1 text-lg font-semibold text-white">{plannerStats.uniqueRoutes}</dd>
+              </div>
+            </dl>
+          </div>
+        )}
+
+        {hasResults && (
+          <div className="rounded-2xl border border-white/10 bg-white/5 p-4 text-xs text-white/70 sm:text-sm">
+            <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="uppercase tracking-[0.3em] text-white/60">{t.planner?.sort?.label ?? 'Sort by'}</span>
+                <div className="flex flex-wrap gap-2">
+                  {(['fastest', 'fewestStops', 'fewestTransfers'] as const).map((option) => (
+                    <button
+                      key={option}
+                      type="button"
+                      onClick={() => setSortOption(option)}
+                      className={`rounded-full px-3 py-1 text-xs font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink-400 ${
+                        sortOption === option
+                          ? 'bg-gradient-to-r from-pink-500 to-pink-600 text-white shadow-lg shadow-pink-500/30'
+                          : 'bg-white/10 text-white/70 hover:bg-white/20'
+                      }`}
+                    >
+                      {option === 'fastest'
+                        ? t.planner?.sort?.fastest ?? 'Fastest'
+                        : option === 'fewestStops'
+                        ? t.planner?.sort?.fewestStops ?? 'Fewest stops'
+                        : t.planner?.sort?.fewestTransfers ?? 'Fewest transfers'}
+                    </button>
+                  ))}
+                </div>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="uppercase tracking-[0.3em] text-white/60">{t.planner?.filters?.label ?? 'Filters'}</span>
+                <button
+                  type="button"
+                  onClick={() => setFilters((current) => ({ ...current, lowTransfers: !current.lowTransfers }))}
+                  className={`rounded-full px-3 py-1 text-xs font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink-400 ${
+                    filters.lowTransfers ? 'bg-pink-500/20 text-white shadow-inner shadow-pink-500/30' : 'bg-white/10 text-white/70 hover:bg-white/20'
+                  }`}
+                >
+                  ≤1 {t.planner?.filters?.lowTransfers ?? 'transfer'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setFilters((current) => ({ ...current, shortWalk: !current.shortWalk }))}
+                  className={`rounded-full px-3 py-1 text-xs font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink-400 ${
+                    filters.shortWalk ? 'bg-pink-500/20 text-white shadow-inner shadow-pink-500/30' : 'bg-white/10 text-white/70 hover:bg-white/20'
+                  }`}
+                >
+                  {t.planner?.filters?.shortWalk ?? 'Short walk'}
+                </button>
+                {filtersActive ? (
+                  <button
+                    type="button"
+                    onClick={() => setFilters({ lowTransfers: false, shortWalk: false })}
+                    className="text-xs text-pink-300 transition hover:text-pink-100"
+                  >
+                    {t.planner?.filters?.clear ?? 'Clear filters'}
+                  </button>
+                ) : null}
               </div>
             </div>
-            <div className="relative h-[340px] sm:h-[420px] lg:h-[560px]">
-              <StickyMap
-                originStop={originStop ?? undefined}
-                destinationStop={destinationStop ?? undefined}
-                allStops={stops}
-                selectedRoute={selectedRoute ?? undefined}
-                hasResults={hasResults}
-              />
-            </div>
           </div>
+        )}
 
-          <div className="rounded-3xl border border-white/10 bg-slate-900/70 p-6" data-testid="planner-selected-route">
-            <div className="flex items-center justify-between gap-3">
-              <h3 className="text-sm font-semibold uppercase tracking-[0.3em] text-white/60">
-                {t.planner?.selectedRoute ?? 'Selected route'}
-              </h3>
-              {selectedRoute ? (
-                <span className="rounded-full border border-white/10 px-3 py-1 text-xs text-white/70">
-                  {selectedRoute.stops.length}{' '}
-                  {selectedRoute.stops.length === 1 ? t.planner?.stopSingular ?? 'stop' : t.planner?.stopPlural ?? 'stops'}
-                </span>
-              ) : null}
-            </div>
+        {hasResults && (
+          <>
+            <ResultsTabs
+              directPlans={filteredDirectPlans}
+              transferPlans={filteredTransferPlans}
+              activeTab={activeTab}
+              onTabChange={setActiveTab}
+              formatMinutes={formatMinutes}
+              onSelectRoute={handleRouteHighlight}
+              onSaveFavorite={handleToggleFavorite}
+              isFavorite={isPlanFavorite}
+            />
+            {filtersActive && filteredDirectPlans.length === 0 && filteredTransferPlans.length === 0 ? (
+              <p className="rounded-2xl border border-white/10 bg-slate-900/60 p-4 text-xs text-white/60 sm:text-sm">
+                {t.planner?.filters?.empty ?? 'No routes match the current filters. Try relaxing your constraints.'}
+              </p>
+            ) : null}
+          </>
+        )}
+
+        {hasSearched && !loading && directPlans.length === 0 && transferPlans.length === 0 && (
+          <div className="rounded-2xl border border-white/10 bg-slate-900/60 p-8 text-center">
+            <svg className="mx-auto h-12 w-12 text-white/20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M12 12h.01M12 12h.01M12 12h.01M12 12h.01" />
+            </svg>
+            <p className="mt-4 text-white/60">{t.planner?.noRoutesFound ?? 'No routes found between these stops'}</p>
+            <p className="mt-2 text-sm text-white/40">
+              {t.planner?.tryDifferentStops ?? 'Try selecting different stops or a neighbouring interchange.'}
+            </p>
+          </div>
+        )}
+
+        {loading && (
+          <div className="space-y-4">
+            <div className="h-24 animate-pulse rounded-2xl bg-white/5" />
+            <div className="h-24 animate-pulse rounded-2xl bg-white/5" />
+            <div className="h-24 animate-pulse rounded-2xl bg-white/5" />
+          </div>
+        )}
+
+        <div className="rounded-3xl border border-white/10 bg-slate-900/70 p-6" data-testid="planner-selected-route">
+          <div className="flex items-center justify-between gap-3">
+            <h3 className="text-sm font-semibold uppercase tracking-[0.3em] text-white/60">
+              {t.planner?.selectedRoute ?? 'Selected route'}
+            </h3>
             {selectedRoute ? (
-              <>
-                <p className="mt-3 text-sm font-semibold text-white">{selectedRoute.label}</p>
+              <span className="rounded-full border border-white/10 px-3 py-1 text-xs text-white/70">
+                {selectedRoute.stops.length}{' '}
+                {selectedRoute.stops.length === 1 ? t.planner?.stopSingular ?? 'stop' : t.planner?.stopPlural ?? 'stops'}
+              </span>
+            ) : null}
+          </div>
+          {selectedRoute ? (
+            <>
+              <div className="mt-4 space-y-2 text-sm text-white/70">
+                <div className="flex items-center gap-2 text-base font-semibold text-white">
+                  <span className="rounded-full bg-pink-500/20 px-2 py-0.5 text-xs uppercase tracking-[0.3em] text-pink-200">Route</span>
+                  <span>{selectedRoute.code}</span>
+                </div>
                 {selectedRoute.metadata ? (
-                  <div className="mt-3 flex flex-wrap gap-4 text-xs text-white/60">
+                  <div className="flex flex-wrap gap-3 text-xs text-white/50">
                     {selectedRoute.metadata.fareEstimate != null ? (
                       <span>
-                        Fare ~ {(selectedRoute.metadata.currency === 'MYR' ? 'RM' : selectedRoute.metadata.currency ?? 'RM')} {selectedRoute.metadata.fareEstimate.toFixed(2)}
+                        Fare ~ {(selectedRoute.metadata.currency === 'MYR' ? 'RM' : selectedRoute.metadata.currency ?? 'RM')}{' '}
+                        {selectedRoute.metadata.fareEstimate.toFixed(2)}
                       </span>
                     ) : null}
-                    {selectedRoute.metadata.frequencyMinutes ? <span>Every {selectedRoute.metadata.frequencyMinutes} min</span> : null}
+                    {selectedRoute.metadata.frequencyMinutes ? (
+                      <span>Every {selectedRoute.metadata.frequencyMinutes} min</span>
+                    ) : null}
                     {selectedRoute.metadata.firstDeparture || selectedRoute.metadata.lastDeparture ? (
                       <span>
                         {selectedRoute.metadata.firstDeparture ?? '--'} – {selectedRoute.metadata.lastDeparture ?? '--'}
@@ -1299,15 +1195,147 @@ export function JourneyPlannerContainer() {
                     </li>
                   ))}
                 </ol>
-              </>
-            ) : (
-              <p className="mt-3 text-sm text-white/60">
-                {t.planner?.selectRouteHint ?? 'Select a route above to preview the stop sequence.'}
-              </p>
-            )}
+              </div>
+            </>
+          ) : (
+            <p className="mt-3 text-sm text-white/60">
+              {t.planner?.selectRouteHint ?? 'Select a route above to preview the stop sequence.'}
+            </p>
+          )}
+        </div>
+
+        {recentPlans.length > 0 && (
+          <div className="rounded-3xl border border-white/10 bg-slate-900/70 p-6" data-testid="planner-recents">
+            <div className="mb-4 flex items-center justify-between gap-3">
+              <h3 className="text-sm font-semibold uppercase tracking-[0.3em] text-white/60">
+                {t.planner?.recentPlans ?? 'Recent plans'}
+              </h3>
+              <button
+                type="button"
+                onClick={handleClearRecents}
+                className="text-xs font-semibold text-white/50 transition hover:text-white"
+              >
+                {t.planner?.clearRecent ?? 'Clear'}
+              </button>
+            </div>
+            <ul className="space-y-3">
+              {recentPlans.map((plan) => (
+                <li key={plan.id}>
+                  <button
+                    type="button"
+                    onClick={() => handleRecentPlanApply(plan)}
+                    className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-left transition hover:border-pink-500/40 hover:bg-pink-500/10"
+                  >
+                    <div className="flex items-center justify-between text-sm text-white">
+                      <span className="font-semibold">{plan.cityName}</span>
+                      <span className="text-xs text-white/60">
+                        {new Date(plan.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
+                      </span>
+                    </div>
+                    <div className="mt-1 text-xs text-white/70">
+                      {plan.origin.name}
+                      <span className="mx-2 text-pink-400">→</span>
+                      {plan.destination.name}
+                    </div>
+                  </button>
+                </li>
+              ))}
+            </ul>
           </div>
-        </aside>
+        )}
+
+        {favorites.length > 0 && (
+          <div className="rounded-3xl border border-white/10 bg-slate-900/70 p-6" data-testid="planner-favorites">
+            <div className="mb-4 flex items-center justify-between gap-3">
+              <h3 className="text-sm font-semibold uppercase tracking-[0.3em] text-white/60">
+                {t.planner?.savedPlans ?? 'Saved itineraries'}
+              </h3>
+            </div>
+            <ul className="space-y-3">
+              {favorites.map((favorite) => (
+                <li key={favorite.id}>
+                  <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                    <div className="flex flex-wrap items-start justify-between gap-3">
+                      <div className="space-y-1">
+                        <p className="text-sm font-semibold text-white">{favorite.routeLabel}</p>
+                        <p className="text-xs text-white/60">
+                          {favorite.cityName} · {favorite.origin.name}
+                          <span className="mx-2 text-pink-400">→</span>
+                          {favorite.destination.name}
+                        </p>
+                        <div className="flex flex-wrap gap-3 text-xs text-white/50">
+                          {favorite.metadata?.fareEstimate != null ? (
+                            <span>
+                              Fare ~ {(favorite.metadata.currency === 'MYR' ? 'RM' : favorite.metadata.currency ?? 'RM')}{' '}
+                              {favorite.metadata.fareEstimate.toFixed(2)}
+                            </span>
+                          ) : null}
+                          {favorite.metadata?.frequencyMinutes ? (
+                            <span>Every {favorite.metadata.frequencyMinutes} min</span>
+                          ) : null}
+                          {favorite.metadata?.walkingMinutes ? (
+                            <span>{favorite.metadata.walkingMinutes} min walking</span>
+                          ) : null}
+                        </div>
+                      </div>
+                      <div className="flex flex-col items-end gap-2 text-xs text-white/50">
+                        <button
+                          type="button"
+                          onClick={() => handleApplyFavorite(favorite)}
+                          className="rounded-full border border-pink-500/40 bg-pink-500/15 px-3 py-1 text-xs font-semibold text-pink-200 transition hover:border-pink-500/60 hover:text-pink-100"
+                        >
+                          {t.planner?.applySaved ?? 'Use plan'}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => handleRemoveFavorite(favorite.id)}
+                          className="rounded-full border border-white/10 px-3 py-1 text-xs text-white/60 transition hover:text-white"
+                        >
+                          {t.planner?.removeSaved ?? 'Remove'}
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
-    </section>
+    </>
+  )
+
+  const panelScrollClass = 'max-h-[70vh] space-y-6 overflow-y-auto px-5 py-6 lg:max-h-none lg:flex-1 lg:overflow-y-auto lg:px-6 lg:py-8'
+
+  return (
+    <div className="relative flex h-[100dvh] w-full overflow-hidden bg-slate-950 text-white">
+      <div
+        className={`pointer-events-auto fixed inset-x-0 bottom-0 z-40 px-4 pb-5 pt-3 transition-transform duration-300 ease-out lg:static lg:z-30 lg:flex lg:h-full lg:w-[420px] lg:translate-y-0 lg:flex-shrink-0 lg:border-r lg:border-white/10 lg:px-0 lg:pb-0 lg:pt-0 ${panelOpen ? 'translate-y-0' : 'translate-y-[calc(100%-4.5rem)]'}`}
+      >
+        <div className="mx-auto h-1.5 w-12 rounded-full bg-white/20 lg:hidden" />
+        <div className="mt-3 flex h-full flex-col overflow-hidden rounded-[2.2rem] border border-white/10 bg-slate-950/95 shadow-[0_30px_55px_rgba(15,23,42,0.6)] backdrop-blur lg:mt-0 lg:rounded-none lg:border-0 lg:bg-transparent lg:shadow-none">
+          {renderPanelContent(panelScrollClass)}
+        </div>
+      </div>
+
+      <div className="relative flex-1">
+        {showMap ? (
+          <MiniRouteMap
+            className="h-full w-full"
+            originStop={originStop ?? undefined}
+            destinationStop={destinationStop ?? undefined}
+            routeStops={selectedRoute?.stops ?? []}
+            routeSegments={selectedRoute?.segments ?? []}
+            walkingSegments={selectedRoute?.walkingSegments ?? []}
+            allStops={stops}
+            isLoading={loading}
+            refreshKey={mapRefreshKey}
+          />
+        ) : (
+          <div className="h-full w-full bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950" />
+        )}
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(236,72,153,0.18),transparent_55%)] lg:bg-[radial-gradient(circle_at_center_right,rgba(59,130,246,0.18),transparent_65%)]" />
+      </div>
+    </div>
   )
 }

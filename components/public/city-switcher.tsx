@@ -114,6 +114,7 @@ export function CitySwitcher({ variant = 'header', align = 'left', size = 'md', 
                         setOpen(false)
                         setQuery('')
                       }}
+                      data-testid={`city-option-${testId ?? 'default'}`}
                       className={`flex w-full items-center justify-between px-4 py-3 text-left text-sm transition ${
                         active
                           ? 'bg-pink-500/15 text-white'

@@ -7,6 +7,9 @@ interface Params {
   stopId: string
 }
 
+const FALLBACK_SERVICE_SPAN = { first: '06:00', last: '22:00' }
+const FALLBACK_FREQUENCY_MINUTES = 20
+
 export async function generateMetadata({ params }: { params: Promise<Params> }) {
   const { stopId: rawStopId } = await params
   const stopId = Number.parseInt(rawStopId, 10)
@@ -125,6 +128,9 @@ export default async function StopPage({ params }: { params: Promise<Params> }) 
     })
   }
 
+  const hasOfficialSchedules = stopDepartures.some((entry) => entry.nextTimes.length > 0)
+  const fallbackScheduleHint = `Tiada jadual rasmi direkodkan untuk laluan ini. Anggaran perkhidmatan: ${FALLBACK_SERVICE_SPAN.first} - ${FALLBACK_SERVICE_SPAN.last}, setiap ${FALLBACK_FREQUENCY_MINUTES} minit.`
+
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-black text-white">
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-12 px-6 py-14 sm:px-8 lg:px-12">
@@ -202,6 +208,11 @@ export default async function StopPage({ params }: { params: Promise<Params> }) 
             <h2 className="text-xl font-semibold text-white">Keberangkatan akan datang</h2>
             <p className="text-xs text-white/60">Senarai keberangkatan seterusnya berdasarkan jadual dan anggaran masa ke hentian ini.</p>
           </div>
+          {!hasOfficialSchedules ? (
+            <div className="rounded-2xl border border-amber-400/40 bg-amber-500/10 p-4 text-sm text-amber-100">
+              Jadual rasmi belum tersedia untuk hentian ini. Masa keberangkatan di bawah ialah anggaran berdasarkan data laluan.
+            </div>
+          ) : null}
           <div className="grid gap-3">
             {routeDepartures.map(({ route, schedule, nextDepartures }) => (
               <div key={`${route.code}-${route.directionId}-${route.sequence}`} className="rounded-2xl border border-white/10 bg-white/5 p-4">
@@ -238,7 +249,7 @@ export default async function StopPage({ params }: { params: Promise<Params> }) 
                 ) : schedule ? (
                   <p className="text-sm text-white/60">Tiada keberangkatan dalam tempoh 24 jam akan datang.</p>
                 ) : (
-                  <p className="text-sm text-white/60">Tiada jadual rasmi direkodkan untuk laluan ini.</p>
+                  <p className="text-sm text-white/60">{fallbackScheduleHint}</p>
                 )}
               </div>
             ))}
@@ -251,13 +262,18 @@ export default async function StopPage({ params }: { params: Promise<Params> }) 
             <p className="text-xs text-white/60">Cadangan hentian dalam lingkungan ~1km untuk pertukaran pantas.</p>
           </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {nearbyStops.map(({ stop: nearby, distance }) => {
-              const normalizedId = deriveNumericStopId(nearby.stop_id)
-              const linkKey = deriveStopKey(nearby.stop_id)
+            {nearbyStops.map(({ stop: nearby, distance }, index) => {
+              const rawStopIdentifier =
+                nearby.stop_id ?? nearby.stop_code ?? nearby.code ?? nearby.id ?? nearby.name ?? undefined
+              const numericId =
+                typeof rawStopIdentifier === 'number'
+                  ? rawStopIdentifier
+                  : deriveNumericStopId(rawStopIdentifier ?? nearby.id ?? nearby.name)
+              const linkKey = deriveStopKey(rawStopIdentifier ?? `${nearby.name ?? 'stop'}-${numericId}`)
               return (
                 <Link
-                  key={linkKey}
-                  href={`/stops/${normalizedId}`}
+                  key={`${linkKey}-${numericId}-${index}`}
+                  href={`/stops/${numericId}`}
                   className="rounded-2xl border border-white/10 bg-white/5 p-4 transition hover:border-white/25 hover:bg-white/15"
                 >
                   <div className="flex items-center justify-between">

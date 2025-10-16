@@ -8,6 +8,7 @@ import {
   getRoutesServingStop as getDatasetRoutesServingStop,
   findNearbyStops as findNearbyDatasetStops,
   getStopDepartures as getDatasetStopDepartures,
+  normalizeCitySlug,
   type DatasetCity,
   type DatasetStop,
   type RouteDetail,
@@ -29,6 +30,7 @@ export type DataSource = 'supabase' | 'dataset'
 type PreferOptions<T> = {
   treatEmptyAsFailure?: boolean
   isEmpty?: (value: T) => boolean
+  validateWithDataset?: (supabaseValue: T, datasetValue: T) => boolean | Promise<boolean>
 }
 
 function isDefaultEmpty(value: unknown) {
@@ -45,11 +47,29 @@ async function preferSupabase<T>(
 ): Promise<{ data: T; source: DataSource }> {
   const treatEmptyAsFailure = options.treatEmptyAsFailure ?? true
   const isEmpty = options.isEmpty ?? isDefaultEmpty
+  const validateWithDataset = options.validateWithDataset
+  let cachedDataset: T | null = null
+
+  const getDataset = async () => {
+    if (cachedDataset === null) {
+      cachedDataset = await datasetFn()
+    }
+    return cachedDataset
+  }
 
   if (isSupabaseEnabled()) {
     try {
       const supaValue = await supabaseFn()
-      if (!treatEmptyAsFailure || !isEmpty(supaValue)) {
+      const empty = isEmpty(supaValue)
+      if (!treatEmptyAsFailure || !empty) {
+        if (validateWithDataset) {
+          const datasetValue = await getDataset()
+          const valid = await validateWithDataset(supaValue, datasetValue)
+          if (!valid) {
+            console.warn(`[data] Supabase validation failed for ${label}, falling back to dataset.`)
+            return { data: datasetValue, source: 'dataset' }
+          }
+        }
         return { data: supaValue, source: 'supabase' }
       }
       if (!treatEmptyAsFailure) {
@@ -61,19 +81,57 @@ async function preferSupabase<T>(
     }
   }
 
-  const datasetValue = await datasetFn()
+  const datasetValue = await getDataset()
   return { data: datasetValue, source: 'dataset' }
 }
 
 export async function fetchCities() {
-  return preferSupabase<DatasetCity[]>('city list', supaListCities, listDatasetCities)
+  const minRatio = Number(process.env.SUPABASE_MIN_CITY_RATIO ?? 0.75)
+  return preferSupabase<DatasetCity[]>(
+    'city list',
+    supaListCities,
+    listDatasetCities,
+    minRatio > 0
+      ? {
+          validateWithDataset: (supabaseValue, datasetValue) => {
+            if (!Array.isArray(datasetValue) || datasetValue.length === 0) return true
+            if (!Array.isArray(supabaseValue) || supabaseValue.length === 0) return false
+            const ratio = supabaseValue.length / datasetValue.length
+            if (ratio < minRatio) {
+              console.warn(
+                `[data] Supabase city list below threshold (${ratio.toFixed(2)} < ${minRatio}); using dataset.`
+              )
+              return false
+            }
+            return true
+          },
+        }
+      : undefined
+  )
 }
 
 export async function fetchRouteSummaries(slug: string) {
+  const minRatio = Number(process.env.SUPABASE_MIN_ROUTE_RATIO ?? process.env.SUPABASE_MIN_CITY_RATIO ?? 0.75)
   return preferSupabase<RouteSummaryItem[]>(
     `route summaries for ${slug}`,
     () => supaListRouteSummaries(slug),
-    () => listRouteSummaries(slug)
+    () => listRouteSummaries(slug),
+    minRatio > 0
+      ? {
+          validateWithDataset: (supabaseValue, datasetValue) => {
+            if (!Array.isArray(datasetValue) || datasetValue.length === 0) return true
+            if (!Array.isArray(supabaseValue) || supabaseValue.length === 0) return false
+            const ratio = supabaseValue.length / datasetValue.length
+            if (ratio < minRatio) {
+              console.warn(
+                `[data] Supabase result for route summaries ${slug} below threshold (${ratio.toFixed(2)} < ${minRatio}); using dataset.`
+              )
+              return false
+            }
+            return true
+          },
+        }
+      : undefined
   )
 }
 
@@ -122,6 +180,6 @@ export async function fetchNearbyStops(slug: string, stopId: number, limit = 8) 
 }
 
 export async function fetchStopDepartures(slug: string, stopId: number, limit = 3) {
-  const data = await getDatasetStopDepartures(slug, stopId, limit)
+  const data = await getDatasetStopDepartures(normalizeCitySlug(slug), stopId, limit)
   return { data, source: 'dataset' as DataSource }
 }

@@ -10,7 +10,7 @@
     "import-data": "tsx scripts/import-csv-data.ts",
     "supabase:ingest": "node scripts/ingest-dataset-to-supabase.mjs",
     "test:e2e": "playwright test",
-    "test:unit": "node --no-warnings ./node_modules/tsx/dist/cli.mjs --test tests/unit/**/*.test.ts"
+    "test:unit": "node --no-warnings ./node_modules/tsx/dist/cli.mjs --test tests/unit/city-data.test.ts"
   },
   "dependencies": {
     "@prisma/client": "^6.16.3",

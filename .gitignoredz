@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.cache/
+.codesandbox/
+playwright-report/
+test-results/
+test-results-tmp/
+.env.local
+.env
+*.log
+tsconfig.tsbuildinfo
+/.codex-accounts/
